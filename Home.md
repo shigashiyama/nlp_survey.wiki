@@ -12,8 +12,11 @@ RTE
 - The Stanford Natural Language Inference (SNLI) Corpus  
 https://nlp.stanford.edu/projects/snli/
 
-MT
+MT：対訳コーパス
+- Asian Language Treebank (ALT) Project  
+http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/index.html
 
+MT：パラフレーズ DB
 - PPDB: The Paraphrase Database  
 http://www.cis.upenn.edu/~ccb/ppdb/
 - PPDB : Japanese - 日本語言い換えデータベース  
