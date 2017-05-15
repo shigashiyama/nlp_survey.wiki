@@ -30,6 +30,8 @@ https://code.google.com/archive/p/word2vec/
 https://github.com/facebookresearch/fastText
 
 Linguistic Analyzer
+- KyTea  
+http://www.phontron.com/kytea/index-ja.html
 - Stanford CoreNLP  
 https://stanfordnlp.github.io/CoreNLP/
 
