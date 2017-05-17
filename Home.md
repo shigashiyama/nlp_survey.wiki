@@ -12,15 +12,19 @@ RTE
 - The Stanford Natural Language Inference (SNLI) Corpus  
 https://nlp.stanford.edu/projects/snli/
 
-MT：対訳コーパス
+MT：parallel corpus
 - Asian Language Treebank (ALT) Project  
 http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/index.html
 
-MT：パラフレーズ DB
+MT：paraphrase DB
 - PPDB: The Paraphrase Database  
 http://www.cis.upenn.edu/~ccb/ppdb/
 - PPDB : Japanese - 日本語言い換えデータベース  
 http://ahclab.naist.jp/resource/jppdb/
+
+Image captioning
+- STAIR Captions  
+https://stair-lab-cit.github.io/STAIR-captions-web/?utm_campaign=Revue%20newsletter&utm_medium=Newsletter&utm_source=revue
 
 ## Tools
 Word Embedding
@@ -38,3 +42,8 @@ https://stanfordnlp.github.io/CoreNLP/
 Tokenizer
 - SentencePiece  
 https://github.com/google/sentencepiece
+
+Dialog
+- ParlAI: a framework for dialog AI research  
+https://github.com/facebookresearch/ParlAI
+
