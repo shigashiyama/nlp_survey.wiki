@@ -2,12 +2,26 @@
 
 ## Technical Articles
 LSTM
+- LSTMネットワークの概要  
+http://qiita.com/KojiOhki/items/89cd7b69a8a6239d67ca
 - わかるLSTM ～ 最近の動向と共に  
 http://qiita.com/t_Signull/items/21b82be280b46f467d1b
 - 再帰型ネットワークと長・短期記憶についての初心者ガイド  
 https://deeplearning4j.org/ja/lstm
 
 ## Resources/Corpora
+リソース集
+- 黒橋・河原研究室：自然言語処理のためのリソース  
+http://nlp.ist.i.kyoto-u.ac.jp/index.php?NLP%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9
+- GSK：言語資源カタログ  
+http://www.gsk.or.jp/catalog/
+- NTCIR：テストコレクション一覧  
+http://research.nii.ac.jp/ntcir/data/data-ja.html
+
+Dependency Parsing
+- 日本語係り受けコーパス (Japanese Dependency Corpus)   
+http://www.ar.media.kyoto-u.ac.jp/data/word-dep/
+
 RTE
 - The Stanford Natural Language Inference (SNLI) Corpus  
 https://nlp.stanford.edu/projects/snli/
@@ -33,13 +47,13 @@ https://code.google.com/archive/p/word2vec/
 - fastText  
 https://github.com/facebookresearch/fastText
 
-Linguistic Analyzer
+Linguistic Analysis
 - KyTea  
 http://www.phontron.com/kytea/index-ja.html
 - Stanford CoreNLP  
 https://stanfordnlp.github.io/CoreNLP/
 
-Tokenizer
+Tokenization
 - SentencePiece  
 https://github.com/google/sentencepiece
 
@@ -47,3 +61,8 @@ Dialog
 - ParlAI: a framework for dialog AI research  
 https://github.com/facebookresearch/ParlAI
 
+SMT
+- Moses  
+http://www.statmt.org/moses/
+- GIZA++  
+http://www.statmt.org/moses/giza/GIZA++.html
