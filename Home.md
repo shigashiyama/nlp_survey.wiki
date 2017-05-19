@@ -9,15 +9,23 @@ http://qiita.com/t_Signull/items/21b82be280b46f467d1b
 - 再帰型ネットワークと長・短期記憶についての初心者ガイド  
 https://deeplearning4j.org/ja/lstm
 
-## Resources/Corpora
-リソース集
-- 黒橋・河原研究室：自然言語処理のためのリソース  
+## リソース・ツール集
+- 黒橋・河原研究室  
 http://nlp.ist.i.kyoto-u.ac.jp/index.php?NLP%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9
+- 宮尾研究室  
+https://mynlp.github.io/ja/projects
 - GSK：言語資源カタログ  
 http://www.gsk.or.jp/catalog/
 - NTCIR：テストコレクション一覧  
 http://research.nii.ac.jp/ntcir/data/data-ja.html
+- Stanford NLP Group  
+https://nlp.stanford.edu/software/  
+https://github.com/stanfordnlp
+- CMU Chris Dyer's lab  
+http://www.cs.cmu.edu/~cdyer/code.html  
+https://github.com/clab
 
+## Resources/Corpora
 Dependency Parsing
 - 日本語係り受けコーパス (Japanese Dependency Corpus)   
 http://www.ar.media.kyoto-u.ac.jp/data/word-dep/
@@ -36,26 +44,42 @@ http://www.cis.upenn.edu/~ccb/ppdb/
 - PPDB : Japanese - 日本語言い換えデータベース  
 http://ahclab.naist.jp/resource/jppdb/
 
+QA
+- SQuAD  
+https://rajpurkar.github.io/SQuAD-explorer/
+- TriviaQA  
+http://nlp.cs.washington.edu/triviaqa/
+
+Semantic Parsing
+- Geoquery  
+http://www.cs.utexas.edu/users/ml/geo.html
+
 Image captioning
 - STAIR Captions  
 https://stair-lab-cit.github.io/STAIR-captions-web/?utm_campaign=Revue%20newsletter&utm_medium=Newsletter&utm_source=revue
 
 ## Tools
+Data Processor
+- Chazutsu  
+https://github.com/chakki-works/chazutsu
+
+Linguistic Analysis
+- KyTea  
+http://www.phontron.com/kytea/index-ja.html
+- Natural Language Toolkit (NLTK)  
+http://www.nltk.org/
+- spaCy  
+https://spacy.io/
+
+Tokenization
+- SentencePiece  
+https://github.com/google/sentencepiece
+
 Word Embedding
 - word2vec  
 https://code.google.com/archive/p/word2vec/
 - fastText  
 https://github.com/facebookresearch/fastText
-
-Linguistic Analysis
-- KyTea  
-http://www.phontron.com/kytea/index-ja.html
-- Stanford CoreNLP  
-https://stanfordnlp.github.io/CoreNLP/
-
-Tokenization
-- SentencePiece  
-https://github.com/google/sentencepiece
 
 Dialog
 - ParlAI: a framework for dialog AI research  
