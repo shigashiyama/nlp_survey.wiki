@@ -29,6 +29,9 @@ http://nlp.seas.harvard.edu/code/
 
 ## Resources/Corpora
 NLP
+- Dictinonary
+  - mecab-ipadic-NEologd
+  https://github.com/neologd/mecab-ipadic-neologd/
 - Dependency Parsing
   - 日本語係り受けコーパス (Japanese Dependency Corpus)   
   http://www.ar.media.kyoto-u.ac.jp/data/word-dep/
@@ -69,6 +72,8 @@ NLP
 - Linguistic Analysis
   - KyTea  
   http://www.phontron.com/kytea/index-ja.html
+  - J.DepP - C++ implementation of Japanese Dependency Parsers
+  http://www.tkl.iis.u-tokyo.ac.jp/~ynaga/jdepp/
   - Natural Language Toolkit (NLTK)  
   http://www.nltk.org/
   - spaCy  
@@ -92,3 +97,6 @@ NLP
 - Dialog
   - ParlAI: a framework for dialog AI research  
   https://github.com/facebookresearch/ParlAI
+- Annotation
+  - brat rapid annotation tool  
+  http://brat.nlplab.org/
