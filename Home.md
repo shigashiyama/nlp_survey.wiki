@@ -1,6 +1,12 @@
 # Home
 
 ## Technical Articles
+- NN 基礎
+  - 誤差逆伝播法のノート  
+- CNN
+  - Convolutional Methods for Text
+  https://medium.com/@TalPerry/convolutional-methods-for-text-d5260fd5675f
+  http://qiita.com/Ugo-Nama/items/04814a13c9ea84978a4c
 - LSTM
   - LSTMネットワークの概要  
   http://qiita.com/KojiOhki/items/89cd7b69a8a6239d67ca
@@ -8,7 +14,9 @@
   http://qiita.com/t_Signull/items/21b82be280b46f467d1b
   - 再帰型ネットワークと長・短期記憶についての初心者ガイド  
   https://deeplearning4j.org/ja/lstm
-
+- NMT
+  - 【前編】深層学習による自然言語処理 - ニューラル機械翻訳への理論 -  
+  http://deeplearning.hatenablog.com/entry/neural_machine_translation_theory
 ## リソース・ツール集
 - 黒橋・河原研究室  
 http://nlp.ist.i.kyoto-u.ac.jp/index.php?NLP%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9
@@ -30,8 +38,11 @@ http://nlp.seas.harvard.edu/code/
 ## Resources/Corpora
 NLP
 - Dictinonary
-  - mecab-ipadic-NEologd
+  - mecab-ipadic-NEologd  
   https://github.com/neologd/mecab-ipadic-neologd/
+- Linguistic Analysis
+  - 京大-NTT 解析済みブログコーパス 他  
+  http://nlp.ist.i.kyoto-u.ac.jp/kuntt/
 - Dependency Parsing
   - 日本語係り受けコーパス (Japanese Dependency Corpus)   
   http://www.ar.media.kyoto-u.ac.jp/data/word-dep/
@@ -41,6 +52,8 @@ NLP
 - MT：parallel corpus
   - Asian Language Treebank (ALT) Project  
   http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/index.html
+  - Graham Neubig 日本語対訳データ  
+  http://www.phontron.com/japanese-translation-data.php?lang=ja
 - MT：paraphrase DB
   - PPDB: The Paraphrase Database  
   http://www.cis.upenn.edu/~ccb/ppdb/
@@ -68,6 +81,10 @@ Deep Learning Framework
 - MXNet  
   http://mxnet.io/
 
+Reinforce Learning
+- OpenAI Baselines  
+  https://github.com/openai/baselines
+
 NLP
 - Linguistic Analysis
   - KyTea  
@@ -78,6 +95,8 @@ NLP
   http://www.nltk.org/
   - spaCy  
   https://spacy.io/
+  - NeuroNER  
+  https://github.com/Franck-Dernoncourt/NeuroNER
 - Tokenization
   - SentencePiece  
   https://github.com/google/sentencepiece
