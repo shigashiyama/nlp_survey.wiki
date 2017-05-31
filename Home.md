@@ -3,6 +3,7 @@
 ## Technical Articles
 - NN 基礎
   - 誤差逆伝播法のノート  
+  http://qiita.com/Ugo-Nama/items/04814a13c9ea84978a4c
 - CNN
   - Convolutional Methods for Text
   https://medium.com/@TalPerry/convolutional-methods-for-text-d5260fd5675f
