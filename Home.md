@@ -5,7 +5,7 @@
   - 誤差逆伝播法のノート  
   http://qiita.com/Ugo-Nama/items/04814a13c9ea84978a4c
 - CNN
-  - Convolutional Methods for Text
+  - Convolutional Methods for Text  
   https://medium.com/@TalPerry/convolutional-methods-for-text-d5260fd5675f
   http://qiita.com/Ugo-Nama/items/04814a13c9ea84978a4c
 - LSTM
@@ -18,6 +18,10 @@
 - NMT
   - 【前編】深層学習による自然言語処理 - ニューラル機械翻訳への理論 -  
   http://deeplearning.hatenablog.com/entry/neural_machine_translation_theory
+- MTL
+  - An Overview of Multi-Task Learning in Deep Neural Networks  
+  http://sebastianruder.com/multi-task/
+
 ## リソース・ツール集
 - 黒橋・河原研究室  
 http://nlp.ist.i.kyoto-u.ac.jp/index.php?NLP%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9
@@ -41,6 +45,9 @@ NLP
 - Dictinonary
   - mecab-ipadic-NEologd  
   https://github.com/neologd/mecab-ipadic-neologd/
+- Thesaurus
+  - WordNet  
+  https://wordnet.princeton.edu/
 - Linguistic Analysis
   - 京大-NTT 解析済みブログコーパス 他  
   http://nlp.ist.i.kyoto-u.ac.jp/kuntt/
@@ -65,6 +72,9 @@ NLP
   https://rajpurkar.github.io/SQuAD-explorer/
   - TriviaQA  
   http://nlp.cs.washington.edu/triviaqa/
+- Sentiment Analysis
+  - AcademiaSinicaNLPLab/sentiment_dataset (SST, MR, CR, TREC etc.)  
+  https://github.com/AcademiaSinicaNLPLab/sentiment_dataset
 - Semantic Parsing
   - Geoquery  
   http://www.cs.utexas.edu/users/ml/geo.html
@@ -109,6 +119,8 @@ NLP
 - NMT
   - OpenNMT  
   http://opennmt.net/
+  - SYSTRAN  
+  https://arxiv.org/abs/1610.05540
 - SMT
   - Moses  
   http://www.statmt.org/moses/
