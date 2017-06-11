@@ -7,7 +7,6 @@
 - CNN
   - Convolutional Methods for Text  
   https://medium.com/@TalPerry/convolutional-methods-for-text-d5260fd5675f
-  http://qiita.com/Ugo-Nama/items/04814a13c9ea84978a4c
 - LSTM
   - LSTMネットワークの概要  
   http://qiita.com/KojiOhki/items/89cd7b69a8a6239d67ca
@@ -54,6 +53,8 @@ NLP
 - Dependency Parsing
   - 日本語係り受けコーパス (Japanese Dependency Corpus)   
   http://www.ar.media.kyoto-u.ac.jp/data/word-dep/
+  - Universal Dependencies
+  http://universaldependencies.org/
 - RTE
   - The Stanford Natural Language Inference (SNLI) Corpus  
   https://nlp.stanford.edu/projects/snli/
@@ -62,6 +63,8 @@ NLP
   http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/index.html
   - Graham Neubig 日本語対訳データ  
   http://www.phontron.com/japanese-translation-data.php?lang=ja
+  - OPUS - the open parallel corpus  
+  http://opus.lingfil.uu.se/
 - MT：paraphrase DB
   - PPDB: The Paraphrase Database  
   http://www.cis.upenn.edu/~ccb/ppdb/
@@ -83,6 +86,14 @@ Image captioning
 - STAIR Captions  
 https://stair-lab-cit.github.io/STAIR-captions-web/?utm_campaign=Revue%20newsletter&utm_medium=Newsletter&utm_source=revue
 
+Computer Vision
+- ImageNet  
+http://www.image-net.org/
+
+Audio Recognition
+- AudioSet  
+https://research.google.com/audioset/
+
 ## Tools
 Data Processor
 - Chazutsu  
@@ -95,6 +106,8 @@ Deep Learning Framework
 Reinforce Learning
 - OpenAI Baselines  
   https://github.com/openai/baselines
+- OpenAI Universe  
+https://github.com/openai/universe
 
 NLP
 - Linguistic Analysis
@@ -116,6 +129,9 @@ NLP
   https://code.google.com/archive/p/word2vec/
   - fastText  
   https://github.com/facebookresearch/fastText
+- Topic modeling
+  gensim  
+  https://radimrehurek.com/gensim/apiref.html
 - NMT
   - OpenNMT  
   http://opennmt.net/
@@ -126,9 +142,32 @@ NLP
   http://www.statmt.org/moses/
   - GIZA++  
   http://www.statmt.org/moses/giza/GIZA++.html
+- Visualization for NLP
+  - scattertext  
+  https://github.com/JasonKessler/scattertext
 - Dialog
   - ParlAI: a framework for dialog AI research  
   https://github.com/facebookresearch/ParlAI
 - Annotation
   - brat rapid annotation tool  
   http://brat.nlplab.org/
+- Search
+  - Faiss: A library for efficient similarity search  
+  https://code.facebook.com/posts/1373769912645926/faiss-a-library-for-efficient-similarity-search/
+
+## Implementations
+NER
+- (Lample 2016)  
+https://github.com/glample/tagger (Theano)  
+https://github.com/clab/stack-lstm-ner (dynet)
+
+NMT
+- NMTPY (Caglayan 2017)  
+https://github.com/lium-lst/nmtpy (Theano)  
+https://arxiv.org/abs/1706.00457
+- (Sennrich 2017)  
+https://github.com/rsennrich/nematus (Theano)
+- (Luong 2017) etc.  
+https://nlp.stanford.edu/projects/nmt/ (Matlab)
+- (Bahdanau 2015) RNNsearch  
+https://github.com/lisa-groundhog/GroundHog/tree/master/experiments/nmt (Theano)
