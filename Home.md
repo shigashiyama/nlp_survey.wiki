@@ -161,8 +161,12 @@ NER
 https://github.com/glample/tagger (Theano)  
 https://github.com/clab/stack-lstm-ner (dynet)
 
+Word Embedding
+- (Chen 2015) CWE  
+https://github.com/Leonard-Xu/CWE
+
 NMT
-- NMTPY (Caglayan 2017)  
+- (Caglayan 2017) NMTPY  
 https://github.com/lium-lst/nmtpy (Theano)  
 https://arxiv.org/abs/1706.00457
 - (Sennrich 2017)  
