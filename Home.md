@@ -113,12 +113,14 @@ NLP
 - Linguistic Analysis
   - KyTea  
   http://www.phontron.com/kytea/index-ja.html
-  - J.DepP - C++ implementation of Japanese Dependency Parsers
+  - J.DepP - C++ implementation of Japanese Dependency Parsers  
   http://www.tkl.iis.u-tokyo.ac.jp/~ynaga/jdepp/
   - Natural Language Toolkit (NLTK)  
   http://www.nltk.org/
   - spaCy  
   https://spacy.io/
+  - NLP4J - NLP Toolkit for JVM Languages  
+  https://emorynlp.github.io/nlp4j/
   - NeuroNER  
   https://github.com/Franck-Dernoncourt/NeuroNER
 - Tokenization
