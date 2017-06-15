@@ -1,9 +1,18 @@
 # Home
 
 ## Technical Articles
-- NN 基礎
+- NN basics and tips
   - 誤差逆伝播法のノート  
   http://qiita.com/Ugo-Nama/items/04814a13c9ea84978a4c
+  - Optimizer : 深層学習における勾配法について  
+  http://qiita.com/tokkuman/items/1944c00415d129ca0ee9
+  - 深層学習：ハイパーパラメータの設定に迷っている人へ  
+  http://s0sem0y.hatenablog.com/entry/2016/11/13/035443
+  - RNN Training Tips and Tricks  
+  https://medium.com/towards-data-science/rnn-training-tips-and-tricks-2bf687e67527
+- NLP
+  - Natural Language Processing: Introduction Introduction to Syntactic Syntactic Parsing  
+  http://disi.unitn.it/moschitti/Teaching-slides/NLP-IR/NLP-Parsing.pdf
 - CNN
   - Convolutional Methods for Text  
   https://medium.com/@TalPerry/convolutional-methods-for-text-d5260fd5675f
@@ -14,6 +23,9 @@
   http://qiita.com/t_Signull/items/21b82be280b46f467d1b
   - 再帰型ネットワークと長・短期記憶についての初心者ガイド  
   https://deeplearning4j.org/ja/lstm
+- Other NN models
+  - 論文解説 Memory Networks (MemNN)  
+  http://deeplearning.hatenablog.com/entry/memory_networks
 - NMT
   - 【前編】深層学習による自然言語処理 - ニューラル機械翻訳への理論 -  
   http://deeplearning.hatenablog.com/entry/neural_machine_translation_theory
@@ -115,6 +127,8 @@ NLP
   http://www.phontron.com/kytea/index-ja.html
   - J.DepP - C++ implementation of Japanese Dependency Parsers  
   http://www.tkl.iis.u-tokyo.ac.jp/~ynaga/jdepp/
+  - 中・長単位解析器 Comainu  
+  http://comainu.org/
   - Natural Language Toolkit (NLTK)  
   http://www.nltk.org/
   - spaCy  
@@ -144,9 +158,6 @@ NLP
   http://www.statmt.org/moses/
   - GIZA++  
   http://www.statmt.org/moses/giza/GIZA++.html
-- Visualization for NLP
-  - scattertext  
-  https://github.com/JasonKessler/scattertext
 - Dialog
   - ParlAI: a framework for dialog AI research  
   https://github.com/facebookresearch/ParlAI
@@ -157,6 +168,12 @@ NLP
   - Faiss: A library for efficient similarity search  
   https://code.facebook.com/posts/1373769912645926/faiss-a-library-for-efficient-similarity-search/
 
+Visualization
+- scattertext  
+  https://github.com/JasonKessler/scattertext
+- Picasso: A free open-source visualizer for Convolutional Neural Networks  
+  https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5
+
 ## Implementations
 NER
 - (Lample 2016)  
@@ -166,6 +183,8 @@ https://github.com/clab/stack-lstm-ner (dynet)
 Word Embedding
 - (Chen 2015) CWE  
 https://github.com/Leonard-Xu/CWE
+- (Ling 2015) C2W  
+https://github.com/wlin12/JNN
 
 NMT
 - (Caglayan 2017) NMTPY  
