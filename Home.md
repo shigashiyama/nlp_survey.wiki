@@ -180,6 +180,10 @@ NER
 https://github.com/glample/tagger (Theano)  
 https://github.com/clab/stack-lstm-ner (dynet)
 
+Word Segmentation
+- (Yang 2017)  
+https://github.com/jiesutd/RichWordSegmentor
+
 Word Embedding
 - (Chen 2015) CWE  
 https://github.com/Leonard-Xu/CWE
