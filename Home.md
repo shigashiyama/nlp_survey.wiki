@@ -183,6 +183,8 @@ https://github.com/clab/stack-lstm-ner (dynet)
 Word Segmentation
 - (Yang 2017)  
 https://github.com/jiesutd/RichWordSegmentor
+- (Zhang 2016)  
+https://github.com/SUTDNLP/NNSegmentation
 
 Word Embedding
 - (Chen 2015) CWE  
