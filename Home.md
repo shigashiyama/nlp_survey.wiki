@@ -60,11 +60,10 @@ NLP
   - WordNet  
   https://wordnet.princeton.edu/
 - Linguistic Analysis
-  - 京大-NTT 解析済みブログコーパス 他  
+    - 京都大学-NTT：解析済みブログコーパス 他  
   http://nlp.ist.i.kyoto-u.ac.jp/kuntt/
-- Dependency Parsing
-  - 日本語係り受けコーパス (Japanese Dependency Corpus)   
-  http://www.ar.media.kyoto-u.ac.jp/data/word-dep/
+  - 京都大学 大学術情報メディアセンター：Japanese Dependency Corpus, Japanese Wikification Corpora 他  
+  http://www.ar.media.kyoto-u.ac.jp/data/
   - Universal Dependencies
   http://universaldependencies.org/
 - RTE
