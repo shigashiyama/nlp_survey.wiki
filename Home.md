@@ -145,7 +145,7 @@ NLP
   - fastText  
   https://github.com/facebookresearch/fastText
 - Topic modeling
-  gensim  
+  - gensim  
   https://radimrehurek.com/gensim/apiref.html
 - NMT
   - OpenNMT  
@@ -186,7 +186,12 @@ Word embedding
   - (Gerz 2016) SimVerb-3500  
   http://people.ds.cam.ac.uk/dsg40/simverb.html
 - analogy
-  - 
+  - (Mikolov 2013) Google analogy test set: contained in word2vec repogitory
+- pre-trained word embedding models
+  - 東北大学 乾・岡崎研究室：日本語 Wikipedia エンティティベクトル  
+  http://www.cl.ecei.tohoku.ac.jp/~m-suzuki/jawiki_vector/
+  - 白ヤギコーポレーション：word2vecの学習済み日本語モデル  
+  http://aial.shiroyagi.co.jp/2017/02/japanese-word2vec-model-builder/
 
 Visualization
 - scattertext  
