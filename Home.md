@@ -167,6 +167,27 @@ NLP
   - Faiss: A library for efficient similarity search  
   https://code.facebook.com/posts/1373769912645926/faiss-a-library-for-efficient-similarity-search/
 
+Word embedding
+- word similarity
+  - (Sakaizawa 2017) 日本語単語類似度データセット  
+  https://github.com/tmu-nlp/JapaneseWordSimilarityDataset/blob/master/README.md
+  - (Finkelstein 2002) The WordSimilarity-353 Test Collection  
+  http://www.cs.technion.ac.il/~gabr/resources/data/wordsim353/wordsim353.html
+  - (Bruni 2012) The MEN Test Collection  
+  https://staff.fnwi.uva.nl/e.bruni/MEN
+  - (Hunag 2012) SCWS  
+  http://ai.stanford.edu/~ehhuang/
+  - (Luong 2013) LX-Rare Word Similarity Dataset  
+  http://metashare.metanet4u.eu/repository/browse/lx-rare-word-similarity-dataset/f8dd0332e6d911e6a2aa782bcb074135a226cf379cf746a8976dd3420f5a2813/
+  - (Hill 2014) SimLex-999
+  https://www.cl.cam.ac.uk/~fh295/simlex.html
+  - (Baker 2014) Verb Similarity Dataset  
+  https://ie.technion.ac.il/~roiri/
+  - (Gerz 2016) SimVerb-3500  
+  http://people.ds.cam.ac.uk/dsg40/simverb.html
+- analogy
+  - 
+
 Visualization
 - scattertext  
   https://github.com/JasonKessler/scattertext
