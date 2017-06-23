@@ -61,9 +61,11 @@ http://research.nii.ac.jp/ntcir/data/data-ja.html
   http://ahclab.naist.jp/resource/jppdb/
 
 ### Word embedding
-- word similarity
+- word similarity dataset
   - (Sakaizawa 2017) 日本語単語類似度データセット  
   https://github.com/tmu-nlp/JapaneseWordSimilarityDataset/blob/master/README.md
+  - (Chen 2015) Chinese wordsim and analogy dataset  
+  https://github.com/Leonard-Xu/CWE/tree/master/data
   - (Finkelstein 2002) The WordSimilarity-353 Test Collection  
   http://www.cs.technion.ac.il/~gabr/resources/data/wordsim353/wordsim353.html
   - (Bruni 2012) The MEN Test Collection  
@@ -78,7 +80,7 @@ http://research.nii.ac.jp/ntcir/data/data-ja.html
   https://ie.technion.ac.il/~roiri/
   - (Gerz 2016) SimVerb-3500  
   http://people.ds.cam.ac.uk/dsg40/simverb.html
-- analogy
+- analogy task dataset
   - (Mikolov 2013) Google analogy test set: contained in word2vec repogitory
 - pre-trained word embedding models
   - chakin - downloader for pre-trained word vectors  
