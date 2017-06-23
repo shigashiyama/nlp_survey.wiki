@@ -61,43 +61,6 @@ http://research.nii.ac.jp/ntcir/data/data-ja.html
   http://ahclab.naist.jp/resource/jppdb/
 
 ### Word embedding
-- Word similarity dataset
-  - (Sakaizawa 2017) 日本語単語類似度データセット  
-  https://github.com/tmu-nlp/JapaneseWordSimilarityDataset/blob/master/README.md
-  - (Finkelstein 2002) The WordSimilarity-353 Test Collection  
-  http://www.cs.technion.ac.il/~gabr/resources/data/wordsim353/wordsim353.html
-  - (Bruni 2012) The MEN Test Collection  
-  https://staff.fnwi.uva.nl/e.bruni/MEN
-  - (Hunag 2012) SCWS  
-  http://ai.stanford.edu/~ehhuang/
-  - (Luong 2013) LX-Rare Word Similarity Dataset  
-  http://metashare.metanet4u.eu/repository/browse/lx-rare-word-similarity-dataset/f8dd0332e6d911e6a2aa782bcb074135a226cf379cf746a8976dd3420f5a2813/
-  - (Hill 2014) SimLex-999
-  https://www.cl.cam.ac.uk/~fh295/simlex.html
-  - (Baker 2014) Verb Similarity Dataset  
-  https://ie.technion.ac.il/~roiri/
-  - (Gerz 2016) SimVerb-3500  
-  http://people.ds.cam.ac.uk/dsg40/simverb.html
-- Analogy dataset
-  - (Mikolov 2013) Google analogy test set: contained in word2vec repogitory
-- Pre-trained word embedding models
-  - 東北大学 乾・岡崎研究室：日本語 Wikipedia エンティティベクトル  
-  http://www.cl.ecei.tohoku.ac.jp/~m-suzuki/jawiki_vector/
-  - 白ヤギコーポレーション：word2vecの学習済み日本語モデル  
-  http://aial.shiroyagi.co.jp/2017/02/japanese-word2vec-model-builder/
-
-### Other resources
-- Image captioning
-  - STAIR Captions  
-  https://stair-lab-cit.github.io/STAIR-captions-web/?utm_campaign=Revue%20newsletter&utm_medium=Newsletter&utm_source=revue
-- Computer Vision
-  - ImageNet  
-  http://www.image-net.org/
-- Audio Recognition
-  - AudioSet  
-https://research.google.com/audioset/
-
-Word embedding
 - word similarity
   - (Sakaizawa 2017) 日本語単語類似度データセット  
   https://github.com/tmu-nlp/JapaneseWordSimilarityDataset/blob/master/README.md
@@ -124,6 +87,18 @@ Word embedding
   http://www.cl.ecei.tohoku.ac.jp/~m-suzuki/jawiki_vector/
   - 白ヤギコーポレーション：word2vecの学習済み日本語モデル  
   http://aial.shiroyagi.co.jp/2017/02/japanese-word2vec-model-builder/
+
+### Other resources
+- Image captioning
+  - STAIR Captions  
+  https://stair-lab-cit.github.io/STAIR-captions-web/?utm_campaign=Revue%20newsletter&utm_medium=Newsletter&utm_source=revue
+- Computer Vision
+  - ImageNet  
+  http://www.image-net.org/
+- Audio Recognition
+  - AudioSet  
+https://research.google.com/audioset/
+
 --------
 
 ## Tools
@@ -233,7 +208,8 @@ https://github.com/wlin12/JNN
 ### Deep Learning Framework
 - MXNet  
   http://mxnet.io/
-- dynet
+- dynet  
+  https://github.com/clab/dynet
 
 ### Reinforcement learning and dialog
 - OpenAI Baselines  
