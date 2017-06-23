@@ -191,7 +191,12 @@ https://github.com/wlin12/JNN
   http://www.statmt.org/moses/giza/GIZA++.html
 
 ### Preprocess for NLP
-- Data Processor
+- Data Preprocessor
+  - WikiExtractor  
+  https://github.com/attardi/wikiextractor
+  - nwc-toolkit  
+  https://code.google.com/archive/p/nwc-toolkit/  
+  https://github.com/xen/nwc-toolkit
   - Chazutsu  
   https://github.com/chakki-works/chazutsu
 - Annotation
