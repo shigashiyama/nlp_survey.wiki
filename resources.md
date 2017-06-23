@@ -84,6 +84,10 @@ http://research.nii.ac.jp/ntcir/data/data-ja.html
   - chakin - downloader for pre-trained word vectors  
   https://github.com/chakki-works/chakin  
   http://qiita.com/Hironsan/items/85b281270671dde3555d
+  - word2vec google news model  
+  https://github.com/mmihaltz/word2vec-GoogleNews-vectors
+  - fastText - Pre-trained word vectors  
+  https://github.com/facebookresearch/fastText/blob/master/pretrained-vectors.md
   - 東北大学 乾・岡崎研究室：日本語 Wikipedia エンティティベクトル  
   http://www.cl.ecei.tohoku.ac.jp/~m-suzuki/jawiki_vector/
   - 白ヤギコーポレーション：word2vecの学習済み日本語モデル  
