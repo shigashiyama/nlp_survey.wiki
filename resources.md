@@ -82,7 +82,8 @@ http://research.nii.ac.jp/ntcir/data/data-ja.html
   - (Mikolov 2013) Google analogy test set: contained in word2vec repogitory
 - pre-trained word embedding models
   - chakin - downloader for pre-trained word vectors  
-  https://github.com/chakki-works/chakin
+  https://github.com/chakki-works/chakin  
+  http://qiita.com/Hironsan/items/85b281270671dde3555d
   - 東北大学 乾・岡崎研究室：日本語 Wikipedia エンティティベクトル  
   http://www.cl.ecei.tohoku.ac.jp/~m-suzuki/jawiki_vector/
   - 白ヤギコーポレーション：word2vecの学習済み日本語モデル  
