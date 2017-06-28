@@ -126,6 +126,8 @@ https://research.google.com/audioset/
   https://emorynlp.github.io/nlp4j/
   - spaCy  
   https://spacy.io/
+  - Natural Language Toolkit (NLTK)  
+  http://www.nltk.org/
   - Stanford NLP Group  
   https://nlp.stanford.edu/software/  
   https://github.com/stanfordnlp
@@ -151,8 +153,6 @@ https://research.google.com/audioset/
   http://www.tkl.iis.u-tokyo.ac.jp/~ynaga/jdepp/
   - 中・長単位解析器 Comainu  
   http://comainu.org/
-  - Natural Language Toolkit (NLTK)  
-  http://www.nltk.org/
 - Tokenization
   - SentencePiece  
   https://github.com/google/sentencepiece
