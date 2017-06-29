@@ -10,6 +10,13 @@ http://research.nii.ac.jp/ntcir/data/data-ja.html
 
 ### Text corpus
 - Linguistic analysis
+  - 現代日本語書き言葉均衡コーパス (BCCWJ)  
+  http://pj.ninjal.ac.jp/corpus_center/bccwj/dvd-index.html
+    - BCCWJ-DepPara (文節単位係り受け・並列構造アノテーションデータ)  
+      https://github.com/masayu-a/BCCWJ-DepPara2  
+      http://www.anlp.jp/proceedings/annual_meeting/2013/pdf_dir/X1-2.pdf
+    - BCCWJ NEコーパス  
+      https://sites.google.com/site/projectnextnlpne/
   - 京都大学 黒橋・河原研究室  
     http://nlp.ist.i.kyoto-u.ac.jp/index.php?NLP%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9
     - 京都大学テキストコーパス
