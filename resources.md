@@ -9,7 +9,7 @@ http://www.gsk.or.jp/catalog/
 http://research.nii.ac.jp/ntcir/data/data-ja.html
 
 ### Text corpus
-- Linguistic analysis
+- Japanese linguistic analysis
   - 現代日本語書き言葉均衡コーパス (BCCWJ)  
   http://pj.ninjal.ac.jp/corpus_center/bccwj/dvd-index.html
     - BCCWJ-DepPara (文節単位係り受け・並列構造アノテーションデータ)  
@@ -28,6 +28,14 @@ http://research.nii.ac.jp/ntcir/data/data-ja.html
   - 京都大学情報学研究科--NTTコミュニケーション科学基礎研究所 共同研究ユニット  
     http://nlp.ist.i.kyoto-u.ac.jp/kuntt/
     - 解析済みブログコーパス etc.
+- Chinese linguistic analysis
+  - [Weibo] NLPCC-ICCPOL 2016 Shared Task: Chinese Word Segmentation for Weibo Text  
+    https://github.com/FudanNLP/NLPCC-WordSeg-Weibo
+  - [AS, CityU, PKU, MSR] Second International Chinese Word Segmentation Bakeoff  
+    http://sighan.cs.uchicago.edu/bakeoff2005/
+  - [CTB6] Chinese Treebank 6.0  
+    https://catalog.ldc.upenn.edu/LDC2007T36
+- Multilingual linguistic analysis
   - Universal Dependencies  
     http://universaldependencies.org/
 - RTE
