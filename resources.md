@@ -139,6 +139,7 @@ https://research.google.com/audioset/
   https://radimrehurek.com/gensim/apiref.html
   - NLP4J - NLP Toolkit for JVM Languages  
   https://emorynlp.github.io/nlp4j/
+    - (Choi 2016)
   - spaCy  
   https://spacy.io/
   - Natural Language Toolkit (NLTK)  
@@ -175,7 +176,7 @@ https://research.google.com/audioset/
   - NeuroNER  
   https://github.com/Franck-Dernoncourt/NeuroNER
   - (Lample 2016)  
-  https://github.com/glample/tagger (Theano)
+  https://github.com/glample/tagger (Theano)  
   https://github.com/clab/stack-lstm-ner (dynet)
 
 ### Word Embedding
