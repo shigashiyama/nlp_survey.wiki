@@ -9,6 +9,9 @@ http://www.gsk.or.jp/catalog/
 http://research.nii.ac.jp/ntcir/data/data-ja.html
 
 ### Text corpus
+- Large-scale raw text
+  - WaCky  
+  http://wacky.sslmit.unibo.it/doku.php
 - Japanese linguistic analysis
   - 現代日本語書き言葉均衡コーパス (BCCWJ)  
   http://pj.ninjal.ac.jp/corpus_center/bccwj/dvd-index.html
@@ -38,6 +41,9 @@ http://research.nii.ac.jp/ntcir/data/data-ja.html
 - Multilingual linguistic analysis
   - Universal Dependencies  
     http://universaldependencies.org/
+- Language Modeling
+  - One Billion Word Benchmark  
+  https://github.com/ciprian-chelba/1-billion-word-language-modeling-benchmark
 - RTE
   - The Stanford Natural Language Inference (SNLI) Corpus  
   https://nlp.stanford.edu/projects/snli/
@@ -46,6 +52,8 @@ http://research.nii.ac.jp/ntcir/data/data-ja.html
   http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/index.html
   - Graham Neubig：日本語対訳データ  
   http://www.phontron.com/japanese-translation-data.php?lang=ja
+  - small_parallel_enja: 50k En/Ja Parallel Corpus for Testing SMT Methods  
+  https://github.com/odashi/small_parallel_enja
   - OPUS - the open parallel corpus  
   http://opus.lingfil.uu.se/
 - QA
@@ -95,6 +103,9 @@ http://research.nii.ac.jp/ntcir/data/data-ja.html
   https://ie.technion.ac.il/~roiri/
   - (Gerz 2016) SimVerb-3500  
   http://people.ds.cam.ac.uk/dsg40/simverb.html
+- phrase similarity dataset
+  Relational pattern similarity dataset  
+  https://github.com/takase/relPatSim
 - analogy task dataset
   - (Mikolov 2013) Google analogy test set: contained in word2vec repogitory
 - pre-trained word embedding models
@@ -233,7 +244,11 @@ https://github.com/wlin12/JNN
 - Picasso: A free open-source visualizer for Convolutional Neural Networks  
   https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5
 
-### Deep Learning Framework
+### Deep learning framework and implementations
+- TensorFlow implementations  
+  https://github.com/tensorflow/models
+  - Language Model on 1B Word Benchmark  
+    https://github.com/tensorflow/models/tree/master/lm_1b
 - MXNet  
   http://mxnet.io/
 - dynet  
