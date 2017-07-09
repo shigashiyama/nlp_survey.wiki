@@ -131,6 +131,8 @@ http://research.nii.ac.jp/ntcir/data/data-ja.html
 - Audio Recognition
   - AudioSet  
 https://research.google.com/audioset/
+  - 声優統計コーパス  
+  http://voice-statistics.github.io/
 
 --------
 
