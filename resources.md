@@ -41,6 +41,17 @@ http://research.nii.ac.jp/ntcir/data/data-ja.html
 - Multilingual linguistic analysis
   - Universal Dependencies  
     http://universaldependencies.org/
+- Named entity recognition / classification
+  - 「拡張固有表表現＋Wikipedia」データ  
+  http://www.languagecraft.com/enew/
+  - GSK2014-A 拡張固有表現タグ付きコーパス (BCCWJ コアデータ, 毎日新聞'95)  
+  http://www.gsk.or.jp/catalog/gsk2014-a/
+  - FIGER  
+  https://github.com/xiaoling/figer
+  - FNET - preprocessor for BBN, OntoNote, WIki data  
+    (Abhishek 2017)  
+    https://github.com/abhipec/fnet
+https://github.com/abhipec/fnet
 - Language Modeling
   - One Billion Word Benchmark  
   https://github.com/ciprian-chelba/1-billion-word-language-modeling-benchmark
@@ -191,6 +202,9 @@ https://research.google.com/audioset/
   - (Lample 2016)  
   https://github.com/glample/tagger (Theano)  
   https://github.com/clab/stack-lstm-ner (dynet)
+- NE classification
+  - (Shimaoka 2017)  
+  https://github.com/shimaokasonse/NFGEC
 
 ### Word Embedding
 - word2vec  
