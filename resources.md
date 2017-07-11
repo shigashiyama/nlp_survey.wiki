@@ -7,6 +7,8 @@
 http://www.gsk.or.jp/catalog/
 - NTCIR：テストコレクション一覧  
 http://research.nii.ac.jp/ntcir/data/data-ja.html
+- 日本の言語資源・ツールのカタログ  
+https://www.jaist.ac.jp/project/NLP_Portal/doc/LR/lr-cat-j.html
 
 ### Text corpus
 - Large-scale raw text
@@ -16,10 +18,14 @@ http://research.nii.ac.jp/ntcir/data/data-ja.html
   - 現代日本語書き言葉均衡コーパス (BCCWJ)  
   http://pj.ninjal.ac.jp/corpus_center/bccwj/dvd-index.html
     - BCCWJ-DepPara (文節単位係り受け・並列構造アノテーションデータ)  
-      https://github.com/masayu-a/BCCWJ-DepPara2  
-      http://www.anlp.jp/proceedings/annual_meeting/2013/pdf_dir/X1-2.pdf
+    https://github.com/masayu-a/BCCWJ-DepPara2  
+    http://www.anlp.jp/proceedings/annual_meeting/2013/pdf_dir/X1-2.pdf
     - BCCWJ NEコーパス  
-      https://sites.google.com/site/projectnextnlpne/
+    https://sites.google.com/site/projectnextnlpne/
+    - 日本語Wikificationコーパス  
+    http://www.cl.ecei.tohoku.ac.jp/jawikify/
+    - Project Next NLP 形態素解析班 (id list of BCCWJ test data)  
+    http://plata.ar.media.kyoto-u.ac.jp/mori/research/topics/PST/NextNLP.html
   - 京都大学 黒橋・河原研究室  
     http://nlp.ist.i.kyoto-u.ac.jp/index.php?NLP%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9
     - 京都大学テキストコーパス
@@ -31,6 +37,8 @@ http://research.nii.ac.jp/ntcir/data/data-ja.html
   - 京都大学情報学研究科--NTTコミュニケーション科学基礎研究所 共同研究ユニット  
     http://nlp.ist.i.kyoto-u.ac.jp/kuntt/
     - 解析済みブログコーパス etc.
+  - 首都大日本語 Twitter コーパス  
+    https://github.com/tmu-nlp/TwitterCorpus
 - Chinese linguistic analysis
   - [Weibo] NLPCC-ICCPOL 2016 Shared Task: Chinese Word Segmentation for Weibo Text  
     https://github.com/FudanNLP/NLPCC-WordSeg-Weibo
@@ -191,6 +199,8 @@ https://research.google.com/audioset/
   https://taku910.github.io/cabocha/
   - J.DepP - C++ implementation of Japanese Dependency Parsers  
   http://www.tkl.iis.u-tokyo.ac.jp/~ynaga/jdepp/
+  - EDA 係り受け解析器  
+  http://plata.ar.media.kyoto-u.ac.jp/tool/EDA/
   - 中・長単位解析器 Comainu  
   http://comainu.org/
 - Tokenization
