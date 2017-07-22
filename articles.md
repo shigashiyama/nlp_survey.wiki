@@ -19,6 +19,8 @@
 - RNN
   - A Beginner’s Guide to Recurrent Networks and LSTMs  
   https://deeplearning4j.org/lstm.html
+  - How to Prepare Sequence Prediction for Truncated Backpropagation Through Time in Keras  
+  http://machinelearningmastery.com/truncated-backpropagation-through-time-in-keras/
   - RNN Training Tips and Tricks  
   https://medium.com/towards-data-science/rnn-training-tips-and-tricks-2bf687e67527
   - Tips for Training Recurrent Neural Networks  
