@@ -1,4 +1,6 @@
 # Technical Articles
+
+### Neural network
 - NN basics and tips
   - 誤差逆伝播法のノート  
   http://qiita.com/Ugo-Nama/items/04814a13c9ea84978a4c
@@ -6,14 +8,21 @@
   http://qiita.com/tokkuman/items/1944c00415d129ca0ee9
   - 深層学習：ハイパーパラメータの設定に迷っている人へ  
   http://s0sem0y.hatenablog.com/entry/2016/11/13/035443
-  - RNN Training Tips and Tricks  
-  https://medium.com/towards-data-science/rnn-training-tips-and-tricks-2bf687e67527
-- NLP
-  - Natural Language Processing: Introduction Introduction to Syntactic Syntactic Parsing  
-  http://disi.unitn.it/moschitti/Teaching-slides/NLP-IR/NLP-Parsing.pdf
+  - CS231n: Neural Networks Part 3: Learning and Evaluation  
+  http://cs231n.github.io/neural-networks-3/
 - CNN
+  - 自然言語処理における畳み込みニューラルネットワークを理解する  
+  http://tkengo.github.io/blog/2016/03/11/understanding-convolutional-neural-networks-for-nlp/
+    - 元記事：http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp
   - Convolutional Methods for Text  
   https://medium.com/@TalPerry/convolutional-methods-for-text-d5260fd5675f
+- RNN
+  - A Beginner’s Guide to Recurrent Networks and LSTMs  
+  https://deeplearning4j.org/lstm.html
+  - RNN Training Tips and Tricks  
+  https://medium.com/towards-data-science/rnn-training-tips-and-tricks-2bf687e67527
+  - Tips for Training Recurrent Neural Networks  
+  http://danijar.com/tips-for-training-recurrent-neural-networks/
 - LSTM
   - LSTMネットワークの概要  
   http://qiita.com/KojiOhki/items/89cd7b69a8a6239d67ca
@@ -21,12 +30,21 @@
   http://qiita.com/t_Signull/items/21b82be280b46f467d1b
   - 再帰型ネットワークと長・短期記憶についての初心者ガイド  
   https://deeplearning4j.org/ja/lstm
-- Other NN models
+- Other models
   - 論文解説 Memory Networks (MemNN)  
   http://deeplearning.hatenablog.com/entry/memory_networks
-- NMT
-  - 【前編】深層学習による自然言語処理 - ニューラル機械翻訳への理論 -  
-  http://deeplearning.hatenablog.com/entry/neural_machine_translation_theory
-- MTL
-  - An Overview of Multi-Task Learning in Deep Neural Networks  
-  http://sebastianruder.com/multi-task/
+- Visualization
+  - 高次元のデータを可視化するt-SNEの効果的な使い方  
+  https://deepage.net/machine_learning/2017/03/08/tsne.html
+
+### NLP
+- Natural Language Processing: Introduction Introduction to Syntactic Syntactic Parsing  
+http://disi.unitn.it/moschitti/Teaching-slides/NLP-IR/NLP-Parsing.pdf
+
+### NMT
+- 【前編】深層学習による自然言語処理 - ニューラル機械翻訳への理論 -  
+http://deeplearning.hatenablog.com/entry/neural_machine_translation_theory
+
+### Multi-task learning
+- An Overview of Multi-Task Learning in Deep Neural Networks  
+http://sebastianruder.com/multi-task/
