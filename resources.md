@@ -217,16 +217,20 @@ https://research.google.com/audioset/
   https://github.com/shimaokasonse/NFGEC
 
 ### Word Embedding
-- word2vec  
-https://code.google.com/archive/p/word2vec/
-- fastText  
-https://github.com/facebookresearch/fastText
-- GloVe  
-https://nlp.stanford.edu/projects/glove/
-- (Chen 2015) CWE  
-https://github.com/Leonard-Xu/CWE
-- (Ling 2015) C2W  
-https://github.com/wlin12/JNN
+- Word embedding
+  - word2vec  
+  https://code.google.com/archive/p/word2vec/
+  - fastText  
+  https://github.com/facebookresearch/fastText
+  - GloVe  
+  https://nlp.stanford.edu/projects/glove/
+  - (Chen 2015) CWE  
+  https://github.com/Leonard-Xu/CWE
+  - (Ling 2015) C2W  
+  https://github.com/wlin12/JNN
+- Sentence embedding
+  - (Conneau 2017)
+  https://github.com/facebookresearch/SentEval
 
 ### Machine Translation
 - NMT
