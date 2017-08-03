@@ -39,6 +39,9 @@ https://www.jaist.ac.jp/project/NLP_Portal/doc/LR/lr-cat-j.html
     - 解析済みブログコーパス etc.
   - 首都大日本語 Twitter コーパス  
     https://github.com/tmu-nlp/TwitterCorpus
+  - クックパッドデータセット / フローグラフコーパス  
+    http://www.nii.ac.jp/dsc/idr/cookpad/cookpad.html  
+    http://www.ar.media.kyoto-u.ac.jp/data/recipe/
 - Chinese linguistic analysis
   - [Weibo] NLPCC-ICCPOL 2016 Shared Task: Chinese Word Segmentation for Weibo Text  
     https://github.com/FudanNLP/NLPCC-WordSeg-Weibo
