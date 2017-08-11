@@ -52,6 +52,8 @@ https://www.jaist.ac.jp/project/NLP_Portal/doc/LR/lr-cat-j.html
 - Multilingual linguistic analysis
   - Universal Dependencies  
     http://universaldependencies.org/
+  - CoNLL 2017 Shared Task - Automatically Annotated Raw Texts and Word Embeddings
+    https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-1989
 - Named entity recognition / classification
   - 「拡張固有表表現＋Wikipedia」データ  
   http://www.languagecraft.com/enew/
