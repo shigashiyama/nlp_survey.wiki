@@ -1,6 +1,6 @@
 # Technical Articles
 
-### Neural network
+### Neural networks
 - NN basics and tips
   - 誤差逆伝播法のノート  
   http://qiita.com/Ugo-Nama/items/04814a13c9ea84978a4c
@@ -10,6 +10,9 @@
   http://s0sem0y.hatenablog.com/entry/2016/11/13/035443
   - CS231n: Neural Networks Part 3: Learning and Evaluation  
   http://cs231n.github.io/neural-networks-3/
+- NN for NLP
+  - Deep Learning for NLP Best Practices  
+    http://ruder.io/deep-learning-nlp-best-practices/
 - CNN
   - 自然言語処理における畳み込みニューラルネットワークを理解する  
   http://tkengo.github.io/blog/2016/03/11/understanding-convolutional-neural-networks-for-nlp/
@@ -40,8 +43,9 @@
   https://deepage.net/machine_learning/2017/03/08/tsne.html
 
 ### NLP
-- Natural Language Processing: Introduction Introduction to Syntactic Syntactic Parsing  
-http://disi.unitn.it/moschitti/Teaching-slides/NLP-IR/NLP-Parsing.pdf
+- Fundamental NLP Tasks
+  - Natural Language Processing: Introduction Introduction to Syntactic Syntactic Parsing  
+    http://disi.unitn.it/moschitti/Teaching-slides/NLP-IR/NLP-Parsing.pdf
 
 ### NMT
 - 【前編】深層学習による自然言語処理 - ニューラル機械翻訳への理論 -  
