@@ -13,6 +13,8 @@
 - NN for NLP
   - Deep Learning for NLP Best Practices  
     http://ruder.io/deep-learning-nlp-best-practices/
+  - Named Entity Recognition and the Road to Deep Learning  
+    http://nlp.town/blog/ner-and-the-road-to-deep-learning/
 - CNN
   - 自然言語処理における畳み込みニューラルネットワークを理解する  
   http://tkengo.github.io/blog/2016/03/11/understanding-convolutional-neural-networks-for-nlp/
