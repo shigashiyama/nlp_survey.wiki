@@ -1,5 +1,10 @@
 # Technical Articles
 
+### Conference report
+- 2017
+  - Four deep learning trends from ACL 2017  
+    http://www.abigailsee.com/2017/08/30/four-deep-learning-trends-from-acl-2017-part-1.html
+
 ### Neural networks
 - NN basics and tips
   - 誤差逆伝播法のノート  
@@ -40,6 +45,8 @@
 - Other models
   - 論文解説 Memory Networks (MemNN)  
   http://deeplearning.hatenablog.com/entry/memory_networks
+  - How to Train a GAN? Tips and tricks to make GANs work
+  https://github.com/soumith/ganhacks
 - Visualization
   - 高次元のデータを可視化するt-SNEの効果的な使い方  
   https://deepage.net/machine_learning/2017/03/08/tsne.html
