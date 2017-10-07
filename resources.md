@@ -9,11 +9,15 @@ http://www.gsk.or.jp/catalog/
 http://research.nii.ac.jp/ntcir/data/data-ja.html
 - 日本の言語資源・ツールのカタログ  
 https://www.jaist.ac.jp/project/NLP_Portal/doc/LR/lr-cat-j.html
+- Datasets for Natural Language Processing
+https://machinelearningmastery.com/datasets-natural-language-processing/
 
 ### Text corpus
 - Large-scale raw text
   - WaCky  
   http://wacky.sslmit.unibo.it/doku.php
+  - Chinese Gigaword 5th Edition
+  https://catalog.ldc.upenn.edu/ldc2011t13
 - Japanese linguistic analysis
   - 現代日本語書き言葉均衡コーパス (BCCWJ)  
   http://pj.ninjal.ac.jp/corpus_center/bccwj/dvd-index.html
@@ -257,6 +261,10 @@ https://research.google.com/audioset/
   http://www.statmt.org/moses/
   - GIZA++  
   http://www.statmt.org/moses/giza/GIZA++.html
+
+### Other NLP techniques
+- Knowledge Graph Embeddings including TransE, TransH, TransR and PTransE  
+  https://github.com/thunlp/KB2E
 
 ### Preprocess for NLP
 - Data Preprocessor
