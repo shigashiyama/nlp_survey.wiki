@@ -1,0 +1,139 @@
+# 日本語・中国語単語分割のサーベイ
+
+## 日本語単語分割
+### 統計的手法
+
+日本語における単語分割は，形態素解析として品詞付与と同時に行うことが多い．統計的手法に基づく代表的な形態素解析ツールには，MeCab (Kudo 2004)，kytea (Neubig 2011)，JUMAN (Kurohashi 1994)/JUMAN++ (Morita 2015) がある．
+
+MeCab，JUMAN/JUMAN++では，形態素辞書 (単語と品詞の対を1エントリとする辞書) に基づき単語分割と品詞推定を同時に行う． 入力文に対する単語ラティスを辞書を基に構築し，スコアが最大となるラティス上のパスを求めることで，最適な単語・品詞対の系列を出力する． なお，JUMAN の後継である JUMAN++ では，ラティス上のパスのスコアの計算に RNNLM (Recurrent Neural Network Language Model) を利用している．
+
+Kyteaでは，単語分割と品詞付与をパイプライン的に解く．文字列を入力に単語境界ラベルを推定することで単語分割を行い，得られた単語列を入力に品詞ラベルを推定することで品詞付与を行っている．
+
+### ニューラル手法：文字ベース
+
+#### (Kitagawa 2017)
+
+- モデル：LSTM + FF
+- 素性：文字，文字 n-gram (n=2,3)，文字種；辞書素性 (訓練データのみ使用)
+
+## 中国語単語分割
+### ニューラル手法：文字ベース
+
+(Chen 2015)
+
+- モデル：LSTM-CRF (2層LSTM)
+- 素性：文字，文字 bigram
+- 事前学習：文字 unigram by word2vec，文字 bigram (unigram の平均)
+- リソース：イディオム辞書による前処理
+- 損失：max-margin
+- ソース：
+
+(Chen 2016)
+
+- モデル： embeddings -> CNN and Highwey -> Bi-LSTM-CRF
+- 素性：文字，文字 bigram
+- 事前学習：文字 unigram by word2vec，文字 bigram (unigram の平均)
+- マルチタスク：単語分割+品詞付与 (結合タグ)
+- 学習：max-margin
+- ソース
+
+(Liu 2016)
+
+- モデル：Neural Semi-CRF
+  - Input rep：unit embedding -> FF-BLSTM-FF
+  - Segment rep：input rep -> SComp (SRNN, SCNN or SCONCATE)
+  - Segment rep + Segment emb + label emb -> FF
+- 素性
+  - unit embedding (w/ and w/o fine tuning)，segment embedding，label embedding
+  - CWS: char, word / NER: word, NE
+- 事前学習：unit and segment embeddings by (Ling 2015)
+
+(Chen 2017)
+
+- モデル
+  - Bi-DAGLSTM-CRF
+  - 訓練データの語彙リストから DAG (単語ラティス) を構築．
+    該当文字を終端とする複数の単語分の
+- 素性：文字，文字 bi-gram (-1:0, 0:1)
+- 事前学習： word2vec
+- 学習：max-margin
+- その他：In-vocabulary word dropout - 一定確率で単語に <UNK> を割り当てる
+
+(Shao 2017)
+
+- モデル：Bi-GRU-CRF
+- 素性：文字，文字 n-gram (n=2~5)，部首，文字画像 (CNN 利用)
+- 事前学習：文字 unigram by GloVe
+- マルチタスク：単語分割+品詞付与 (結合タグ)
+- その他：ensemble decoding (複数モデルの平均スコア)
+- ソース：https://github.com/yanshao9798/tagger
+
+(Zhou 2017)
+
+### ニューラル手法：単語ベース
+
+(Cai 2016)
+
+- モデル：単語スコア+リンクスコアを計算する NN
+  - 単語スコア：WE->weight vector
+  - リンクスコア：WE->LSTM->weight vector
+- 素性：文字から GCNN (Gated Combination NN) で構成した単語 embedding
+- 事前学習：文字 by word2vec
+- 学習：beamsearch，max-margin
+- ソース：https://github.com/jcyk/CWS (TensorFlow)
+
+(Zhang 2016)
+
+- モデル：transition-based; FF
+- 素性
+  - (recognized) word sequence: word emb -> FF -> LSTM
+  - character sequence: char emb ○ char bi-gram emb -> FF -> Bi-LSTM
+  - action sequence: action emb -> FF -> LSTM
+- 事前学習：文字，文字 bi-gram，単語 by word2vec
+- 学習：beamsearch，max-margin
+- ソース：https://github.com/SUTDNLP/NNTransitionSegmentor
+
+(Yang 2017)
+
+- モデル：transition-based; FF
+- 素性
+  - imcoming words: char emb -> FF (window 5) and/or Bi-LSTM
+  - partial word: char emb (-1:0) ○ length emb
+  - recognized words: char emb (-2:-1) -> FF
+- 事前学習: FF for 5 window character embeddings
+  - Punctuation: 入力5文字の2，3文字目間に括弧があるかを予測
+  - Automatically segmented text
+  - Heterogeneous training data: 分割基準の異なる複数データ
+  - POS data
+- 学習：beamsearch，max-margin
+- ソース：https://github.com/jiesutd/RichWordSegmentor
+
+(Kurita 2017)
+
+## References
+
+### JP:Statistical
+- T. Kudo, Applying Conditional Random Fields to Japanese Morphological Analysis, EMNLP, 2004
+- G. Neubig, Pointwise prediction for robust, adaptable Japanese morphological analysis, NAACL-HLT, 2011
+- S. Kurohashi, Improvements of Japanese morphological analyzer JUMAN, Proceedings of the Workshop on Sharable Natural Language Resources, 1994
+- H. Morita, Morphological Analysis for Unsegmented Languages using Recurrent Neural Network Language Model, EMNLP, 2015
+
+### JP:Neural
+- Y. Kitagawa, Long Short-Term Memory for Japanese Word Segmentation, arXiv, 2017
+
+### ZH:Neural:Character-based
+- X. Chen, Long Short-Term Memory Neural Networks for Chinese Word Segmentation, EMNLP, 2015
+- X. Chen, A Feature-Enriched Neural Model for Joint Chinese Word Segmentation and Part-of-Speech Tagging, arXiv, 2016
+- Y. Shao, Character-based Joint Segmentation and POS Tagging for Chinese using Bidirectional RNN-CRF, arXiv, 2017
+- X. Chen, DAG-based Long Short-Term Memory for Neural Word Segmentation, arXiv, 2017
+- H. Zhou, Word-Context Character Embeddings for Chinese Word Segmentation, EMNLP, 2017
+
+### ZH:Neural:Word-based
+- D. Cai, Neural Word Segmentation Learning for Chinese, ACL, 2016
+- M. Zhang, Transition-Based Neural Word Segmentation, ACL, 2016
+- Y. Liu, Exploring segment representations for neural segmentation models, IJCAI, 2016
+- J. Yang, Neural Word Segmentation with Rich Pretraining, ACL, 2017
+- S. Kurita, Neural joint model for transition-based chinese syntactic analysis, ACL, 2017
+
+### Others
+- Ling, Two/too simple adaptations of word2vec for syntax problems, NAACL, 2015
