@@ -17,9 +17,14 @@ Kyteaでは，単語分割と品詞付与をパイプライン的に解く．文
 - 素性：文字，文字 n-gram (n=2,3)，文字種；辞書素性 (訓練データのみ使用)
 
 ## 中国語単語分割
+
+#### (Tseng 2015)
+
+- To be written
+
 ### ニューラル手法：文字ベース
 
-(Chen 2015)
+#### (Chen 2015)
 
 - モデル：LSTM-CRF (2層LSTM)
 - 素性：文字，文字 bigram
@@ -28,7 +33,7 @@ Kyteaでは，単語分割と品詞付与をパイプライン的に解く．文
 - 損失：max-margin
 - ソース：
 
-(Chen 2016)
+#### (Chen 2016)
 
 - モデル： embeddings -> CNN and Highwey -> Bi-LSTM-CRF
 - 素性：文字，文字 bigram
@@ -37,7 +42,7 @@ Kyteaでは，単語分割と品詞付与をパイプライン的に解く．文
 - 学習：max-margin
 - ソース
 
-(Liu 2016)
+#### (Liu 2016)
 
 - モデル：Neural Semi-CRF
   - Input rep：unit embedding -> FF-BLSTM-FF
@@ -48,18 +53,18 @@ Kyteaでは，単語分割と品詞付与をパイプライン的に解く．文
   - CWS: char, word / NER: word, NE
 - 事前学習：unit and segment embeddings by (Ling 2015)
 
-(Chen 2017)
+#### (Chen 2017)
 
 - モデル
   - Bi-DAGLSTM-CRF
   - 訓練データの語彙リストから DAG (単語ラティス) を構築．
-    該当文字を終端とする複数の単語分の
+    該当文字を終端とする複数の単語の embedding に対応する複数の忘却ゲート，セルを有する DAG−LSTM を使用．
 - 素性：文字，文字 bi-gram (-1:0, 0:1)
 - 事前学習： word2vec
 - 学習：max-margin
 - その他：In-vocabulary word dropout - 一定確率で単語に <UNK> を割り当てる
 
-(Shao 2017)
+#### (Shao 2017)
 
 - モデル：Bi-GRU-CRF
 - 素性：文字，文字 n-gram (n=2~5)，部首，文字画像 (CNN 利用)
@@ -68,11 +73,13 @@ Kyteaでは，単語分割と品詞付与をパイプライン的に解く．文
 - その他：ensemble decoding (複数モデルの平均スコア)
 - ソース：https://github.com/yanshao9798/tagger
 
-(Zhou 2017)
+#### (Zhou 2017)
+
+- To be written
 
 ### ニューラル手法：単語ベース
 
-(Cai 2016)
+#### (Cai 2016)
 
 - モデル：単語スコア+リンクスコアを計算する NN
   - 単語スコア：WE->weight vector
@@ -82,7 +89,7 @@ Kyteaでは，単語分割と品詞付与をパイプライン的に解く．文
 - 学習：beamsearch，max-margin
 - ソース：https://github.com/jcyk/CWS (TensorFlow)
 
-(Zhang 2016)
+#### (Zhang 2016)
 
 - モデル：transition-based; FF
 - 素性
@@ -93,7 +100,7 @@ Kyteaでは，単語分割と品詞付与をパイプライン的に解く．文
 - 学習：beamsearch，max-margin
 - ソース：https://github.com/SUTDNLP/NNTransitionSegmentor
 
-(Yang 2017)
+#### (Yang 2017)
 
 - モデル：transition-based; FF
 - 素性
@@ -108,7 +115,9 @@ Kyteaでは，単語分割と品詞付与をパイプライン的に解く．文
 - 学習：beamsearch，max-margin
 - ソース：https://github.com/jiesutd/RichWordSegmentor
 
-(Kurita 2017)
+#### (Kurita 2017)
+
+- To be written
 
 ## References
 
@@ -120,6 +129,10 @@ Kyteaでは，単語分割と品詞付与をパイプライン的に解く．文
 
 ### JP:Neural
 - Y. Kitagawa, Long Short-Term Memory for Japanese Word Segmentation, arXiv, 2017
+
+### ZH:Statistical
+
+- H. Tseng, A conditional random field word segmenter for Sighn bakeoff 2005
 
 ### ZH:Neural:Character-based
 - X. Chen, Long Short-Term Memory Neural Networks for Chinese Word Segmentation, EMNLP, 2015
