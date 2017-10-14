@@ -2,6 +2,8 @@
 
 ### Conference report
 - 2017
+  - Highlights of EMNLP 2017: Exciting Datasets, Return of the Clusters, and More!  
+    http://blog.aylien.com/highlights-emnlp-2017-exciting-datasets-return-clusters/
   - Four deep learning trends from ACL 2017  
     http://www.abigailsee.com/2017/08/30/four-deep-learning-trends-from-acl-2017-part-1.html
 
@@ -42,6 +44,9 @@
   http://qiita.com/t_Signull/items/21b82be280b46f467d1b
   - 再帰型ネットワークと長・短期記憶についての初心者ガイド  
   https://deeplearning4j.org/ja/lstm
+- GAN
+  - Fantastic GANs and where to find them - Guim Perarnau  
+  http://guimperarnau.com/blog/2017/03/Fantastic-GANs-and-where-to-find-them
 - Other models
   - 論文解説 Memory Networks (MemNN)  
   http://deeplearning.hatenablog.com/entry/memory_networks
