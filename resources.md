@@ -240,6 +240,8 @@ https://research.google.com/audioset/
 - Sentence embedding
   - (Conneau 2017)
   https://github.com/facebookresearch/SentEval
+- StarSpace  
+  https://github.com/facebookresearch/StarSpace
 
 ### Machine Translation
 - NMT
