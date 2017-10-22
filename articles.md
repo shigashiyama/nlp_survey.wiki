@@ -37,6 +37,10 @@
   https://medium.com/towards-data-science/rnn-training-tips-and-tricks-2bf687e67527
   - Tips for Training Recurrent Neural Networks  
   http://danijar.com/tips-for-training-recurrent-neural-networks/
+  - Non-Zero Initial States for Recurrent Neural Networks  
+  https://r2rt.com/non-zero-initial-states-for-recurrent-neural-networks.html
+  - Attention and Augmented Recurrent Neural Networks  
+  https://distill.pub/2016/augmented-rnns/
 - LSTM
   - LSTMネットワークの概要  
   http://qiita.com/KojiOhki/items/89cd7b69a8a6239d67ca
