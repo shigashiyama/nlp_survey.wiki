@@ -20,8 +20,6 @@
 - NN for NLP
   - Deep Learning for NLP Best Practices  
     http://ruder.io/deep-learning-nlp-best-practices/
-  - Named Entity Recognition and the Road to Deep Learning  
-    http://nlp.town/blog/ner-and-the-road-to-deep-learning/
 - CNN
   - 自然言語処理における畳み込みニューラルネットワークを理解する  
   http://tkengo.github.io/blog/2016/03/11/understanding-convolutional-neural-networks-for-nlp/
@@ -64,6 +62,11 @@
 - Fundamental NLP Tasks
   - Natural Language Processing: Introduction Introduction to Syntactic Syntactic Parsing  
     http://disi.unitn.it/moschitti/Teaching-slides/NLP-IR/NLP-Parsing.pdf
+  - Named Entity Recognition and the Road to Deep Learning  
+    http://nlp.town/blog/ner-and-the-road-to-deep-learning/
+- Word Embedding
+  - Word embeddings in 2017: Trends and future directions  
+  http://ruder.io/word-embeddings-2017/
 
 ### NMT
 - 【前編】深層学習による自然言語処理 - ニューラル機械翻訳への理論 -  
