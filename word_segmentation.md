@@ -31,7 +31,7 @@ To be written
 
 ### ニューラル手法：文字ベース
 #### (Zheng 2013) Deep Learning for Chinese Word Segmentation and POS Tagging, EMNLP, 2013
-- 概要：中国語単語分割+品詞付与において，素性エンジニアリングの不要な NN に基づく手法を提案．CTB3 の品詞付与において，非 NN の STOA を超える F値 91.82 を達成．
+- 概要：中国語単語分割+品詞付与において，素性エンジニアリングの不要な NN に基づく手法を提案．CTB3 の品詞付与において，非 NN の SOTA を超える F値 91.82 を達成．
 - モデル：features -> linear layer -> linear+CRF layer (下図)
 - 素性：文字の embedding
 - 学習：Sentence-level log likelifood；Perceptron-style algorithm
@@ -40,7 +40,7 @@ To be written
 <img src="https://github.com/hs0041/nlp_survey/blob/master/images/zheng2013emnlp.png">
 
 #### (Chen 2015) Long Short-Term Memory Neural Networks for Chinese Word Segmentation, EMNLP, 2015
-- 概要：CWS において，長距離の依存関係を考慮した手法として LSTM に基づく手法を提案．Linear layer に入力する LSTM の隠れベクトルのウィンドウはサイズ1 (注目する文字のみ) が最良で，サイズ3に増やた実験では F値 が収束せずサイズ1よりも劣っている．SIGHAN2005 PKU において F値 96.5 で STOA を達成．ただし，(Cai 2016) によると辞書なしでは 94.8 止まり．
+- 概要：CWS において，長距離の依存関係を考慮した手法として LSTM に基づく手法を提案．Linear layer に入力する LSTM の隠れベクトルのウィンドウはサイズ1 (注目する文字のみ) が最良で，サイズ3に増やた実験では F値 が収束せずサイズ1よりも劣っている．SIGHAN2005 PKU において F値 96.5 で SOTA を達成．ただし，(Cai 2016) によると辞書なしでは 94.8 止まり．
 - モデル：features -> LSTM layers -> linear+CRF layer (下図は実験で最良であった2層 LSTM に基づくモデル)
 - 素性：文字，文字 bigram の embedding
 - 学習：max-margin loss
@@ -72,7 +72,7 @@ To be written
 <img src="https://github.com/hs0041/nlp_survey/blob/master/images/chen2017arxiv.png">
 
 #### (Shao 2017) Character-based Joint Segmentation and POS Tagging for Chinese using Bidirectional RNN-CRF, arXiv, 2017
-- 概要：中国語単語分割+品詞付与の結合タスクに対し，文字 n-gram に加えて部首，文字画像の素性を用いた手法を適用．部首素性，画像素性ともデータにより精度向上と低下の両方のケースがあったが，悪影響が小さく計算コストの小さい部首素性が最終的に使われている．CTB5 での単語分割+品詞付与において F値94.38 (ensemble 4 models) で STOA．
+- 概要：中国語単語分割+品詞付与の結合タスクに対し，文字 n-gram に加えて部首，文字画像の素性を用いた手法を適用．部首素性，画像素性ともデータにより精度向上と低下の両方のケースがあったが，悪影響が小さく計算コストの小さい部首素性が最終的に使われている．CTB5 での単語分割+品詞付与において F値94.38 (ensemble 4 models) で SOTA．
 - モデル： features -> BiGRU layer -> CRF layer (下図)
 - 素性：文字，文字 n-gram (n=2~5)，部首の embedding；CNN による文字画像素性
 - 学習：言及なし (sentence-level log likelifood?)
@@ -84,7 +84,7 @@ To be written
 <img src="https://github.com/hs0041/nlp_survey/blob/master/images/shao2017.png" width=300>
 
 #### (Zhou 2017) Word-Context Character Embeddings for Chinese Word Segmentation, EMNLP, 2017
-- 概要：CWS において，skip-gram よりも複雑な文字 embedding の事前学習方法を提案し，精度向上．パラメータの各種事前学習方法を比較し，「baseline (事前学習なし) ≒ self-training < tri-training (他モデルの自動分割データで事前学習) ≒ skip-gram < WCC embedding」という結果を得ている．CTB6 において F値 96.2，SIGHAN2005 MSR において F値 97.8 でともに STOA．
+- 概要：CWS において，skip-gram よりも複雑な文字 embedding の事前学習方法を提案し，精度向上．パラメータの各種事前学習方法を比較し，「baseline (事前学習なし) ≒ self-training < tri-training (他モデルの自動分割データで事前学習) ≒ skip-gram < WCC embedding」という結果を得ている．CTB6 において F値 96.2，SIGHAN2005 MSR において F値 97.8 でともに SOTA．
 - モデル
   - Baseline：features -> linear layer -> BLSTM layer -> linear layer (下図)
   - Word-context character （WCC) embedding：negative-sampling を用いて，文字から周辺文字とそれらのラベルを予測するタスクを解き，文脈中の位置ごとに異なる文字 embedding matrix (E_{-k}, ..., E_k) を学習．Bigram embedding も同様に学習
@@ -140,7 +140,7 @@ To be written
 <img src="https://github.com/hs0041/nlp_survey/blob/master/images/zhang2016acl.png">
 
 #### (Yang 2017) Neural Word Segmentation with Rich Pretraining, ACL, 2017
-- 概要：CWS において，文字ごとに separate/append を予測して決定的に単語を予測していく transition-based 手法を提案．生テキストを活用し，文字 embedding に関する4種類の事前学習を併用し精度向上．SIGHAN2005 PKU (F値 96.3)，AS (95.7)，CityU (96.9) において STOA．
+- 概要：CWS において，文字ごとに separate/append を予測して決定的に単語を予測していく transition-based 手法を提案．生テキストを活用し，文字 embedding に関する4種類の事前学習を併用し精度向上．SIGHAN2005 PKU (F値 96.3)，AS (95.7)，CityU (96.9) において SOTA．
 - モデル：features -> linear layers
 - 素性
   - 入力文字列: uni+bigram character embedding -> 5-window MLP and/or Bi-LSTM
