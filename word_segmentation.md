@@ -26,8 +26,7 @@ To be written
 
 ## 中国語単語分割 (CWS)
 ### 統計的手法
-#### (Tseng 2005)
-
+#### (Tseng 2005) A conditional random field word segmenter for Sighn bakeoff 2005, Fourth SIGHAN Workshop on Chinese Language Processing, 2005
 - To be written
 
 ### ニューラル手法：文字ベース
@@ -82,7 +81,7 @@ To be written
 - マルチタスク：単語分割+品詞付与 (結合ラベル)
 - その他：複数モデルのスコアを平均した ensemble decoding を使用
 - 実装：https://github.com/yanshao9798/tagger
-<img src="https://github.com/hs0041/nlp_survey/blob/master/images/shao2017.png">
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/shao2017.png" width=300>
 
 #### (Zhou 2017) Word-Context Character Embeddings for Chinese Word Segmentation, EMNLP, 2017
 - 概要：CWS において，skip-gram よりも複雑な文字 embedding の事前学習方法を提案し，精度向上．パラメータの各種事前学習方法を比較し，「baseline (事前学習なし) ≒ self-training < tri-training (他モデルの自動分割データで事前学習) ≒ skip-gram < WCC embedding」という結果を得ている．CTB6 において F値 96.2，SIGHAN2005 MSR において F値 97.8 でともに STOA．
@@ -112,43 +111,72 @@ To be written
 - 外部資源：CWS では Chinese Gigaword，NER では RCV1 を embedding の事前学習に使用
 <img src="https://github.com/hs0041/nlp_survey/blob/master/images/liu2016ijcai.png">
 
-#### (Cai 2016)
+#### (Cai 2016) Neural Word Segmentation Learning for Chinese, ACL, 2016
+- 概要：CWS において，最大単語長以内の単語候補を動的に生成しながら単語列候補のスコアを計算していく単語ベース手法を提案．文字から単語の表現ベクトルを得るため，Reset gate と update gate を持つ GCNN を提案し，linear layer と比べた有効性を確認．
+- モデル：NN で単語スコア，リンクスコアを計算し，スコア最大の系列をデコード．ただし，単語の予測が決定的なため beamsearch で複数候補を保持
+  - 単語スコア：WE -> weight vector (内積)
+  - リンクスコア：WE -> LSTM layer -> linear layer -> weight vector (内積)
+- 素性：character embedding -> GCNN (Gated Combination NN) -> word embedding
+- 学習/デコード：max-margin loss / beamsearch
+- 事前学習：word2vec で学習した文字 unigram ベクトルを使用
+- 外部資源：Chinese Wikipedia (embedding の事前学習)
+- 実装：https://github.com/jcyk/CWS (TensorFlow)
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/cai2016.png">
 
-- モデル：単語スコア+リンクスコアを計算する NN
-  - 単語スコア：WE->weight vector
-  - リンクスコア：WE->LSTM->weight vector
-- 素性：文字から GCNN (Gated Combination NN) で構成した単語 embedding
-- 事前学習：文字 by word2vec
-- 学習：beamsearch，max-margin
-- ソース：https://github.com/jcyk/CWS (TensorFlow)
-
-#### (Zhang 2016)
-
-- モデル：transition-based; FF
+#### (Zhang 2016) Transition-Based Neural Word Segmentation, ACL, 2016
+- 概要：CWS において，文字ごとに separate (SEP)/append (APP) を予測して決定的に単語を予測していく transition-based 手法を提案．入力文字列，認識済み単語列，action history の素性のうち，単語が最も精度に寄与することを確認．
+- モデル：features -> linear layer -> SEP/APP weight vector (内積)
 - 素性
-  - (recognized) word sequence: word emb -> FF -> LSTM
-  - character sequence: char emb ○ char bi-gram emb -> FF -> Bi-LSTM
-  - action sequence: action emb -> FF -> LSTM
-- 事前学習：文字，文字 bi-gram，単語 by word2vec
-- 学習：beamsearch，max-margin
-- ソース：https://github.com/SUTDNLP/NNTransitionSegmentor
+  - 入力文字列:uni+bigram character embedding -> linear layer -> BiLSTM layer
+  - 認識済み単語列: word embedding -> linear layer -> LSTM layer
+  - action (SEP/APP) 列: action embedding -> linear layer -> LSTM
+  - (Zhang and Clark 2011) の離散素性
+- 事前学習：word2vec で学習した文字 unigram ベクトルを使用
+文字 bi-gram
+- 外部資源：Chinese Gigaword (embedding の事前学習)
+- 学習/デコード：max-margin loss / beamsearch
+- その他：訓練データの出現頻度1の単語をランダムに未知語扱い
+- 実装：https://github.com/SUTDNLP/NNTransitionSegmentor
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/zhang2016acl.png">
 
-#### (Yang 2017)
-
-- モデル：transition-based; FF
+#### (Yang 2017) Neural Word Segmentation with Rich Pretraining, ACL, 2017
+- 概要：CWS において，文字ごとに separate/append を予測して決定的に単語を予測していく transition-based 手法を提案．生テキストを活用し，文字 embedding に関する4種類の事前学習を併用し精度向上．SIGHAN2005 PKU (F値 96.3)，AS (95.7)，CityU (96.9) において STOA．
+- モデル：features -> linear layers
 - 素性
-  - imcoming words: char emb -> FF (window 5) and/or Bi-LSTM
-  - partial word: char emb (-1:0) ○ length emb
-  - recognized words: char emb (-2:-1) -> FF
-- 事前学習: FF for 5 window character embeddings
+  - 入力文字列: uni+bigram character embedding -> 5-window MLP and/or Bi-LSTM
+  - 部分単語:uni+bigram character embedding (-1,0) ○ 単語長さ embedding -> linear layer
+  - 認識済み単語: word embedding (-2,-1) -> linear layer
+- 学習/デコード：max-margin loss / beamsearch
+- 事前学習:5-window character を入力とする MLP により，文字 embedding の4種の事前学習を実施
   - Punctuation: 入力5文字の2，3文字目間に括弧があるかを予測
-  - Automatically segmented text
-  - Heterogeneous training data: 分割基準の異なる複数データ
-  - POS data
-- 学習：beamsearch，max-margin
-- ソース：https://github.com/jiesutd/RichWordSegmentor
+  - Automatically segmented text：自動分割データ (Stanford segmenter，ZPar の一致分) で入力文字の単語境界ラベル (B/M/E/S) を予測
+  - Heterogeneous training data: 分割基準の異なる複数の treebank で入力文字の単語境界ラベル (B/M/E/S) を予測
+  - POS data：文字の品詞ラベルを予測
+- 外部資源：Chinese Gigaword (Punc，Auto)，People's Daily corpus (Hetero，POS)
+- 実装：https://github.com/jiesutd/RichWordSegmentor
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/yang2017acl.png" width=400>
 
-#### (Kurita 2017)
+#### (Kurita 2017) Neural joint model for transition-based chinese syntactic analysis, ACL, 2017
+- [参照](https://github.com/hs0041/nlp_survey/wiki/dependency_parsing#kurita-2017-neural-joint-model-for-transition-based-chinese-syntactic-analysis-acl-2017)
 
-- To be written
-
+## References
+### 日本語
+- T. Kudo et al., Applying Conditional Random Fields to Japanese Morphological Analysis, EMNLP, 2004
+- G. Neubig et al., Pointwise prediction for robust, adaptable Japanese morphological analysis, NAACL-HLT, 2011
+- H. Morita et al., Morphological Analysis for Unsegmented Languages using Recurrent Neural Network Language Model, EMNLP, 2015
+- Y. Kitagawa and M. Komachi, Long Short-Term Memory for Japanese Word Segmentation, arXiv, 2017, https://arxiv.org/pdf/1709.08011.pdf
+### 中国語
+- H. Tseng et al., A conditional random field word segmenter for SIGHAN bakeoff 2005, http://www.aclweb.org/anthology/I/I05/I05-3027.pdf
+- X. Zheng et al., Deep Learning for Chinese Word Segmentation and POS Tagging, EMNLP, 2013, http://aclweb.org/anthology/D/D13/D13-1061.pdf
+- X. Chen et al., Long Short-Term Memory Neural Networks for Chinese Word Segmentation, EMNLP, 2015, http://aclweb.org/anthology/D15-1141
+- X. Chen et al., A Feature-Enriched Neural Model for Joint Chinese Word Segmentation and Part-of-Speech Tagging, IJCAI, 2017, https://www.ijcai.org/proceedings/2017/0553.pdf
+- Y. Shao et al., Character-based Joint Segmentation and POS Tagging for Chinese using Bidirectional RNN-CRF, arXiv, 2017, https://arxiv.org/pdf/1704.01314.pdf
+- X. Chen et al., DAG-based Long Short-Term Memory for Neural Word Segmentation, arXiv, 2017, https://arxiv.org/pdf/1707.00248.pdf
+- H. Zhou et al., Word-Context Character Embeddings for Chinese Word Segmentation, EMNLP, 2017, http://aclweb.org/anthology/D17-1080
+- Y. Liu et al., Exploring segment representations for neural segmentation models, IJCAI, 2016, https://www.ijcai.org/Proceedings/16/Papers/409.pdf
+- D. Cai and H. Zhao, Neural Word Segmentation Learning for Chinese, ACL, 2016, http://aclweb.org/anthology/P16-1039
+- M. Zhang et al., Transition-Based Neural Word Segmentation, ACL, 2016
+- J. Yang et al., Neural Word Segmentation with Rich Pretraining, ACL, 2017, http://aclweb.org/anthology/P/P17/P17-1078.pdf
+- S. Kurita et al., Neural joint model for transition-based chinese syntactic analysis, ACL, 2017, http://www.aclweb.org/anthology/P17-1111
+### その他
+- W. Ling et al., Two/too simple adaptations of word2vec for syntax problems, NAACL, 2015, http://www.cs.cmu.edu/~lingwang/papers/naacl2015.pdf
