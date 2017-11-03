@@ -10,39 +10,39 @@ MeCab，JUMAN/JUMAN++では，形態素辞書 (単語と品詞の対を1エン�
 KyTeaでは，単語分割と品詞付与をパイプライン的に解く．文字列を入力に単語境界ラベルを推定することで単語分割を行い，得られた単語列を入力に品詞ラベルを推定することで品詞付与を行っている．
 
 ### ニューラル手法：文字ベース
-
 #### (Kitagawa 2017) Long Short-Term Memory for Japanese Word Segmentation, arXiv, 2017
-- 概要：JWS に NN を適用した数少ない研究．BCCWJ (ClassA) で F値 98.42% で KyTea (Neubig 2011) を上回る．
-- モデル：embedding layer -> LSTM layer -> linear softmax layer
+- 概要：JWS に NN を適用した数少ない研究．BCCWJ (ClassA) で F値 98.42 で KyTea (Neubig 2011) を上回る．
+- モデル：embedding layer -> LSTM layer -> linear+softmax layer (下図)
 - 素性：文字，文字 n-gram (n=2,3)，文字種の embedding；辞書 (訓練データの語彙) に基づく0/1値ベクトル
 - 学習：cross entropy loss
-<img src="https://github.com/hs0041/nlp_survey/blob/master/images/kitagawa2017.png" width="600">
+- 外部資源：なし
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/kitagawa2017.png" width="550">
 
 ## 中国語単語分割 (CWS)
-
+### 統計的手法
 #### (Tseng 2005)
 
 - To be written
 
 ### ニューラル手法：文字ベース
-
 #### (Chen 2015) Long Short-Term Memory Neural Networks for Chinese Word Segmentation, EMNLP, 2015
-- 概要：長距離の依存関係を考慮した単語分割として，LSTM に基づくモデルを提案．LSTM の隠れベクトルのウィンドウはサイズ1 (注目する文字) が最良で，サイズ3に増やしても F値 が収束しない結果となっている．SIGHAN2005 PKU で F値 96.5% で STOA を達成しているが，．ただし， (Cai 2016) によると，
-- モデル：embedding layer -> LSTM layers -> linear layers -> CRF layer
+- 概要：長距離の依存関係を考慮した単語分割として，LSTM に基づくモデルを提案．Linear layer に入力する LSTM の隠れベクトルのウィンドウはサイズ1 (注目する文字のみ) が最良で，サイズ3に増やた実験では F値 が収束せずサイズ1よりも劣っている．SIGHAN2005 PKU において F値 96.5 で STOA を達成．ただし，(Cai 2016) によると辞書なしでは 94.8 止まり．
+- モデル：embedding layer -> LSTM layers -> linear+CRF layer (下図は実験で最良であった2層 LSTM に基づくモデル)
 - 素性：文字，文字 bigram の embedding
+- 学習：max-margin loss
 - 事前学習：word2vec で学習した文字 unigram ベクトルを使用．文字 bigram は unigram の平均で初期化．
-- 言語資源：イディオム辞書 (非公開) で文字列を置換する前処理を行っている
-- 損失：max-margin
-- ソース：
-<img src="https://github.com/hs0041/nlp_survey/blob/master/images/chen2015emnlp.png">
+- 外部資源：Chinese Wikipedia (embedding の事前学習)；イディオム辞書 (構築方法不明，文字列を置換する前処理)
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/chen2015emnlp_lstm2.png">
 
-#### (Chen 2016)
-- モデル： embeddings -> CNN and Highwey -> Bi-LSTM-CRF
-- 素性：文字，文字 bigram
-- 事前学習：文字 unigram by word2vec，文字 bigram (unigram の平均)
-- マルチタスク：単語分割+品詞付与 (結合タグ)
-- 学習：max-margin
-- ソース
+#### (Chen 2017) A Feature-Enriched Neural Model for Joint Chinese Word Segmentation and Part-of-Speech Tagging, IJCAI, 2017
+- 概要：中国語の単語分割+品詞付与の結合タスクにおいて，CNN と LSTM を併用したリッチな素性に基づくモデルを提案．SIGHAN2008 CTB において CNN+Highway+BLSTM が F値90.39 で最良 (BLSTM のみ 89.63，CNN のみ 88.70，CNN+Highway のみ 90.24)．
+- モデル： embedding layer -> CNN / Highwey layer -> BiLSTM layer -> linear+CRF layer
+- 素性：文字，文字 bigram の embedding
+- 学習：max-margin loss
+- 事前学習：word2vec で学習した文字 unigram ベクトルを使用．文字 bigram は unigram の平均で初期化．
+- 外部資源：なし (embedding の事前学習には各データの訓練データを使用)
+- マルチタスク学習：単語分割+品詞付与 (結合ラベル：両タスクのラベルを結合したラベルを予測)
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/chen2017ijcai.png">
 
 #### (Liu 2016)
 
