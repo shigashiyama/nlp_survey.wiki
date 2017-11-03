@@ -12,7 +12,7 @@ KyTeaでは，単語分割と品詞付与をパイプライン的に解く．文
 ### ニューラル手法：文字ベース
 #### (Kitagawa 2017) Long Short-Term Memory for Japanese Word Segmentation, arXiv, 2017
 - 概要：JWS に NN を適用した数少ない研究．BCCWJ (ClassA) で F値 98.42 で KyTea (Neubig 2011) を上回る．
-- モデル：embedding layer -> LSTM layer -> linear+softmax layer (下図)
+- モデル：features -> LSTM layer -> linear+softmax layer (下図)
 - 素性：文字，文字 n-gram (n=2,3)，文字種の embedding；辞書 (訓練データの語彙) に基づく0/1値ベクトル
 - 学習：cross entropy loss
 - 外部資源：なし
@@ -26,8 +26,8 @@ KyTeaでは，単語分割と品詞付与をパイプライン的に解く．文
 
 ### ニューラル手法：文字ベース
 #### (Chen 2015) Long Short-Term Memory Neural Networks for Chinese Word Segmentation, EMNLP, 2015
-- 概要：長距離の依存関係を考慮した単語分割として，LSTM に基づくモデルを提案．Linear layer に入力する LSTM の隠れベクトルのウィンドウはサイズ1 (注目する文字のみ) が最良で，サイズ3に増やた実験では F値 が収束せずサイズ1よりも劣っている．SIGHAN2005 PKU において F値 96.5 で STOA を達成．ただし，(Cai 2016) によると辞書なしでは 94.8 止まり．
-- モデル：embedding layer -> LSTM layers -> linear+CRF layer (下図は実験で最良であった2層 LSTM に基づくモデル)
+- 概要：CWS において，長距離の依存関係を考慮した手法として LSTM に基づく手法を提案．Linear layer に入力する LSTM の隠れベクトルのウィンドウはサイズ1 (注目する文字のみ) が最良で，サイズ3に増やた実験では F値 が収束せずサイズ1よりも劣っている．SIGHAN2005 PKU において F値 96.5 で STOA を達成．ただし，(Cai 2016) によると辞書なしでは 94.8 止まり．
+- モデル：features -> LSTM layers -> linear+CRF layer (下図は実験で最良であった2層 LSTM に基づくモデル)
 - 素性：文字，文字 bigram の embedding
 - 学習：max-margin loss
 - 事前学習：word2vec で学習した文字 unigram ベクトルを使用．文字 bigram は unigram の平均で初期化．
@@ -35,28 +35,28 @@ KyTeaでは，単語分割と品詞付与をパイプライン的に解く．文
 <img src="https://github.com/hs0041/nlp_survey/blob/master/images/chen2015emnlp_lstm2.png">
 
 #### (Chen 2017) A Feature-Enriched Neural Model for Joint Chinese Word Segmentation and Part-of-Speech Tagging, IJCAI, 2017
-- 概要：中国語の単語分割+品詞付与の結合タスクにおいて，CNN と LSTM を併用したリッチな素性に基づくモデルを提案．SIGHAN2008 CTB において CNN+Highway+BLSTM が F値90.39 で最良 (BLSTM のみ 89.63，CNN のみ 88.70，CNN+Highway のみ 90.24)．
-- モデル： embedding layer -> CNN / Highwey layer -> BiLSTM layer -> linear+CRF layer
+- 概要：中国語単語分割+品詞付与の結合タスクに対し，CNN と LSTM を併用したリッチな素性に基づく手法を適用．SIGHAN2008 CTB において CNN+Highway+BLSTM が F値90.39 で最良 (BLSTM のみ 89.63，CNN のみ 88.70，CNN+Highway のみ 90.24)．
+- モデル：features -> CNN / Highwey layer -> BiLSTM layer -> linear+CRF layer (下図)
 - 素性：文字，文字 bigram の embedding
 - 学習：max-margin loss
 - 事前学習：word2vec で学習した文字 unigram ベクトルを使用．文字 bigram は unigram の平均で初期化．
 - 外部資源：なし (embedding の事前学習には各データの訓練データを使用)
-- マルチタスク学習：単語分割+品詞付与 (結合ラベル：両タスクのラベルを結合したラベルを予測)
+- マルチタスク：単語分割+品詞付与 (結合ラベル：両タスクのラベルを結合したラベルを予測)
 <img src="https://github.com/hs0041/nlp_survey/blob/master/images/chen2017ijcai.png">
 
-#### (Liu 2016)
-
-- モデル：Neural Semi-CRF
-  - Input rep：unit embedding -> FF-BLSTM-FF
-  - Segment rep：input rep -> SComp (SRNN, SCNN or SCONCATE)
-  - Segment rep + Segment emb + label emb -> FF
-- 素性
-  - unit embedding (w/ and w/o fine tuning)，segment embedding，label embedding
-  - CWS: char, word / NER: word, NE
-- 事前学習：unit and segment embeddings by (Ling 2015)
+#### (Shao 2017) Character-based Joint Segmentation and POS Tagging for Chinese using Bidirectional RNN-CRF, arXiv, 2017
+- 概要：中国語単語分割+品詞付与の結合タスクに対し，文字 n-gram に加えて部首，文字画像の素性を用いた手法を適用．部首素性，画像素性ともデータにより精度向上と低下の両方のケースがあったが，悪影響が小さく計算コストの小さい部首素性が最終的に使われている．CTB5 での単語分割+品詞付与において F値94.38 (ensemble 4 models) で STOA．
+- モデル： features -> BiGRU layer -> CRF layer (下図)
+- 素性：文字，文字 n-gram (n=2~5)，部首の embedding；CNN による文字画像素性
+- 学習：言及なし (sentence-level log likelifood?)
+- 事前学習：GloVe で学習した文字 unigram ベクトルを使用
+- 外部資源：Wikipedia，Sogou News Corpora (embedding の事前学習)
+- マルチタスク：単語分割+品詞付与 (結合ラベル)
+- その他：複数モデルのスコアを平均した ensemble decoding を使用
+- ソース：https://github.com/yanshao9798/tagger
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/shao2017.png">
 
 #### (Chen 2017)
-
 - モデル
   - Bi-DAGLSTM-CRF
   - 訓練データの語彙リストから DAG (単語ラティス) を構築．
@@ -66,20 +66,25 @@ KyTeaでは，単語分割と品詞付与をパイプライン的に解く．文
 - 学習：max-margin
 - その他：In-vocabulary word dropout - 一定確率で単語に <UNK> を割り当てる
 
-#### (Shao 2017)
-
-- モデル：Bi-GRU-CRF
-- 素性：文字，文字 n-gram (n=2~5)，部首，文字画像 (CNN 利用)
-- 事前学習：文字 unigram by GloVe
-- マルチタスク：単語分割+品詞付与 (結合タグ)
-- その他：ensemble decoding (複数モデルの平均スコア)
-- ソース：https://github.com/yanshao9798/tagger
-
 #### (Zhou 2017)
 
 - To be written
 
 ### ニューラル手法：単語ベース
+
+#### (Liu 2016) Exploring segment representations for neural segmentation models, IJCAI, 2016
+- 概要：CWS と 英語 NERにおいて，NN に基づく Semi-CRF モデルを提案．Semi-CRF では，系列を最大長さ以下の segment の集合に分割し，系列のスコアを segment のスコアの和で定義する (ラベルの遷移は考慮しない)．unit の表現ベクトルから segment の表現ベクトルを得る方法として，RNN，CNN，結合を用いた手法3種類を比較 (それぞれSRNN，SCNN，SCONCATE) しているが，SRNN と SCONCAT が優位．SIGHAN2005，CTB6，CoNLL-2003 で実験しているが，いずれも STOA には届かず．
+- モデル：Neural Semi-CRF．
+  - unit embedding -> linear layer -> BiLSTM layer -> linear layer -> unit representation
+  - unit representation -> SComp (SRNN, SCNN or SCONCATE) -> segment representation (下図)
+  - Segment representation ○ Segment embedding ○ label embedding -> linear layer -> Semi-CRF layer
+- 素性
+  - unit embedding (w/ and w/o fine tuning)，segment embedding，label embedding
+  - CWS では unit=char，segment=word；NER では unit=word，segment=NE
+- 学習：negative log-likelifood
+- 事前学習：(Ling 2015) <https://github.com/wlin12/wang2vec> で学習したunit embedding，segment embeddingを使用．segment emebdding の学習には，離散素性に基づく CRF で自動分割したデータを利用．
+- 外部資源：CWS では Chinese gigaword，NER では RCV1 を embedding の事前学習に使用
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/liu2016ijcai.png">
 
 #### (Cai 2016)
 
@@ -121,34 +126,3 @@ KyTeaでは，単語分割と品詞付与をパイプライン的に解く．文
 
 - To be written
 
-## References
-
-### JP:Statistical
-- T. Kudo, Applying Conditional Random Fields to Japanese Morphological Analysis, EMNLP, 2004
-- G. Neubig, Pointwise prediction for robust, adaptable Japanese morphological analysis, NAACL-HLT, 2011
-- S. Kurohashi, Improvements of Japanese morphological analyzer JUMAN, Proceedings of the Workshop on Sharable Natural Language Resources, 1994
-- H. Morita, Morphological Analysis for Unsegmented Languages using Recurrent Neural Network Language Model, EMNLP, 2015
-
-### JP:Neural
-- Y. Kitagawa, Long Short-Term Memory for Japanese Word Segmentation, arXiv, 2017
-
-### ZH:Statistical
-
-- H. Tseng, A conditional random field word segmenter for Sighn bakeoff 2005
-
-### ZH:Neural:Character-based
-- X. Chen, Long Short-Term Memory Neural Networks for Chinese Word Segmentation, EMNLP, 2015
-- X. Chen, A Feature-Enriched Neural Model for Joint Chinese Word Segmentation and Part-of-Speech Tagging, arXiv, 2016
-- Y. Shao, Character-based Joint Segmentation and POS Tagging for Chinese using Bidirectional RNN-CRF, arXiv, 2017
-- X. Chen, DAG-based Long Short-Term Memory for Neural Word Segmentation, arXiv, 2017
-- H. Zhou, Word-Context Character Embeddings for Chinese Word Segmentation, EMNLP, 2017
-
-### ZH:Neural:Word-based
-- D. Cai, Neural Word Segmentation Learning for Chinese, ACL, 2016
-- M. Zhang, Transition-Based Neural Word Segmentation, ACL, 2016
-- Y. Liu, Exploring segment representations for neural segmentation models, IJCAI, 2016
-- J. Yang, Neural Word Segmentation with Rich Pretraining, ACL, 2017
-- S. Kurita, Neural joint model for transition-based chinese syntactic analysis, ACL, 2017
-
-### Others
-- Ling, Two/too simple adaptations of word2vec for syntax problems, NAACL, 2015
