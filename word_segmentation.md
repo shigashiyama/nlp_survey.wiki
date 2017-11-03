@@ -1,22 +1,24 @@
 # 日本語・中国語単語分割のサーベイ
 
-## 日本語単語分割
+## 日本語単語分割 (JWS)
 ### 統計的手法
 
 日本語における単語分割は，形態素解析として品詞付与と同時に行うことが多い．統計的手法に基づく代表的な形態素解析ツールには，MeCab (Kudo 2004)，kytea (Neubig 2011)，JUMAN (Kurohashi 1994)/JUMAN++ (Morita 2015) がある．
 
 MeCab，JUMAN/JUMAN++では，形態素辞書 (単語と品詞の対を1エントリとする辞書) に基づき単語分割と品詞推定を同時に行う． 入力文に対する単語ラティスを辞書を基に構築し，スコアが最大となるラティス上のパスを求めることで，最適な単語・品詞対の系列を出力する． なお，JUMAN の後継である JUMAN++ では，ラティス上のパスのスコアの計算に RNNLM (Recurrent Neural Network Language Model) を利用している．
 
-Kyteaでは，単語分割と品詞付与をパイプライン的に解く．文字列を入力に単語境界ラベルを推定することで単語分割を行い，得られた単語列を入力に品詞ラベルを推定することで品詞付与を行っている．
+KyTeaでは，単語分割と品詞付与をパイプライン的に解く．文字列を入力に単語境界ラベルを推定することで単語分割を行い，得られた単語列を入力に品詞ラベルを推定することで品詞付与を行っている．
 
 ### ニューラル手法：文字ベース
 
-#### (Kitagawa 2017)
+#### (Kitagawa 2017) Long Short-Term Memory for Japanese Word Segmentation, arXiv, 2017
+- 概要：JWS に NN を適用した数少ない研究．BCCWJ (ClassA) で F値 98.42% で KyTea (Neubig 2011) を上回る．
+- モデル：embedding layer -> LSTM layer -> linear softmax layer
+- 素性：文字，文字 n-gram (n=2,3)，文字種の embedding；辞書 (訓練データの語彙) に基づく0/1値ベクトル
+- 学習：cross entropy loss
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/kitagawa2017.png" width="600">
 
-- モデル：LSTM + FF
-- 素性：文字，文字 n-gram (n=2,3)，文字種；辞書素性 (訓練データのみ使用)
-
-## 中国語単語分割
+## 中国語単語分割 (CWS)
 
 #### (Tseng 2005)
 
@@ -24,17 +26,17 @@ Kyteaでは，単語分割と品詞付与をパイプライン的に解く．文
 
 ### ニューラル手法：文字ベース
 
-#### (Chen 2015)
-
-- モデル：LSTM-CRF (2層LSTM)
-- 素性：文字，文字 bigram
-- 事前学習：文字 unigram by word2vec，文字 bigram (unigram の平均)
-- リソース：イディオム辞書による前処理
+#### (Chen 2015) Long Short-Term Memory Neural Networks for Chinese Word Segmentation, EMNLP, 2015
+- 概要：長距離の依存関係を考慮した単語分割として，LSTM に基づくモデルを提案．LSTM の隠れベクトルのウィンドウはサイズ1 (注目する文字) が最良で，サイズ3に増やしても F値 が収束しない結果となっている．SIGHAN2005 PKU で F値 96.5% で STOA を達成しているが，．ただし， (Cai 2016) によると，
+- モデル：embedding layer -> LSTM layers -> linear layers -> CRF layer
+- 素性：文字，文字 bigram の embedding
+- 事前学習：word2vec で学習した文字 unigram ベクトルを使用．文字 bigram は unigram の平均で初期化．
+- 言語資源：イディオム辞書 (非公開) で文字列を置換する前処理を行っている
 - 損失：max-margin
 - ソース：
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/chen2015emnlp.png">
 
 #### (Chen 2016)
-
 - モデル： embeddings -> CNN and Highwey -> Bi-LSTM-CRF
 - 素性：文字，文字 bigram
 - 事前学習：文字 unigram by word2vec，文字 bigram (unigram の平均)
