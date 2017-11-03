@@ -1,4 +1,4 @@
-# 日本語・中国語単語分割のサーベイ
+# 日本語・中国語の単語分割のサーベイ
 
 ## 日本語単語分割 (JWS)
 日本語における単語分割は，形態素解析として品詞付与と同時に行うことが多い．統計的手法に基づく代表的な形態素解析ツールには，MeCab (Kudo 2004)，kytea (Neubig 2011)，JUMAN (Kurohashi 1994)/JUMAN++ (Morita 2015) がある．
@@ -160,12 +160,12 @@ To be written
 - [参照](https://github.com/hs0041/nlp_survey/wiki/dependency_parsing#kurita-2017-neural-joint-model-for-transition-based-chinese-syntactic-analysis-acl-2017)
 
 ## References
-### 日本語
+### 日本語単語分割
 - T. Kudo et al., Applying Conditional Random Fields to Japanese Morphological Analysis, EMNLP, 2004
 - G. Neubig et al., Pointwise prediction for robust, adaptable Japanese morphological analysis, NAACL-HLT, 2011
 - H. Morita et al., Morphological Analysis for Unsegmented Languages using Recurrent Neural Network Language Model, EMNLP, 2015
 - Y. Kitagawa and M. Komachi, Long Short-Term Memory for Japanese Word Segmentation, arXiv, 2017, https://arxiv.org/pdf/1709.08011.pdf
-### 中国語
+### 中国語単語分割
 - H. Tseng et al., A conditional random field word segmenter for SIGHAN bakeoff 2005, http://www.aclweb.org/anthology/I/I05/I05-3027.pdf
 - X. Zheng et al., Deep Learning for Chinese Word Segmentation and POS Tagging, EMNLP, 2013, http://aclweb.org/anthology/D/D13/D13-1061.pdf
 - X. Chen et al., Long Short-Term Memory Neural Networks for Chinese Word Segmentation, EMNLP, 2015, http://aclweb.org/anthology/D15-1141
