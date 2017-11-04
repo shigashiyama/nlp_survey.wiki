@@ -76,6 +76,8 @@ https://github.com/abhipec/fnet
   - The Stanford Natural Language Inference (SNLI) Corpus  
   https://nlp.stanford.edu/projects/snli/
 - Parallel corpus
+  - Japanese-English Subtitle Corpus  
+  http://cs.stanford.edu/~rpryzant/jesc/
   - Asian Language Treebank (ALT) Project  
   http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/index.html
   - Graham Neubig：日本語対訳データ  
@@ -150,6 +152,9 @@ https://github.com/abhipec/fnet
   http://aial.shiroyagi.co.jp/2017/02/japanese-word2vec-model-builder/
 
 ### Other resources
+- Reasoning
+  - csi-corpus - CSI: Crime Scene Investigation episodes  
+  https://github.com/EdinburghNLP/csi-corpus
 - Image captioning
   - STAIR Captions  
   https://stair-lab-cit.github.io/STAIR-captions-web/?utm_campaign=Revue%20newsletter&utm_medium=Newsletter&utm_source=revue
@@ -294,10 +299,8 @@ https://research.google.com/audioset/
   https://github.com/tensorflow/models
   - Language Model on 1B Word Benchmark  
     https://github.com/tensorflow/models/tree/master/lm_1b
-- MXNet  
-  http://mxnet.io/
-- dynet  
-  https://github.com/clab/dynet
+- Quasi-Recurrent Neural Network (QRNN) for PyTorch  
+  https://github.com/salesforce/pytorch-qrnn
 
 ### Reinforcement learning and dialog
 - OpenAI Baselines  
