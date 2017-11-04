@@ -25,9 +25,23 @@ To be written
 <img src="https://github.com/hs0041/nlp_survey/blob/master/images/kitagawa2017.png" width="550">
 
 ## 中国語単語分割 (CWS)
+
+中国語単語分割では，2013年頃から end-to-end の NN モデルを適用したによる研究が盛ん．単語分割手法は，以下の文字ベースの手法と単語ベースの手法に二分できる．
+- 文字ベース手法は，文字ごとに単語境界ラベル (Bigin, Inside, End, Single など) に対するスコアの分布を計算する方法．入力文字系列に対してスコアが最大となるラベル系列を動的計画法 (Viterbi アルゴリズム) により効率的に求めることができる．一方，単語の情報を考慮する方法は自明でない．
+- 単語ベース手法は，入力文字系列の先頭から逐次的に単語を決定していく方法．単語の情報を自然に組み込むことができる．一方，
+効率的に最適解
+分割候補の
+探索には gready または beam search 
+beam 幅
+計算コスト
+
 ### 統計的手法
 #### (Tseng 2005) A conditional random field word segmenter for Sighn bakeoff 2005, Fourth SIGHAN Workshop on Chinese Language Processing, 2005
-- To be written
+- 概要：Stanford Chinese Word Segmenter の論文．CRF に基づくモデルで，SIGHAN2005 の closed test (外部資源を使用しない) の4データ中2データにおいて SOTA を達成．
+- モデル：linear-chain CRF
+- 素性：文字 unigram，文字 bigram，prefix，suffix，単独で単語となる文字
+- 外部資源：なし
+- 実装：https://nlp.stanford.edu/software/segmenter.shtml
 
 ### ニューラル手法：文字ベース
 #### (Zheng 2013) Deep Learning for Chinese Word Segmentation and POS Tagging, EMNLP, 2013
@@ -166,7 +180,7 @@ To be written
 - H. Morita et al., Morphological Analysis for Unsegmented Languages using Recurrent Neural Network Language Model, EMNLP, 2015
 - Y. Kitagawa and M. Komachi, Long Short-Term Memory for Japanese Word Segmentation, arXiv, 2017, https://arxiv.org/pdf/1709.08011.pdf
 ### 中国語単語分割
-- H. Tseng et al., A conditional random field word segmenter for SIGHAN bakeoff 2005, http://www.aclweb.org/anthology/I/I05/I05-3027.pdf
+- H. Tseng et al., A conditional random field word segmenter for SIGHAN bakeoff 2005, Fourth SIGHAN Workshop on Chinese Language Processing, 2005, http://www.aclweb.org/anthology/I/I05/I05-3027.pdf
 - X. Zheng et al., Deep Learning for Chinese Word Segmentation and POS Tagging, EMNLP, 2013, http://aclweb.org/anthology/D/D13/D13-1061.pdf
 - X. Chen et al., Long Short-Term Memory Neural Networks for Chinese Word Segmentation, EMNLP, 2015, http://aclweb.org/anthology/D15-1141
 - X. Chen et al., A Feature-Enriched Neural Model for Joint Chinese Word Segmentation and Part-of-Speech Tagging, IJCAI, 2017, https://www.ijcai.org/proceedings/2017/0553.pdf
