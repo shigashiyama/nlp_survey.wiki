@@ -1,19 +1,36 @@
 # 日本語・中国語の単語分割のサーベイ
 
 ## 日本語単語分割 (JWS)
-日本語における単語分割は，形態素解析として品詞付与と同時に行うことが多い．統計的手法に基づく代表的な形態素解析ツールには，MeCab (Kudo 2004)，kytea (Neubig 2011)，JUMAN (Kurohashi 1994)/JUMAN++ (Morita 2015) がある．
+日本語における単語分割は，形態素解析として品詞付与と同時に行うことが多い．非 NN の統計的手法がデファクトスタンダードとなっており，純 NN モデルを用いた研究は僅か．
+
+代表的な日本語形態素解析ツールとして，MeCab (Kudo 2004)，kytea (Neubig 2011)，JUMAN (Kurohashi 1994)/JUMAN++ (Morita 2015) がある．
 
 ### 統計的手法：ラティスベース
+ラティスベースの手法とは，辞書 (外部資源または訓練データ中の語彙) を基に単語・品詞対をノードとする単語ラティス ((Kudo 2004) の図参照) を構築し，ラティス中のパスを探索することで単語・品詞の系列を推定する手法．通常，辞書中のエントリだけ考慮するため Viterbi アルゴリズムにより効率的な探索が可能だが，基本的に辞書にある単語の組合せにしか分割できない．
 
 #### (Kudo 2004) Applying Conditional Random Fields to Japanese Morphological Analysis, EMNLP, 2004
-To be written
+- 概要：MeCab の論文．CRFによるラティスベースの日本語形態素解析手法．2000年前後に提案された HMM や MEMM に基づく手法と比べ，単語分割および単語分割+品詞付与において F値 で2〜5ポイント程度上回ることを示した．
+- モデル：CRF
+- 素性：単語表層，単語原型，単語活用形，品詞の unigram，bigram，それらの組合せなど
+- 外部資源：なし
+- 実装：http://taku910.github.io/mecab/
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/kudo2004emnlp.png">
 
 #### (Morita 2015) Morphological Analysis for Unsegmented Languages using Recurrent Neural Network Language Model, EMNLP, 2015
-To be written
+- 概要：JUMAN++ の論文．統計的モデルと NN モデルを併用した日本語形態素解析手法．単語ラティスに基づくベースモデルに加え，単語列の尤もらしさを評価する RNNLM (Recurrent Neural Network Language Model) を使用し，両者のスコアの重み付き和で単語・品詞列のスコアを計算している．RNNLM を用いることで，単語分割，単語分割+品詞付与両タスクにおいて，F値で0.2~0.6ポイント程度向上している．
+- モデル：Soft Confidence-Weighted (ラティスのノードおよびエッジスコアの学習)，RNNLM
+- 素性：(Kudo 2004) の単語 unigram，bigram，品詞，単語活用形
+- 外部資源：ラティス作成用の辞書；京都大学テキストコーパス，京都大学ウェブ文書リードコーパスの訓練・テストデータ以外の部分 (RNNLM の学習)
+- 実装：http://nlp.ist.i.kyoto-u.ac.jp/index.php?JUMAN++
 
 ### 統計的手法：文字ベース
-#### (Neubig 2011) Pointwise prediction for robust, adaptable Japanese morphological analysis, NAACL-HLT, 2011
-To be written
+#### (Neubig 2011) Pointwise prediction for robust, adaptable Japanese morphological analysis, HLT, 2011
+- 概要：単語分割と品詞付与を2段階で解く形態素解析手法．単語分割では文字ごとに独立に単語境界ラベルを推定し，品詞付与では，認識した単語ごとに独立に品詞を推定する (下図)．シンプルなモデルながら (Kudo 2004) の CRF 以上の精度を達成している．文中の一部の単語境界のみアノテーションされた部分アノテーションコーパスから学習できることから，ドメイン適応のコストが小さい手法である．
+- モデル：ロジスティック回帰
+- 素性：文字 n-gram，文字タイプ n-gram，辞書中の単語，辞書中の品詞
+- 外部資源：なし
+- 実装：http://www.phontron.com/kytea/index-ja.html
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/neubig2011hlt.png">
 
 ### ニューラル手法：文字ベース
 #### (Kitagawa 2017) Long Short-Term Memory for Japanese Word Segmentation, arXiv, 2017
@@ -27,13 +44,12 @@ To be written
 ## 中国語単語分割 (CWS)
 
 中国語単語分割では，2013年頃から end-to-end の NN モデルを適用したによる研究が盛ん．単語分割手法は，以下の文字ベースの手法と単語ベースの手法に二分できる．
-- 文字ベース手法は，文字ごとに単語境界ラベル (Bigin, Inside, End, Single など) に対するスコアの分布を計算する方法．入力文字系列に対してスコアが最大となるラベル系列を動的計画法 (Viterbi アルゴリズム) により効率的に求めることができる．一方，単語の情報を考慮する方法は自明でない．
-- 単語ベース手法は，入力文字系列の先頭から逐次的に単語を決定していく方法．単語の情報を自然に組み込むことができる．一方，
-効率的に最適解
-分割候補の
-探索には gready または beam search 
-beam 幅
-計算コスト
+- 文字ベース手法は，文字ごとに単語境界ラベル (Bigin, Inside, End, Single など) に対するスコアの分布を計算する方法．入力文字系列に対してスコアが最大となるラベル系列を Viterbi アルゴリズムにより O(文長^2) で効率的に求めることができる．一方，単語の情報を考慮する方法は自明でない．
+- 単語ベース手法は，入力文字系列の先頭から逐次的に単語を決定していく方法．単語の情報を自然に組み込むことができる．一方，効率的な最適解の探索方法がない場合が多く，途中の k-best 解を保持する beam search 探索が用いられることが多いが，beam 幅を増やすと計算コストが増大するトレードオフの関係がある．
+
+リッチな情報を組み込みやすい単語ベース手法に高精度な手法が多いが，パラメータ事前学習の工夫などにより文字ベース手法の方が高精度となることもあり，どちらのタイプの手法が SOTA であるかはデータにより異なる．
+
+代表的な中国語単語分割のツールとして，Stanford Word Segmenter (TSeng 2005) がある．
 
 ### 統計的手法
 #### (Tseng 2005) A conditional random field word segmenter for Sighn bakeoff 2005, Fourth SIGHAN Workshop on Chinese Language Processing, 2005
@@ -173,11 +189,12 @@ beam 幅
 #### (Kurita 2017) Neural joint model for transition-based chinese syntactic analysis, ACL, 2017
 - [参照](https://github.com/hs0041/nlp_survey/wiki/dependency_parsing#kurita-2017-neural-joint-model-for-transition-based-chinese-syntactic-analysis-acl-2017)
 
-## References
+## 参考文献
 ### 日本語単語分割
-- T. Kudo et al., Applying Conditional Random Fields to Japanese Morphological Analysis, EMNLP, 2004
-- G. Neubig et al., Pointwise prediction for robust, adaptable Japanese morphological analysis, NAACL-HLT, 2011
-- H. Morita et al., Morphological Analysis for Unsegmented Languages using Recurrent Neural Network Language Model, EMNLP, 2015
+- S. Kurohashi, Improvements of Japanese morphological analyzer JUMAN, Proceedings of the Workshop on Sharable Natural Language Resources, 1994
+- T. Kudo et al., Applying Conditional Random Fields to Japanese Morphological Analysis, EMNLP, 2004, http://www.aclweb.org/anthology/W/W04/W04-3230.pdf
+- G. Neubig et al., Pointwise prediction for robust, adaptable Japanese morphological analysis, HLT, 2011, http://aclweb.org/anthology/P/P11/P11-2093.pdf
+- H. Morita et al., Morphological Analysis for Unsegmented Languages using Recurrent Neural Network Language Model, EMNLP, 2015, http://aclweb.org/anthology/D15-1276
 - Y. Kitagawa and M. Komachi, Long Short-Term Memory for Japanese Word Segmentation, arXiv, 2017, https://arxiv.org/pdf/1709.08011.pdf
 ### 中国語単語分割
 - H. Tseng et al., A conditional random field word segmenter for SIGHAN bakeoff 2005, Fourth SIGHAN Workshop on Chinese Language Processing, 2005, http://www.aclweb.org/anthology/I/I05/I05-3027.pdf
