@@ -22,6 +22,22 @@ To be written
 To be written
 
 #### (Kiperwasser 2016) Simple and accurate dependency parsing using bidirectional LSTM feature representations, TACL, 2016 [[PDF]](https://arxiv.org/pdf/1603.04351.pdf)
+- 概要：BiLSTM に基づく transition-based および graph-based 手法を提案．Transition-based モデルで，PTB-SD および CTB で SOTA 付近の精度を達成．学習済み word embedding の利用により，transition-based では精度向上しているが (PTB-SD の UAS：93.2 -> 93.9)，graph-based では低下しているが (93.1 -> 93.0) 理由は不明．
+- 方針：transition-based では Shift，Left，Right からアクションを選択する arc-hybrid 法を使用している．graph-based では，arc-factored 法により弧のスコアを基に木のスコアを得る．modifier，head 対のスコアを計算した後，Einser 法により projective な (単語出現順に対して交差のない) 木を得る．弧のラベルは，弧を決定後に予測する．
+- モデル
+  - transition-based： features -> MLP (下図)
+  - graph-based： features -> MLP (arc) / MLP (label)
+- 素性
+  - 共通：単語，品詞の embedding -> BiLSTM = 単語ベクトル
+  - transition-based：stack の位置0,1,2の単語，buffer の位置0の単語
+  - graph-based：head，modifier の単語
+- 学習
+  - transition-based：margin-based hinge loss & dynamic oracle training & aggressive expoloration
+  - graph-based：margin-based hinge loss & loss augmented inference
+- 事前学習：言語モデルタスクにより学習した word embedding を使用 (Dyer 2015 と同モデル)
+- 外部資源：English Gigaword / Chinese Gigaword (word embedding の学習)
+- その他：単語の出現頻度に応じた確率で未知語トークンを割り当てる word dropout を適用
+- 実装：https://github.com/elikip/bist-parser (PyCNN)
 <img src="https://github.com/hs0041/nlp_survey/blob/master/images/dp/kiperwasser2016tacl.png">
 
 #### (Chen 2016) Bi-directional Attention with Agreement for Dependency Parsing, EMNLP, 2016
@@ -45,7 +61,7 @@ To be written
 #### (Dozat 2017a) Deep Biaffine Attention for Neural Dependency Parsing, ICLR, 2017 [[PDF]](https://arxiv.org/pdf/1611.01734.pdf)
 - 概要：Deep Biaffine Attention モデル．PTB-SD で transition-based の SOTA に近い精度 (UAS 95.7) を達成．CoNLL-2017 でも同モデルで SOTA を達成 (Dozat 2017b)．
 - 方針：graph-based 手法で，各単語について最も head らしい単語を選択することで弧を予測した後，予測された (modifier,head) 対の弧に対してラベルを推定する．テスト時は，MST アルゴリズムを適用することで弧の集合が木となることを保証する．
-- モデル：features -> BiLSTM -> MLP(dep) or MLP(head) -> biaffine(arc) / biaffine(label) 
+- モデル：features -> BiLSTM -> MLP(dep) or MLP(head) -> biaffine(arc) / biaffine(label) (下図)
 - 素性：単語，品詞の embedding
 - 学習：言及なし
 - 事前学習・外部資源：GloVe の学習済みモデルを word embedding の初期化に使用
@@ -92,10 +108,10 @@ To be written
 #### (Kurita 2017) Neural joint model for transition-based chinese syntactic analysis, ACL, 2017 [[PDF]](http://www.aclweb.org/anthology/P17-1111)
 - 概要：単語分割+品詞付与+依存構造解析の複合タスクを同時に解く transition-based 手法を提案．CTB5 の単語分割では SegTag モデルにより F値 98.60，品詞付与では SegTagDep モデルにより F値 94.83，依存構造解析では SegTag+Dep ("+" はパイプライン) モデルで F値 82.60 でいずれも SOTA．
 - 方針：単語分割+品詞付与+依存構造解析を一気通貫またはパイプラインで解く transition-based 手法．単語分割，品詞付与に対しては Shift，Append，依存構造解析に対しては Shift，Append，Reduce-right，Reduce-left のアクションを選択することで単語依存構造木を構築する．
-- モデル：features -> MLP+softmax
+- モデル：features -> MLP+softmax (下図)
 - 素性
   - 文字 or 単語ベクトル：文字 n-gram (n=1~4) ごとの BiLSTM の出力を連結
-  - buffer の文字 (位置0)，stack の単語 (位置0,1,2)，stack の単語 (位置0，1) の子供の単語
+  - buffer の位置0の文字，stack の位置0,1,2の単語，stack 位置0,1の単語の子供にあたる単語
 - 学習：gold path の negative log likelifood + ビーム内の系列のスコア
 - 事前学習:word2vec で学習した文字，単語の embedding を使用
 - 外部資源：なし
