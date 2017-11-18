@@ -60,7 +60,7 @@ To be written
 ### ニューラル手法：graph-based
 #### (Dozat 2017a) Deep Biaffine Attention for Neural Dependency Parsing, ICLR, 2017 [[PDF]](https://arxiv.org/pdf/1611.01734.pdf)
 - 概要：Deep Biaffine Attention モデル．PTB-SD で transition-based の SOTA に近い精度 (UAS 95.7) を達成．CoNLL-2017 でも同モデルで SOTA を達成 (Dozat 2017b)．
-- 方針：graph-based 手法で，各単語について最も head らしい単語を選択することで弧を予測した後，予測された (modifier,head) 対の弧に対してラベルを推定する．テスト時は，MST アルゴリズムを適用することで弧の集合が木となることを保証する．
+- 方針：各単語について最も head らしい単語を選択することで弧を予測した後，予測された (modifier,head) 対の弧に対してラベルを推定する graph-based 手法．テスト時は，MST アルゴリズムを適用することで弧の集合が木となることを保証する．
 - モデル：features -> BiLSTM -> MLP(dep) or MLP(head) -> biaffine(arc) / biaffine(label) (下図)
 - 素性：単語，品詞の embedding
 - 学習：言及なし
@@ -69,7 +69,7 @@ To be written
 
 #### (Hashimoto 2017) A Joint Many-Task Model: Growing a Neural Network for Multiple NLP Tasks, EMNLP, 2017 [[PDF]](https://arxiv.org/pdf/1611.01587.pdf)
 - 概要：複数の構文的・意味的タスクを MTL により一つのモデルで解く Joint Many-Task モデルを提案．品詞付与，チャンキング，依存構造解析，文間類似度判定，文間含意認識に適用し，品詞付与以外の4タスクで SOTA．依存構造解析では，単独で解いた場合の UAS 93.35 に対し，MTL の場合の UAS 94.67 を報告している．
-- 方針：graph-based 手法で，各単語について最も head らしい単語を選択することで弧を予測した後，予測された (modifier,head) 対の弧に対してラベルを推定する．解析結果が木でない場合は，first-order Eisner アルゴリズムを適用することで弧の集合が木となることを保証する．
+- 方針：各単語について最も head らしい単語を選択することで弧を予測した後，予測された (modifier,head) 対の弧に対してラベルを推定する graph-based 手法．解析結果が木でない場合は，first-order Eisner アルゴリズムを適用することで弧の集合が木となることを保証する．
 - モデル：features -> BiLSTM -> biaffine+softmax (arc) / linear(?)+softmax (label)
 - 素性：単語 embedding (文字 n-gram embedding の平均で計算)；品詞ラベル，チャンキングラベルの embedding (前段のレイヤーで学習)；チャンキング layer の隠れ層のベクトル
 - 学習：学習データの NLL + 他タスクのパラメータに由来する正則化項
@@ -79,7 +79,16 @@ To be written
 <img src="https://github.com/hs0041/nlp_survey/blob/master/images/dp/hashimoto2017emnlp.png">
 
 #### (Zheng 2017) Incremental Graph-based Neural Dependency Parsing, EMNLP, 2017 [[PDF]](http://www.aclweb.org/anthology/D17-1173)
-<img src="https://github.com/hs0041/nlp_survey/blob/master/images/dp/zhen2017emnlp.png">
+- 概要：高階の素性を用いた graph-based 手法．1階->高階(更新1回)->高階(更新2回)->高階(更新回数上限なし) の各手法の精度 (UAS) は，PTB で 90.88->93.31->94.76->95.53，CTB で 82.97->87.35->88.78->89.42 を達成しており，CTB では SOTA．
+- 方針：各単語について最も head らしい単語を選択することで弧を予測した後，予測された (modifier,head) 対の弧に対してラベルを推定する graph-based 手法．テスト時は，Chu-Liu/Edmons アルゴリズムを適用することで弧の集合が木となることを保証する．1階 (1st-order) の素性のみで弧を推定した後，推定された木構造から得られる 高階 (higher-order) の素性を用いてスコアを更新する方法を提案している．
+- モデル：features -> MLP(left-arc) or MLP(right-arc) or softmax(label)
+- 素性
+  - 1st-order：単語，品詞の embedding -> CNN；head と modifier の距離の離散値
+  - Higher-order：兄弟，祖父，叔父ノードなど (詳細不明)
+- 学習：margin-based loss (arc) / cross entropy loss (label)
+- 事前学習：word2vec の学習済みモデルを word embedding の初期化に使用
+- 外部資源：English Wikipedia / Chinese Wikipedia (word embedding の学習)
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/dp/zheng2017emnlp.png">
 
 ## 日本語 (単語) 依存構造解析
 #### (Tanaka 2015) Word-based Japanese typed dependency parsing with grammatical function analysis, IJCNLP, 2015
@@ -96,7 +105,7 @@ To be written
 ### 統計的手法：graph-based
 #### (Flannery 2010) A Pointwise Approach to Training Dependency Parsers from Partially Annotated Corpora, JNLP, 2010 [[PDF]](https://www.jstage.jst.go.jp/article/jnlp/19/3/19_167/_pdf)
 - 概要：EDA の論文．単語ごとに独立に head を推定しており，部分アノテーションコーパスからの学習が可能．Malt Parser，1st-order/2nd-order MST Parser と比較しほぼ同等の精度 (英語表現辞典コーパスで UAS 96.83) を達成している．
-- 方針：graph-based 手法で，各単語について最も head らしい単語を選択することで弧を予測する．日本語の文を対象とし，head は modifier より必ず後方という制約を入れることで，予測された弧の集合から木が構成されることを保証している (他の言語には Chu-Liu/Edmond 法などの MST アルゴリズムが適用可能)．
+- 方針：各単語について最も head らしい単語を選択することで弧を予測する graph-based 手法．日本語の文を対象とし，head は modifier より必ず後方という制約を入れることで，予測された弧の集合から木が構成されることを保証している (他の言語には Chu-Liu/Edmond 法などの MST アルゴリズムが適用可能)．
 - モデル：対数線形モデル
 - 素性
   - modifier の表層，品詞；head (候補) の表層，品詞
