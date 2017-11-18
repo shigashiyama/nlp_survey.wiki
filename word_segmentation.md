@@ -169,6 +169,9 @@
 - 実装：https://github.com/SUTDNLP/NNTransitionSegmentor
 <img src="https://github.com/hs0041/nlp_survey/blob/master/images/zhang2016acl.png">
 
+#### (Cai 2017) Fast and accurate neural word segmentation for Chinese, arXiv, 2017
+- to be written
+
 #### (Yang 2017) Neural Word Segmentation with Rich Pretraining, ACL, 2017
 - 概要：CWS において，文字ごとに separate/append を予測して決定的に単語を予測していく transition-based 手法を提案．生テキストを活用し，文字 embedding に関する4種類の事前学習を併用し精度向上．SIGHAN2005 PKU (F値 96.3)，AS (95.7)，CityU (96.9) において SOTA．
 - モデル：features -> linear layers
