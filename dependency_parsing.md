@@ -90,6 +90,20 @@ To be written
 - 外部資源：English Wikipedia / Chinese Wikipedia (word embedding の学習)
 <img src="https://github.com/hs0041/nlp_survey/blob/master/images/dp/zheng2017emnlp.png">
 
+#### (Wang 2016) Graph-based Dependency Parsing with Bidirectional LSTM, ACL, 2016 [[PDF]](http://www.aclweb.org/anthology/P16-1218)
+- 概要：LSTM に基づく 1st-order graph-based 手法で，より高次の素性エンジニアリングに基づく伝統的な手法と同等に近い精度を達成している．
+- 方針：(modifier,head) 対に対応する素性を FF に入力することで，弧らしさと弧のラベルを同時に推定する graph-based 手法．
+- モデル：head, modifier に関する features -> FF
+- 素性
+  - word rep: word, POS -> FF -> BiLSTM
+  - word rep -> LSTM-Minus -> segment rep (prefix,infix,suffix)
+  - distance embedding
+- 学習：max-margin
+- 事前学習：structured skipgram の学習済みモデルを word embdding の初期化に使用
+- その他：隠れ層の FF レイヤーに tanh-cube activation を適用
+- 外部資源：Gigaword corpus (word embedding の学習)
+<img src="https://github.com/hs0041/nlp_survey/blob/master/images/dp/wang2016acl.png">
+
 ## 日本語 (単語) 依存構造解析
 #### (Tanaka 2015) Word-based Japanese typed dependency parsing with grammatical function analysis, IJCNLP, 2015
 To be written
