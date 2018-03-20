@@ -68,7 +68,11 @@ https://machinelearningmastery.com/datasets-natural-language-processing/
   - FNET - preprocessor for BBN, OntoNote, WIki data  
     (Abhishek 2017)  
     https://github.com/abhipec/fnet
-https://github.com/abhipec/fnet
+- Relation Extraction
+  - RANIS - Relational representation of context-dependent roles on information science papers  
+    http://mynlp.github.io/ranis/
+  - the datasets for automatic keyphrase extraction task  
+    https://github.com/snkim/AutomaticKeyphraseExtraction
 - Language Modeling
   - One Billion Word Benchmark  
   https://github.com/ciprian-chelba/1-billion-word-language-modeling-benchmark
