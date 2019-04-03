@@ -1,0 +1,173 @@
+# 日本語言語資源・ツール
+
+### 言語資源集
+- GSK：言語資源カタログ  
+  http://www.gsk.or.jp/catalog/
+- 情報学研究データリポジトリ  
+  https://www.nii.ac.jp/dsc/idr/datalist.html
+- NTCIR：テストコレクション一覧  
+  http://research.nii.ac.jp/ntcir/data/data-ja.html
+- ALAGIN 言語資源・音声資源サイト  
+  https://alaginrc.nict.go.jp/resources.html
+- 日本の言語資源・ツールのカタログ  
+https://www.jaist.ac.jp/project/NLP_Portal/doc/LR/lr-cat-j.html
+- 京都大学 黒橋・河原研究室 - 自然言語処理のためのリソース  
+  http://nlp.ist.i.kyoto-u.ac.jp/index.php?NLP%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9
+- 京都大学 学術情報メディアセンター 大規模テキストアーカイブ研究分野  
+  http://www.ar.media.kyoto-u.ac.jp/data/
+- 京都大学情報学研究科--NTTコミュニケーション科学基礎研究所 共同研究ユニット  
+  http://nlp.ist.i.kyoto-u.ac.jp/kuntt/
+- 東北大学 乾・鈴木研究室 - Open Resources  
+  https://www.nlp.ecei.tohoku.ac.jp/research/open-resources/
+
+### 生コーパス
+- 日本語 Wikipedia  
+https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89
+- 青空文庫  
+  https://www.aozora.gr.jp/  
+  https://github.com/aozorabunko/aozorabunko
+
+### タグ付きコーパス
+#### 形態素
+- 現代日本語書き言葉均衡コーパス (BCCWJ)  
+  http://pj.ninjal.ac.jp/corpus_center/bccwj/dvd-index.html
+- Project Next NLP 形態素解析 (BCCWJ test set ID list)  
+  http://www.ar.media.kyoto-u.ac.jp/mori/research/topics/PST/NextNLP.html
+- 京都大学テキストコーパス， 大学ウェブ文書リードコーパス  
+  http://nlp.ist.i.kyoto-u.ac.jp/index.php?NLP%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9
+- 首都大日本語 Twitter コーパス  
+  https://github.com/tmu-nlp/TwitterCorpus
+
+#### 依存構造
+- Universal Dependencies  
+  http://universaldependencies.org/
+- Japanese Dependency Corpus  
+  http://www.ar.media.kyoto-u.ac.jp/data/word-dep/
+- BCCWJ-DepPara (文節単位係り受け・並列構造アノテーションデータ)  
+  https://github.com/masayu-a/BCCWJ-DepPara2  
+  http://www.anlp.jp/proceedings/annual_meeting/2013/pdf_dir/X1-2.pdf
+
+#### 固有表現
+- BCCWJ NEコーパス  
+  https://sites.google.com/site/projectnextnlpne/
+- GSK2014-A 拡張固有表現タグ付きコーパス (BCCWJ コアデータ, 毎日新聞'95)  
+  http://www.gsk.or.jp/catalog/gsk2014-a/
+- 「拡張固有表表現＋Wikipedia」データ  
+  http://www.languagecraft.com/enew/
+
+#### エンティティリンキング
+- Japanese Wikification  
+  http://murawaki.org/research/wikify-data.html
+- 日本語Wikificationコーパス  
+  http://www.cl.ecei.tohoku.ac.jp/jawikify/
+
+#### 関係抽出
+  - RANIS - Relational representation of context-dependent roles on information science papers  
+    http://mynlp.github.io/ranis/
+
+#### その他タグ付きコーパス
+- 解析済みブログコーパス  
+  http://nlp.ist.i.kyoto-u.ac.jp/kuntt/
+- クックパッドデータセット / フローグラフコーパス  
+  http://www.nii.ac.jp/dsc/idr/cookpad/cookpad.html  
+  http://www.ar.media.kyoto-u.ac.jp/data/recipe/
+
+### 対訳コーパス
+- Asian Scientific Paper Excerpt Corpus (ASPEC)  
+  http://lotus.kuee.kyoto-u.ac.jp/ASPEC/
+- JPO コーパス / JPO Patent Corpus for WAT  
+  https://alaginrc.nict.go.jp/resources/jpo-info/jpo-outline.html  
+  http://lotus.kuee.kyoto-u.ac.jp/WAT/patent/jpc2018.html (only available for WAT participants)
+- JIJI Corpus
+  only available for WAT participants
+  http://lotus.kuee.kyoto-u.ac.jp/WAT/jiji-corpus/
+- Asian Language Treebank (ALT) Project  
+  http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/index.html
+- Japanese-English Subtitle Corpus  
+  http://cs.stanford.edu/~rpryzant/jesc/
+- Graham Neubig：日本語対訳データ  
+  http://www.phontron.com/japanese-translation-data.php?lang=ja
+- small_parallel_enja: 50k En/Ja Parallel Corpus for Testing SMT Methods  
+  https://github.com/odashi/small_parallel_enja
+
+### 辞書・シソーラス等
+- UniDic  
+  http://pj.ninjal.ac.jp/corpus_center/unidic/
+- mecab-ipadic-NEologd  
+  https://github.com/neologd/mecab-ipadic-neologd/
+- つつじ：日本語機能表現辞書  
+  http://www.cl.inf.uec.ac.jp/lr/tsutsuji/
+- Japanese WordNet  
+  http://compling.hss.ntu.edu.sg/wnja/index.en.html
+- PPDB : Japanese - 日本語言い換えデータベース  
+  http://ahclab.naist.jp/resource/jppdb/
+
+### Word Embedding 学習済みベクトル・関連データ
+- 日本語単語類似度データセット  
+  https://github.com/tmu-nlp/JapaneseWordSimilarityDataset/blob/master/README.md
+- chakin - downloader for pre-trained word vectors  
+  https://github.com/chakki-works/chakin  
+  http://qiita.com/Hironsan/items/85b281270671dde3555d
+- 東北大学 乾・岡崎研究室：日本語 Wikipedia エンティティベクトル  
+  http://www.cl.ecei.tohoku.ac.jp/~m-suzuki/jawiki_vector/
+- 白ヤギコーポレーション：word2vecの学習済み日本語モデル  
+  http://aial.shiroyagi.co.jp/2017/02/japanese-word2vec-model-builder/
+
+--------
+
+### テキスト解析ツール
+
+#### テキスト解析ツール群
+- 日本語自然言語処理ライブラリ GiNZA  
+  https://www.recruit.co.jp/newsroom/2019/0402_18331.html  
+  https://megagonlabs.github.io/ginza/
+- 国立情報学研究所 宮尾研究室 - 研究成果  
+  https://mynlp.github.io/ja/projects
+
+#### 単語分割・形態素解析
+- MeCab  
+  http://taku910.github.io/mecab/
+- KyTea  
+  http://www.phontron.com/kytea/index-ja.html
+- 日本語形態素解析システム JUMAN/JUMAN++  
+  http://nlp.ist.i.kyoto-u.ac.jp/index.php?NLP%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9
+- Sudachi, SudachiPy
+  https://github.com/WorksApplications/Sudachi  
+  https://github.com/WorksApplications/SudachiPy
+- 中・長単位解析器 Comainu  
+  http://comainu.org/
+
+#### 依存構造解析
+- CaboCha  
+  https://taku910.github.io/cabocha/
+- 日本語構文解析システム KNP  
+  http://nlp.ist.i.kyoto-u.ac.jp/index.php?NLP%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9
+- J.DepP - C++ implementation of Japanese Dependency Parsers  
+  http://www.tkl.iis.u-tokyo.ac.jp/~ynaga/jdepp/
+- EDA 係り受け解析器  
+  http://www.ar.media.kyoto-u.ac.jp/tool/EDA/
+
+#### 述語項構造解析
+- ChaPAS
+  https://github.com/yotarow/chapas
+- ShynCha  
+  https://sites.google.com/site/ryuiida/syncha
+
+#### 機能表現・モダリティ解析
+- 日本語拡張モダリティ解析器 Zunda  
+  https://jmizuno.github.io/zunda/
+
+#### その他 前処理ツール
+- SentencePiece  
+  https://github.com/google/sentencepiece
+- WikiExtractor  
+  https://github.com/attardi/wikiextractor
+- nwc-toolkit  
+  https://code.google.com/archive/p/nwc-toolkit/  
+  https://github.com/xen/nwc-toolkit
+- Chazutsu  
+  https://github.com/chakki-works/chazutsu
+
+### アノテーションツール
+- brat rapid annotation tool  
+  http://brat.nlplab.org/
