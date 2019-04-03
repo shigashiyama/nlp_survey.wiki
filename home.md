@@ -5,6 +5,6 @@
 - [[Word Segmentation|word_segmentation]]
 - [[Dependency Parsing|dependency_parsing]]
 
-### [[Links to Technical Articles|articles]]
+### Tools and Resources
 
-### [[Links to Tools and Resources|resources]]
+- [[日本語言語資源・ツール|japanese_resources]]
