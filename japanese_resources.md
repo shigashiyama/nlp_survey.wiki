@@ -47,6 +47,12 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   https://github.com/masayu-a/BCCWJ-DepPara2  
   http://www.anlp.jp/proceedings/annual_meeting/2013/pdf_dir/X1-2.pdf
 
+#### 意味解析
+- NPCMJ（NINJAL Parsed Corpus of Modern Japanese）  
+  http://npcmj.ninjal.ac.jp/
+- 解析済みブログコーパス  
+  http://nlp.ist.i.kyoto-u.ac.jp/kuntt/
+
 #### 固有表現
 - BCCWJ NEコーパス  
   https://sites.google.com/site/projectnextnlpne/
@@ -66,8 +72,6 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
     http://mynlp.github.io/ranis/
 
 #### その他タグ付きコーパス
-- 解析済みブログコーパス  
-  http://nlp.ist.i.kyoto-u.ac.jp/kuntt/
 - クックパッドデータセット / フローグラフコーパス  
   http://www.nii.ac.jp/dsc/idr/cookpad/cookpad.html  
   http://www.ar.media.kyoto-u.ac.jp/data/recipe/
@@ -101,10 +105,14 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://compling.hss.ntu.edu.sg/wnja/index.en.html
 - PPDB : Japanese - 日本語言い換えデータベース  
   http://ahclab.naist.jp/resource/jppdb/
+- 述語項構造シソーラス  
+  http://www.cl.cs.okayama-u.ac.jp/rsc/data/
 
 ### Word Embedding 学習済みベクトル・関連データ
 - 日本語単語類似度データセット  
   https://github.com/tmu-nlp/JapaneseWordSimilarityDataset/blob/master/README.md
+- 大規模コーパスと複数粒度分割による日本語単語分散表現  
+  https://www.worksap.co.jp/nlp-activity/word-vector/
 - chakin - downloader for pre-trained word vectors  
   https://github.com/chakki-works/chakin  
   http://qiita.com/Hironsan/items/85b281270671dde3555d
@@ -171,3 +179,5 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 ### アノテーションツール
 - brat rapid annotation tool  
   http://brat.nlplab.org/
+- doccano  
+  https://github.com/chakki-works/doccano
