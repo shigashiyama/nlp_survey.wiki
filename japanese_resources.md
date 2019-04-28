@@ -48,10 +48,14 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://www.anlp.jp/proceedings/annual_meeting/2013/pdf_dir/X1-2.pdf
 
 #### 意味解析
-- NPCMJ（NINJAL Parsed Corpus of Modern Japanese）  
-  http://npcmj.ninjal.ac.jp/
-- 解析済みブログコーパス  
+- NPCMJ（NINJAL Parsed Corpus of Modern Japanese） [句構造，ゼロ照応 など]  
+  http://npcmj.ninjal.ac.jp/  
+  https://msu.edu/~matsuiai/slides/NINJAL_salon_20161129_final.pdf
+- 解析済みブログコーパス [形態素，構文，格・省略・照応，評判情報]  
   http://nlp.ist.i.kyoto-u.ac.jp/kuntt/
+- クックパッドデータセット / フローグラフコーパス [形態素，依存構造，意味役割]  
+  http://www.nii.ac.jp/dsc/idr/cookpad/cookpad.html  
+  http://www.ar.media.kyoto-u.ac.jp/data/recipe/
 
 #### 固有表現
 - BCCWJ NEコーパス  
@@ -70,11 +74,6 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 #### 関係抽出
   - RANIS - Relational representation of context-dependent roles on information science papers  
     http://mynlp.github.io/ranis/
-
-#### その他タグ付きコーパス
-- クックパッドデータセット / フローグラフコーパス  
-  http://www.nii.ac.jp/dsc/idr/cookpad/cookpad.html  
-  http://www.ar.media.kyoto-u.ac.jp/data/recipe/
 
 ### 対訳コーパス
 - Asian Scientific Paper Excerpt Corpus (ASPEC)  
