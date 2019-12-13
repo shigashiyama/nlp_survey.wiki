@@ -107,7 +107,7 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - 述語項構造シソーラス  
   http://www.cl.cs.okayama-u.ac.jp/rsc/data/
 
-### Word Embedding 学習済みベクトル・関連データ
+### Word Embedding 学習済みモデル・関連データ
 - 日本語単語類似度データセット  
   https://github.com/tmu-nlp/JapaneseWordSimilarityDataset/blob/master/README.md
 - 大規模コーパスと複数粒度分割による日本語単語分散表現  
@@ -119,6 +119,16 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://www.cl.ecei.tohoku.ac.jp/~m-suzuki/jawiki_vector/
 - 白ヤギコーポレーション：word2vecの学習済み日本語モデル  
   http://aial.shiroyagi.co.jp/2017/02/japanese-word2vec-model-builder/
+
+### BERT 学習済みモデル
+- 黒橋・河原研究室 - BERT日本語Pretrainedモデル  
+  http://nlp.ist.i.kyoto-u.ac.jp/index.php?BERT%E6%97%A5%E6%9C%AC%E8%AA%9EPretrained%E3%83%A2%E3%83%87%E3%83%AB
+- yoheikikuta - BERT with SentencePiece for Japanese text  
+  https://github.com/yoheikikuta/bert-japanese
+- hottoSNS-BERT：大規模日本語SNSコーパスによる文分散表現モデル  
+  https://github.com/hottolink/hottoSNS-bert
+- google-research - BERT  
+  https://github.com/google-research/bert
 
 --------
 
