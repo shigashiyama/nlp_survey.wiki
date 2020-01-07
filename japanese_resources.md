@@ -10,7 +10,9 @@
 - ALAGIN 言語資源・音声資源サイト  
   https://alaginrc.nict.go.jp/resources.html
 - 日本の言語資源・ツールのカタログ  
-https://www.jaist.ac.jp/project/NLP_Portal/doc/LR/lr-cat-j.html
+  https://www.jaist.ac.jp/project/NLP_Portal/doc/LR/lr-cat-j.html
+- arXivTimes - DataSets  
+  https://github.com/arXivTimes/arXivTimes/tree/master/datasets
 - 京都大学 黒橋・河原研究室 - 自然言語処理のためのリソース  
   http://nlp.ist.i.kyoto-u.ac.jp/index.php?NLP%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9
 - 京都大学 学術情報メディアセンター 大規模テキストアーカイブ研究分野  
@@ -26,6 +28,8 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - 青空文庫  
   https://www.aozora.gr.jp/  
   https://github.com/aozorabunko/aozorabunko
+- CoARiJ: Corpus of Annual Reports in Japan  
+  https://github.com/chakki-works/CoARiJ
 
 ### タグ付きコーパス
 #### 形態素
@@ -76,6 +80,8 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
     http://mynlp.github.io/ranis/
 
 ### 対訳コーパス
+- JParaCrawl  
+  http://www.kecl.ntt.co.jp/icl/lirg/jparacrawl/
 - Asian Scientific Paper Excerpt Corpus (ASPEC)  
   http://lotus.kuee.kyoto-u.ac.jp/ASPEC/
 - JPO コーパス / JPO Patent Corpus for WAT  
@@ -106,10 +112,14 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://ahclab.naist.jp/resource/jppdb/
 - 述語項構造シソーラス  
   http://www.cl.cs.okayama-u.ac.jp/rsc/data/
+- 漢字を構成する部首/偏旁のデータセット  
+  https://yag-ays.github.io/project/kanjivg-radical/
 
 ### Word Embedding 学習済みモデル・関連データ
 - 日本語単語類似度データセット  
   https://github.com/tmu-nlp/JapaneseWordSimilarityDataset/blob/master/README.md
+- The Japanese Bigger Analogy Test Set (jBATS)  
+  https://vecto.space/projects/jBATS/
 - 大規模コーパスと複数粒度分割による日本語単語分散表現  
   https://www.worksap.co.jp/nlp-activity/word-vector/
 - chakin - downloader for pre-trained word vectors  
@@ -148,7 +158,7 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://www.phontron.com/kytea/index-ja.html
 - 日本語形態素解析システム JUMAN/JUMAN++  
   http://nlp.ist.i.kyoto-u.ac.jp/index.php?NLP%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9
-- Sudachi, SudachiPy
+- Sudachi, SudachiPy  
   https://github.com/WorksApplications/Sudachi  
   https://github.com/WorksApplications/SudachiPy
 - 中・長単位解析器 Comainu  
