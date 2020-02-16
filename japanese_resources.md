@@ -79,6 +79,10 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   - RANIS - Relational representation of context-dependent roles on information science papers  
     http://mynlp.github.io/ranis/
 
+#### 話者情報
+- BTSJ日本語自然会話コーパス  
+  https://ninjal-usamilab.info/lab/btsj_corpus/
+
 ### 対訳コーパス
 - JParaCrawl  
   http://www.kecl.ntt.co.jp/icl/lirg/jparacrawl/
@@ -87,7 +91,7 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - JPO コーパス / JPO Patent Corpus for WAT  
   https://alaginrc.nict.go.jp/resources/jpo-info/jpo-outline.html  
   http://lotus.kuee.kyoto-u.ac.jp/WAT/patent/jpc2018.html (only available for WAT participants)
-- JIJI Corpus
+- JIJI Corpus  
   only available for WAT participants
   http://lotus.kuee.kyoto-u.ac.jp/WAT/jiji-corpus/
 - Asian Language Treebank (ALT) Project  
@@ -98,6 +102,14 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://www.phontron.com/japanese-translation-data.php?lang=ja
 - small_parallel_enja: 50k En/Ja Parallel Corpus for Testing SMT Methods  
   https://github.com/odashi/small_parallel_enja
+- OPUS  
+  http://opus.nlpl.eu/
+
+### 文字認識データ
+- 日本古典籍くずし字データセット  
+  http://codh.rois.ac.jp/char-shape/  
+- KMNISTデータセット（機械学習用くずし字データセット）  
+  http://codh.rois.ac.jp/kmnist/
 
 ### 辞書・シソーラス等
 - UniDic  
