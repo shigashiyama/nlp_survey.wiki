@@ -74,6 +74,8 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://murawaki.org/research/wikify-data.html
 - 日本語Wikificationコーパス  
   http://www.cl.ecei.tohoku.ac.jp/jawikify/
+- nayose-wikipedia-ja (Wikipediaから作成した日本語名寄せデータセット)  
+  https://github.com/yagays/nayose-wikipedia-ja
 
 #### 関係抽出
   - RANIS - Relational representation of context-dependent roles on information science papers  
@@ -143,6 +145,8 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://aial.shiroyagi.co.jp/2017/02/japanese-word2vec-model-builder/
 
 ### BERT 学習済みモデル
+- Bert Lang Street  
+  https://bertlang.unibocconi.it/
 - 黒橋・河原研究室 - BERT日本語Pretrainedモデル  
   http://nlp.ist.i.kyoto-u.ac.jp/index.php?BERT%E6%97%A5%E6%9C%AC%E8%AA%9EPretrained%E3%83%A2%E3%83%87%E3%83%AB
 - yoheikikuta - BERT with SentencePiece for Japanese text  
@@ -192,7 +196,9 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - ShynCha  
   https://sites.google.com/site/ryuiida/syncha
 
-#### 機能表現・モダリティ解析
+#### その他 言語解析ツール
+- 照応解析システムANASYS  
+  http://www-haradalb.it.aoyama.ac.jp/anasys.html
 - 日本語拡張モダリティ解析器 Zunda  
   https://jmizuno.github.io/zunda/
 
