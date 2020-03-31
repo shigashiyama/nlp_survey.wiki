@@ -2,7 +2,7 @@
 
 ## Multilingual
 - Asian Language Treebank (ALT)
-  - Parallel corpora including English, Bengali， Indonesian, Japanese, Filipino, Vietnamese, Myanmar, Thai, Malay, Khmer
+  - Parallel corpora including English, Bengali, Indonesian, Japanese, Filipino, Vietnamese, Myanmar, Thai, Malay, and Khmer texts
   - http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/
 - IIT Bombay English-Hindi Corpus
   - http://www.cfilt.iitb.ac.in/iitb_parallel/
@@ -30,4 +30,9 @@
 - InterBEST 2009 dataset  
   - Word segmentation, named entity  
   - https://thailang.nectec.or.th/downloadcenter/indexae01.html?option=com_docman&task=cat_view&gid=40&Itemid=61
+
+## Khmer
+- Khmer ALT
+  - Tokenization, POS tag
+  - http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/
 
