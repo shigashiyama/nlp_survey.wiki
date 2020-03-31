@@ -1,0 +1,33 @@
+# Asian Language Resources
+
+## Multilingual
+- Asian Language Treebank (ALT)
+  - Parallel corpora including English, Bengali， Indonesian, Japanese, Filipino, Vietnamese, Myanmar, Thai, Malay, Khmer
+  - http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/
+- IIT Bombay English-Hindi Corpus
+  - http://www.cfilt.iitb.ac.in/iitb_parallel/
+- EnTam: An English-Tamil Parallel Corpus
+  - http://ufal.mff.cuni.cz/~ramasamy/parallel/html/
+- UCSY corpus and ALT corpus for WAT Myanmar-English task
+  - http://lotus.kuee.kyoto-u.ac.jp/WAT/my-en-data/
+- ECCC corpus and ALT corpus for WAT Khmer-English task
+  - http://lotus.kuee.kyoto-u.ac.jp/WAT/km-en-data/
+- Japanese-Russian-English News Commentary Parallel Data
+  - https://github.com/aizhanti/JaRuNC
+
+## Vietnamese
+- VLSP 2013 datasets  
+  - Word segmentation, POS tag
+  - https://vlsp.org.vn/resources-vlsp2013
+
+## Burmese (Myanmar)
+- Burmese ALT
+  - Tokenization, POS tag, phrase structure
+  - http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/
+  - https://dl.acm.org/doi/pdf/10.1145/3373268
+
+## Thai
+- InterBEST 2009 dataset  
+  - Word segmentation, named entity  
+  - https://thailang.nectec.or.th/downloadcenter/indexae01.html?option=com_docman&task=cat_view&gid=40&Itemid=61
+
