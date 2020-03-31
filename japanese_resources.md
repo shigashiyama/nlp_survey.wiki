@@ -149,6 +149,8 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   https://bertlang.unibocconi.it/
 - 黒橋・河原研究室 - BERT日本語Pretrainedモデル  
   http://nlp.ist.i.kyoto-u.ac.jp/index.php?BERT%E6%97%A5%E6%9C%AC%E8%AA%9EPretrained%E3%83%A2%E3%83%87%E3%83%AB
+- NICT BERT 日本語 Pre-trained モデル  
+  https://alaginrc.nict.go.jp/nict-bert/index.html
 - yoheikikuta - BERT with SentencePiece for Japanese text  
   https://github.com/yoheikikuta/bert-japanese
 - hottoSNS-BERT：大規模日本語SNSコーパスによる文分散表現モデル  
