@@ -7,4 +7,5 @@
 
 ### Tools and Resources
 
-- [[日本語言語資源・ツール|japanese_resources]]
+- [[Japanese Language Resources|japanese_resources]]
+- [[Asian Language Resources|asianlang_resources]]
