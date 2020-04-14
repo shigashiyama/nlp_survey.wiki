@@ -4,6 +4,9 @@
 - Asian Language Treebank (ALT)
   - Parallel corpora including English, Bengali, Indonesian, Japanese, Filipino, Vietnamese, Myanmar, Thai, Malay, and Khmer texts
   - http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/
+- IWSLT 2017 TED Talks MT task
+  - Parallel corpora: English <--> Arabic, German, French, Japanese, Korean, Chinese
+  - https://wit3.fbk.eu/mt.php?release=2017-01-trnted
 - IIT Bombay English-Hindi Corpus
   - http://www.cfilt.iitb.ac.in/iitb_parallel/
 - EnTam: An English-Tamil Parallel Corpus
