@@ -107,6 +107,10 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - OPUS  
   http://opus.nlpl.eu/
 
+### 音声データ
+- 同時通訳データベース (有償)  
+  http://sidb.jp/
+
 ### 文字認識データ
 - 日本古典籍くずし字データセット  
   http://codh.rois.ac.jp/char-shape/  
