@@ -8,7 +8,7 @@
 - NTCIR：テストコレクション一覧  
   http://research.nii.ac.jp/ntcir/data/data-ja.html
 - ALAGIN 言語資源・音声資源サイト  
-  https://alaginrc.nict.go.jp/resources.html
+  https://alaginrc.nict.go.jp
 - 日本の言語資源・ツールのカタログ  
   https://www.jaist.ac.jp/project/NLP_Portal/doc/LR/lr-cat-j.html
 - arXivTimes - DataSets  
@@ -106,6 +106,12 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   https://github.com/odashi/small_parallel_enja
 - OPUS  
   http://opus.nlpl.eu/
+
+### 要約コーパス
+- NTCIR14 QALab-PoliInfo  
+http://research.nii.ac.jp/ntcir/permission/ntcir-14/perm-ja-QALab.html
+- NTCIR-7 MuST  
+http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
 
 ### 音声データ
 - 同時通訳データベース (有償)  
