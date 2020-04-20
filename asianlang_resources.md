@@ -18,6 +18,13 @@
 - Japanese-Russian-English News Commentary Parallel Data
   - https://github.com/aizhanti/JaRuNC
 
+## Chinese
+- SIGHAN 2005 Chinese Word Segmentation Bakeoff dataset  
+  http://sighan.cs.uchicago.edu/bakeoff2005/
+- SCTB: A Chinese Treebank in Scientific Domain  
+  - Word segmentation, phrase structure
+  - http://nlp.ist.i.kyoto-u.ac.jp/EN/index.php?A%20Chinese%20Treebank%20in%20Scientific%20Domain%20%28SCTB%29
+
 ## Vietnamese
 - VLSP 2013 datasets  
   - Word segmentation, POS tag
