@@ -51,6 +51,12 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   https://github.com/masayu-a/BCCWJ-DepPara2  
   http://www.anlp.jp/proceedings/annual_meeting/2013/pdf_dir/X1-2.pdf
 
+#### 述語項構造・意味役割
+- BCCWJ-PT  
+  http://pth.cl.cs.okayama-u.ac.jp/
+- NAISTテキストコーパスに対する述語語義と意味役割のアノテーションデータ  
+  https://github.com/shirayu/naist-srl
+
 #### 意味解析
 - NPCMJ（NINJAL Parsed Corpus of Modern Japanese） [句構造，ゼロ照応 など]  
   http://npcmj.ninjal.ac.jp/  
@@ -165,6 +171,8 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   https://github.com/yoheikikuta/bert-japanese
 - hottoSNS-BERT：大規模日本語SNSコーパスによる文分散表現モデル  
   https://github.com/hottolink/hottoSNS-bert
+- Laboro BERT Japanese: Japanese BERT Pre-Trained With Web-Corpus  
+  https://github.com/laboroai/Laboro-BERT-Japanese
 - google-research - BERT  
   https://github.com/google-research/bert
 
@@ -202,11 +210,13 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
 - EDA 係り受け解析器  
   http://www.ar.media.kyoto-u.ac.jp/tool/EDA/
 
-#### 述語項構造解析
-- ChaPAS
+#### 述語項構造解析・意味役割付与
+- ChaPAS  
   https://github.com/yotarow/chapas
 - ShynCha  
   https://sites.google.com/site/ryuiida/syncha
+- 意味役割付与システム Argument Structure Analyzer (ASA)  
+  http://www.cl.cs.okayama-u.ac.jp/study/project/asa/
 
 #### その他 言語解析ツール
 - 照応解析システムANASYS  
