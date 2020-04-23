@@ -181,6 +181,8 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   https://github.com/laboroai/Laboro-BERT-Japanese
 - google-research - BERT  
   https://github.com/google-research/bert
+- Japanese DistilBERT Pretrained Model  
+  https://github.com/BandaiNamcoResearchInc/DistilBERT-base-jp
 
 --------
 
