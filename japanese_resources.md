@@ -67,13 +67,15 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://www.nii.ac.jp/dsc/idr/cookpad/cookpad.html  
   http://www.ar.media.kyoto-u.ac.jp/data/recipe/
 
-#### 固有表現
+#### 固有表現・情報抽出
 - BCCWJ NEコーパス  
   https://sites.google.com/site/projectnextnlpne/
 - GSK2014-A 拡張固有表現タグ付きコーパス (BCCWJ コアデータ, 毎日新聞'95)  
   http://www.gsk.or.jp/catalog/gsk2014-a/
 - 「拡張固有表表現＋Wikipedia」データ  
   http://www.languagecraft.com/enew/
+- 評価対象-評価表現抽出用 日本語Twitterデータセット  
+  http://www.cl.ecei.tohoku.ac.jp/resources/twitter_target_review/
 
 #### エンティティリンキング
 - Japanese Wikification  
@@ -144,6 +146,10 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   http://www.cl.cs.okayama-u.ac.jp/rsc/data/
 - 漢字を構成する部首/偏旁のデータセット  
   https://yag-ays.github.io/project/kanjivg-radical/
+- 地名情報処理システム GeoNLP  
+  https://geonlp.ex.nii.ac.jp/dictionary
+- 日本会社名辞書 Japanese Company Lexicon (JCLdic)  
+  https://github.com/chakki-works/Japanese-Company-Lexicon
 
 ### Word Embedding 学習済みモデル・関連データ
 - 日本語単語類似度データセット  
