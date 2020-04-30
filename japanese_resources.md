@@ -133,9 +133,11 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
 
 ### 辞書・シソーラス等
 - UniDic  
-  http://pj.ninjal.ac.jp/corpus_center/unidic/
+  https://unidic.ninjal.ac.jp/
 - mecab-ipadic-NEologd  
   https://github.com/neologd/mecab-ipadic-neologd/
+- Sudachi 同義語辞書  
+  https://github.com/WorksApplications/SudachiDict/blob/develop/docs/synonyms.md
 - つつじ：日本語機能表現辞書  
   http://www.cl.inf.uec.ac.jp/lr/tsutsuji/
 - Japanese WordNet  
@@ -169,6 +171,8 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
 ### BERT 学習済みモデル
 - Bert Lang Street  
   https://bertlang.unibocconi.it/
+- google-research - BERT  
+  https://github.com/google-research/bert
 - 黒橋・河原研究室 - BERT日本語Pretrainedモデル  
   http://nlp.ist.i.kyoto-u.ac.jp/index.php?BERT%E6%97%A5%E6%9C%AC%E8%AA%9EPretrained%E3%83%A2%E3%83%87%E3%83%AB
 - NICT BERT 日本語 Pre-trained モデル  
@@ -179,10 +183,10 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   https://github.com/hottolink/hottoSNS-bert
 - Laboro BERT Japanese: Japanese BERT Pre-Trained With Web-Corpus  
   https://github.com/laboroai/Laboro-BERT-Japanese
-- google-research - BERT  
-  https://github.com/google-research/bert
 - Japanese DistilBERT Pretrained Model  
   https://github.com/BandaiNamcoResearchInc/DistilBERT-base-jp
+- UTH-BERT: a BERT pre-trained with Japanese clinical text  
+  https://ai-health.m.u-tokyo.ac.jp/uth-bert
 
 --------
 
