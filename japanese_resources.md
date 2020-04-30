@@ -152,6 +152,17 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   https://geonlp.ex.nii.ac.jp/dictionary
 - 日本会社名辞書 Japanese Company Lexicon (JCLdic)  
   https://github.com/chakki-works/Japanese-Company-Lexicon
+- バイオサイエンスデータベースセンター 科学技術用語形態素解析辞書  
+  - JSTシソーラス見出し語・同義語辞書  
+    https://dbarchive.biosciencedbc.jp/jp/mecab/data-1.html
+  - J-GLOBAL MeSH辞書  
+    https://dbarchive.biosciencedbc.jp/jp/mecab/data-2.html
+  - 日化辞辞書  
+    https://dbarchive.biosciencedbc.jp/jp/mecab/data-3.html
+- 万病辞書  
+  http://sociocom.jp/~data/2018-manbyo/index.html
+- 医療用語辞書 ComeJisyo  
+  https://ja.osdn.net/projects/comedic/
 
 ### Word Embedding 学習済みモデル・関連データ
 - 日本語単語類似度データセット  
