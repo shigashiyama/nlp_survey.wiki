@@ -25,11 +25,15 @@
 ### 生コーパス
 - 日本語 Wikipedia  
 https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89
+- WikiText-JA  
+  http://www.ar.media.kyoto-u.ac.jp/data/wikitext-ja/home.html
 - 青空文庫  
   https://www.aozora.gr.jp/  
   https://github.com/aozorabunko/aozorabunko
 - CoARiJ: Corpus of Annual Reports in Japan  
   https://github.com/chakki-works/CoARiJ
+- 地方議会会議録コーパス  
+  http://local-politics.jp/
 
 ### タグ付きコーパス
 #### 形態素
@@ -114,6 +118,12 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   https://github.com/odashi/small_parallel_enja
 - OPUS  
   http://opus.nlpl.eu/
+
+#### 学習者コーパス
+- 作文対訳DB：日本語学習者による日本語作文と，その母語訳との対訳データベース  
+  http://shachi.org/resources/3382?ln=jpn
+- NAIST Lang-8 Learner Corpora  
+  https://sites.google.com/site/naistlang8corpora/
 
 ### 要約コーパス
 - NTCIR14 QALab-PoliInfo  
