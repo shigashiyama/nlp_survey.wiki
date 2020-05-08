@@ -158,6 +158,8 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   http://www.cl.cs.okayama-u.ac.jp/rsc/data/
 - 漢字を構成する部首/偏旁のデータセット  
   https://yag-ays.github.io/project/kanjivg-radical/
+- 郵便番号データ  
+  https://www.post.japanpost.jp/zipcode/download.html
 - 地名情報処理システム GeoNLP  
   https://geonlp.ex.nii.ac.jp/dictionary
 - 日本会社名辞書 Japanese Company Lexicon (JCLdic)  
