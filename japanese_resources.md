@@ -72,6 +72,8 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://www.ar.media.kyoto-u.ac.jp/data/recipe/
 
 #### 固有表現・情報抽出
+- UD Japanese GSD (v2.6 or later)  
+  https://github.com/megagonlabs/UD_Japanese-GSD
 - BCCWJ NEコーパス  
   https://sites.google.com/site/projectnextnlpne/
 - GSK2014-A 拡張固有表現タグ付きコーパス (BCCWJ コアデータ, 毎日新聞'95)  
@@ -130,6 +132,10 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 http://research.nii.ac.jp/ntcir/permission/ntcir-14/perm-ja-QALab.html
 - NTCIR-7 MuST  
 http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
+
+### 質問応答コーパス
+- JAQKET:クイズを題材にした日本語QAデータセット  
+  https://www.nlp.ecei.tohoku.ac.jp/projects/jaqket/
 
 ### 音声データ
 - 同時通訳データベース (有償)  
