@@ -95,9 +95,15 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   - RANIS - Relational representation of context-dependent roles on information science papers  
     http://mynlp.github.io/ranis/
 
-#### 話者情報
+#### 話し言葉コーパス
+- 日本語話し言葉コーパス (CSJ)  
+  https://pj.ninjal.ac.jp/corpus_center/csj/
+- 『日本語日常会話コーパス』CEJC  
+  https://www2.ninjal.ac.jp/conversation/cejc.html
 - BTSJ日本語自然会話コーパス  
   https://ninjal-usamilab.info/lab/btsj_corpus/
+- 名大会話コーパス  
+  https://mmsrv.ninjal.ac.jp/nucc/nucc_abst.html
 
 ### 対訳コーパス
 - JParaCrawl  
