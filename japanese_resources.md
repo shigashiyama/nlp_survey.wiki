@@ -27,6 +27,8 @@
 https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89
 - WikiText-JA  
   http://www.ar.media.kyoto-u.ac.jp/data/wikitext-ja/home.html
+- 日本語ウェブコーパス 2010  
+  http://www.s-yata.jp/corpus/nwc2010/
 - 青空文庫  
   https://www.aozora.gr.jp/  
   https://github.com/aozorabunko/aozorabunko
@@ -82,6 +84,9 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://www.languagecraft.com/enew/
 - 評価対象-評価表現抽出用 日本語Twitterデータセット  
   http://www.cl.ecei.tohoku.ac.jp/resources/twitter_target_review/
+- 将棋コーパス  
+  http://www.ar.media.kyoto-u.ac.jp/data/game/home.html  
+  https://github.com/hkmk/shogi-comment-tools
 
 #### エンティティリンキング
 - Japanese Wikification  
@@ -120,6 +125,8 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/index.html
 - Japanese-English Subtitle Corpus  
   http://cs.stanford.edu/~rpryzant/jesc/
+- TUFS Media Corpus  
+  http://ngc2068.tufs.ac.jp/tufsmedia-corpus/
 - Graham Neubig：日本語対訳データ  
   http://www.phontron.com/japanese-translation-data.php?lang=ja
 - small_parallel_enja: 50k En/Ja Parallel Corpus for Testing SMT Methods  
@@ -127,11 +134,13 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - OPUS  
   http://opus.nlpl.eu/
 
-#### 学習者コーパス
+#### 文法誤り訂正コーパス
 - 作文対訳DB：日本語学習者による日本語作文と，その母語訳との対訳データベース  
   http://shachi.org/resources/3382?ln=jpn
 - NAIST Lang-8 Learner Corpora  
   https://sites.google.com/site/naistlang8corpora/
+- GitHub Typo Corpus  
+  https://github.com/mhagiwara/github-typo-corpus
 
 ### 要約コーパス
 - NTCIR14 QALab-PoliInfo  
@@ -274,6 +283,9 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
 #### その他 前処理ツール
 - SentencePiece  
   https://github.com/google/sentencepiece
+- ja_sentence_segmenter  
+  https://github.com/wwwcojp/ja_sentence_segmenter  
+  https://qiita.com/wwwcojp/items/3535985007aa4269009c  
 - WikiExtractor  
   https://github.com/attardi/wikiextractor
 - nwc-toolkit  
