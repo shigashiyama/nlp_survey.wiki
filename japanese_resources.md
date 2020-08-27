@@ -118,11 +118,12 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - JPO コーパス / JPO Patent Corpus for WAT  
   https://alaginrc.nict.go.jp/resources/jpo-info/jpo-outline.html  
   http://lotus.kuee.kyoto-u.ac.jp/WAT/patent/jpc2018.html (only available for WAT participants)
-- JIJI Corpus  
-  only available for WAT participants
+- JIJI Corpus (only available for WAT participants)  
   http://lotus.kuee.kyoto-u.ac.jp/WAT/jiji-corpus/
 - Asian Language Treebank (ALT) Project  
   http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/index.html
+- The Business Scene Dialogue corpus  
+  https://github.com/tsuruoka-lab/BSD
 - Japanese-English Subtitle Corpus  
   http://cs.stanford.edu/~rpryzant/jesc/
 - TUFS Media Corpus  
