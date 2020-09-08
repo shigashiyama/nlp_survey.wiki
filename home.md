@@ -9,4 +9,4 @@
 
 - [[Japanese Language Resources|japanese_resources]]
 - [[Asian Language Resources|asianlang_resources]]
-- [[Materials of (Japanese) Linguistics|ling_mate]]
+
