@@ -222,6 +222,8 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   http://nlp.ist.i.kyoto-u.ac.jp/index.php?BERT%E6%97%A5%E6%9C%AC%E8%AA%9EPretrained%E3%83%A2%E3%83%87%E3%83%AB
 - NICT BERT 日本語 Pre-trained モデル  
   https://alaginrc.nict.go.jp/nict-bert/index.html
+- 「国語研日本語ウェブコーパス」事前学習済みモデル NWJC-BERT ほか  
+  https://masayu-a.github.io/NWJC/
 - yoheikikuta - BERT with SentencePiece for Japanese text  
   https://github.com/yoheikikuta/bert-japanese
 - hottoSNS-BERT：大規模日本語SNSコーパスによる文分散表現モデル  
