@@ -110,7 +110,9 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - 名大会話コーパス  
   https://mmsrv.ninjal.ac.jp/nucc/nucc_abst.html
 
-### 対訳コーパス
+### 応用タスク向けコーパス
+
+#### 対訳コーパス
 - JParaCrawl  
   http://www.kecl.ntt.co.jp/icl/lirg/jparacrawl/
 - Asian Scientific Paper Excerpt Corpus (ASPEC)  
@@ -135,6 +137,12 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - OPUS  
   http://opus.nlpl.eu/
 
+#### 通訳コーパス
+- 同時通訳データベース (有償)  
+  http://sidb.jp/
+- GSK2020-A 通訳データベース（JNPCコーパス）  
+  https://www.gsk.or.jp/catalog/gsk2020-a/
+
 #### 文法誤り訂正コーパス
 - 作文対訳DB：日本語学習者による日本語作文と，その母語訳との対訳データベース  
   http://shachi.org/resources/3382?ln=jpn
@@ -143,19 +151,22 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - GitHub Typo Corpus  
   https://github.com/mhagiwara/github-typo-corpus
 
-### 要約コーパス
+#### 要約コーパス
+- JSSS: Japanese speech corpus for summarization and simplification  
+  https://sites.google.com/site/shinnosuketakamichi/research-topics/jsss_corpus
 - NTCIR14 QALab-PoliInfo  
 http://research.nii.ac.jp/ntcir/permission/ntcir-14/perm-ja-QALab.html
 - NTCIR-7 MuST  
 http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
 
-### 質問応答コーパス
+#### 質問応答コーパス
 - JAQKET:クイズを題材にした日本語QAデータセット  
   https://www.nlp.ecei.tohoku.ac.jp/projects/jaqket/
 
-### 音声データ
-- 同時通訳データベース (有償)  
-  http://sidb.jp/
+#### 含意関係認識コーパス
+- 含意関係データセット Japanese Realistic Textual Entailment Corpus  
+  根拠説明データセット Evidence-based Explanation Dataset  
+  https://www.recruit.co.jp/newsroom/2020/1019_18866.html
 
 ### 文字認識データ
 - 日本古典籍くずし字データセット  
@@ -198,7 +209,10 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
 - 医療用語辞書 ComeJisyo  
   https://ja.osdn.net/projects/comedic/
 
-### Word Embedding 学習済みモデル・関連データ
+--------
+
+### 単語ベクトル・言語モデル等
+#### Word Embedding 学習済みモデル・関連データ
 - 日本語単語類似度データセット  
   https://github.com/tmu-nlp/JapaneseWordSimilarityDataset/blob/master/README.md
 - The Japanese Bigger Analogy Test Set (jBATS)  
@@ -213,7 +227,7 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
 - 白ヤギコーポレーション：word2vecの学習済み日本語モデル  
   http://aial.shiroyagi.co.jp/2017/02/japanese-word2vec-model-builder/
 
-### BERT 学習済みモデル
+#### BERT 学習済みモデル
 - Bert Lang Street  
   https://bertlang.unibocconi.it/
 - google-research - BERT  
