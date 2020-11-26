@@ -18,6 +18,11 @@
 - Japanese-Russian-English News Commentary Parallel Data
   - https://github.com/aizhanti/JaRuNC
 
+## Multilingual (non-parallel data)
+- Multilingual Amazon Reviews Corpus  
+  - En, De, Es, Fr, Ja, Zh
+  - https://registry.opendata.aws/amazon-reviews-ml/
+
 ## Chinese
 - SIGHAN 2005 Chinese Word Segmentation Bakeoff dataset  
   http://sighan.cs.uchicago.edu/bakeoff2005/
