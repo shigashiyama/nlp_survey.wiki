@@ -113,25 +113,34 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 ### 応用タスク向けコーパス
 
 #### 対訳コーパス
+ニュース・一般
 - JParaCrawl  
   http://www.kecl.ntt.co.jp/icl/lirg/jparacrawl/
+- JIJI Corpus (only available for WAT participants)  
+  http://lotus.kuee.kyoto-u.ac.jp/WAT/jiji-corpus/
+- Asian Language Treebank (ALT) Project  
+  http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/index.html
+- TUFS Media Corpus  
+  http://ngc2068.tufs.ac.jp/tufsmedia-corpus/
+
+論文・特許
 - Asian Scientific Paper Excerpt Corpus (ASPEC)  
   http://lotus.kuee.kyoto-u.ac.jp/ASPEC/
 - JPO コーパス / JPO Patent Corpus for WAT  
   https://alaginrc.nict.go.jp/resources/jpo-info/jpo-outline.html  
   http://lotus.kuee.kyoto-u.ac.jp/WAT/patent/jpc2018.html (only available for WAT participants)
-- JIJI Corpus (only available for WAT participants)  
-  http://lotus.kuee.kyoto-u.ac.jp/WAT/jiji-corpus/
-- Asian Language Treebank (ALT) Project  
-  http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/index.html
-- The Business Scene Dialogue corpus  
-  https://github.com/tsuruoka-lab/BSD
+
+User-Generated Contents
+- MTNT: Machine Translation of Noisy Text  
+  http://www.cs.cmu.edu/~pmichel1/mtnt/
 - PheMT: A Phenomenon-wise Dataset for Machine Translation Robustness on User-Generated Contents  
   https://github.com/cl-tohoku/PheMT
+
+その他
+- The Business Scene Dialogue corpus  
+  https://github.com/tsuruoka-lab/BSD
 - Japanese-English Subtitle Corpus  
-  http://cs.stanford.edu/~rpryzant/jesc/
-- TUFS Media Corpus  
-  http://ngc2068.tufs.ac.jp/tufsmedia-corpus/
+  https://nlp.stanford.edu/projects/jesc/
 - Graham Neubig：日本語対訳データ  
   http://www.phontron.com/japanese-translation-data.php?lang=ja
 - small_parallel_enja: 50k En/Ja Parallel Corpus for Testing SMT Methods  
@@ -315,6 +324,8 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   https://github.com/xen/nwc-toolkit
 - Chazutsu  
   https://github.com/chakki-works/chazutsu
+- KAKASHI 漢字→かな(ローマ字)変換プログラム  
+  http://kakasi.namazu.org/index.html.ja
 
 ### アノテーションツール
 - brat rapid annotation tool  
