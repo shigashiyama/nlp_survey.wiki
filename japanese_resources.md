@@ -126,6 +126,8 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/index.html
 - The Business Scene Dialogue corpus  
   https://github.com/tsuruoka-lab/BSD
+- PheMT: A Phenomenon-wise Dataset for Machine Translation Robustness on User-Generated Contents  
+  https://github.com/cl-tohoku/PheMT
 - Japanese-English Subtitle Corpus  
   http://cs.stanford.edu/~rpryzant/jesc/
 - TUFS Media Corpus  
@@ -242,8 +244,11 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   https://github.com/yoheikikuta/bert-japanese
 - hottoSNS-BERT：大規模日本語SNSコーパスによる文分散表現モデル  
   https://github.com/hottolink/hottoSNS-bert
-- Laboro BERT Japanese: Japanese BERT Pre-Trained With Web-Corpus  
-  https://github.com/laboroai/Laboro-BERT-Japanese
+- Laboro
+  - Laboro BERT Japanese: Japanese BERT Pre-Trained With Web-Corpus  
+    https://github.com/laboroai/Laboro-BERT-Japanese
+  - Laboro DistilBERT  
+    https://prtimes.jp/main/html/rd/amp/p/000000015.000027192.html
 - Japanese DistilBERT Pretrained Model  
   https://github.com/BandaiNamcoResearchInc/DistilBERT-base-jp
 - UTH-BERT: a BERT pre-trained with Japanese clinical text  
