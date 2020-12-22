@@ -18,10 +18,12 @@
 - Japanese-Russian-English News Commentary Parallel Data
   - https://github.com/aizhanti/JaRuNC
 
-## Multilingual (non-parallel data)
+## Monolingual
 - Multilingual Amazon Reviews Corpus  
   - En, De, Es, Fr, Ja, Zh
   - https://registry.opendata.aws/amazon-reviews-ml/
+- CC-100: Monolingual Datasets from Web Crawl Data  
+  http://data.statmt.org/cc-100/
 
 ## Chinese
 - SIGHAN 2005 Chinese Word Segmentation Bakeoff dataset  
@@ -29,6 +31,8 @@
 - SCTB: A Chinese Treebank in Scientific Domain  
   - Word segmentation, phrase structure
   - http://nlp.ist.i.kyoto-u.ac.jp/EN/index.php?A%20Chinese%20Treebank%20in%20Scientific%20Domain%20%28SCTB%29
+- Baidu Dataset  
+  https://ai.baidu.com/broad/introduction?dataset
 
 ## Vietnamese
 - VLSP 2013 datasets  
