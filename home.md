@@ -2,8 +2,9 @@
 
 ### Survey
 
-- [[Word Segmentation|word_segmentation]]
-- [[Dependency Parsing|dependency_parsing]]
+The pages below have not been updated recently.
+- ~~[[Word Segmentation|word_segmentation]]~~ 
+- ~~[[Dependency Parsing|dependency_parsing]]~~
 
 ### Tools and Resources
 
