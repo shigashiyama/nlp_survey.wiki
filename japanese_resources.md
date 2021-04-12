@@ -31,7 +31,7 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://www.s-yata.jp/corpus/nwc2010/
 - 青空文庫  
   https://www.aozora.gr.jp/  
-  https://github.com/aozorabunko/aozorabunko
+  https://github.com/aozorahack/aozorabunko_text  
 - CoARiJ: Corpus of Annual Reports in Japan  
   https://github.com/chakki-works/CoARiJ
 - 地方議会会議録コーパス  
@@ -43,7 +43,7 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://pj.ninjal.ac.jp/corpus_center/bccwj/dvd-index.html
 - Project Next NLP 形態素解析 (BCCWJ test set ID list)  
   http://www.ar.media.kyoto-u.ac.jp/mori/research/topics/PST/NextNLP.html
-- 京都大学テキストコーパス， 大学ウェブ文書リードコーパス  
+- 京都大学テキストコーパス，京都大学ウェブ文書リードコーパス  
   http://nlp.ist.i.kyoto-u.ac.jp/index.php?NLP%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9
 - 首都大日本語 Twitter コーパス  
   https://github.com/tmu-nlp/TwitterCorpus
@@ -100,6 +100,10 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   - RANIS - Relational representation of context-dependent roles on information science papers  
     http://mynlp.github.io/ranis/
 
+#### 感情分析
+- WRIME: 主観と客観の感情分析データセット  
+  https://github.com/ids-cv/wrime
+
 #### 話し言葉コーパス
 - 日本語話し言葉コーパス (CSJ)  
   https://pj.ninjal.ac.jp/corpus_center/csj/
@@ -109,6 +113,11 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   https://ninjal-usamilab.info/lab/btsj_corpus/
 - 名大会話コーパス  
   https://mmsrv.ninjal.ac.jp/nucc/nucc_abst.html
+  - 名大会話コーパスへの「自然会話コーパス話題アノテーション情報」  
+    http://nakamata.info/database/
+- 日本語話題別会話コーパス J-TOCC  
+  日中 Skype 会話コーパス  
+  http://nakamata.info/database/
 
 ### 応用タスク向けコーパス
 
@@ -123,22 +132,28 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - TUFS Media Corpus  
   http://ngc2068.tufs.ac.jp/tufsmedia-corpus/
 
-論文・特許
+論文・特許・専門分野
 - Asian Scientific Paper Excerpt Corpus (ASPEC)  
   http://lotus.kuee.kyoto-u.ac.jp/ASPEC/
 - JPO コーパス / JPO Patent Corpus for WAT  
   https://alaginrc.nict.go.jp/resources/jpo-info/jpo-outline.html  
   http://lotus.kuee.kyoto-u.ac.jp/WAT/patent/jpc2018.html (only available for WAT participants)
+- 東証適時開示コーパス (有償)  
+  https://www.jpx.co.jp/corporate/news/news-releases/0060/20200916-01.html
 
-User-Generated Contents
+対話テキスト
+- The Business Scene Dialogue corpus  
+  https://github.com/tsuruoka-lab/BSD
+- The AMI Meeting Parallel Corpus  
+  https://github.com/tsuruoka-lab/AMI-Meeting-Parallel-Corpus
+
+ユーザ生成テキスト
 - MTNT: Machine Translation of Noisy Text  
   http://www.cs.cmu.edu/~pmichel1/mtnt/
 - PheMT: A Phenomenon-wise Dataset for Machine Translation Robustness on User-Generated Contents  
   https://github.com/cl-tohoku/PheMT
 
 その他
-- The Business Scene Dialogue corpus  
-  https://github.com/tsuruoka-lab/BSD
 - Japanese-English Subtitle Corpus  
   https://nlp.stanford.edu/projects/jesc/
 - Graham Neubig：日本語対訳データ  
@@ -154,13 +169,15 @@ User-Generated Contents
 - GSK2020-A 通訳データベース（JNPCコーパス）  
   https://www.gsk.or.jp/catalog/gsk2020-a/
 
-#### 文法誤り訂正コーパス
+#### 文法・入力誤り訂正コーパス
 - 作文対訳DB：日本語学習者による日本語作文と，その母語訳との対訳データベース  
   http://shachi.org/resources/3382?ln=jpn
 - NAIST Lang-8 Learner Corpora  
   https://sites.google.com/site/naistlang8corpora/
 - GitHub Typo Corpus  
   https://github.com/mhagiwara/github-typo-corpus
+- 日本語Wikipedia入力誤りデータセット (v2)  
+  https://nlp.ist.i.kyoto-u.ac.jp/?%E6%97%A5%E6%9C%AC%E8%AA%9EWikipedia%E5%85%A5%E5%8A%9B%E8%AA%A4%E3%82%8A%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%83%E3%83%88
 
 #### 要約コーパス
 - JSSS: Japanese speech corpus for summarization and simplification  
@@ -239,20 +256,28 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   http://aial.shiroyagi.co.jp/2017/02/japanese-word2vec-model-builder/
 
 #### BERT 学習済みモデル
+- awesome-bert-japanese: 学習済み日本語BERTモデルのまとめ  
+  https://github.com/himkt/awesome-bert-japanese
 - Bert Lang Street  
   https://bertlang.unibocconi.it/
 - google-research - BERT  
   https://github.com/google-research/bert
 - 黒橋・河原研究室 - BERT日本語Pretrainedモデル  
   http://nlp.ist.i.kyoto-u.ac.jp/index.php?BERT%E6%97%A5%E6%9C%AC%E8%AA%9EPretrained%E3%83%A2%E3%83%87%E3%83%AB
+- Tohoku NLP Lab - 日本語BERT訓練済みモデル  
+  https://www.nlp.ecei.tohoku.ac.jp/research/open-resources/  
+  https://huggingface.co/cl-tohoku
 - NICT BERT 日本語 Pre-trained モデル  
   https://alaginrc.nict.go.jp/nict-bert/index.html
+- https://huggingface.co/cl-tohoku
 - 「国語研日本語ウェブコーパス」事前学習済みモデル NWJC-BERT ほか  
   https://masayu-a.github.io/NWJC/
 - yoheikikuta - BERT with SentencePiece for Japanese text  
   https://github.com/yoheikikuta/bert-japanese
 - hottoSNS-BERT：大規模日本語SNSコーパスによる文分散表現モデル  
   https://github.com/hottolink/hottoSNS-bert
+- Retrieva - 日本語話し言葉BERT  
+  https://tech.retrieva.jp/entry/2021/04/01/114943
 - Laboro
   - Laboro BERT Japanese: Japanese BERT Pre-Trained With Web-Corpus  
     https://github.com/laboroai/Laboro-BERT-Japanese
@@ -262,6 +287,12 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   https://github.com/BandaiNamcoResearchInc/DistilBERT-base-jp
 - UTH-BERT: a BERT pre-trained with Japanese clinical text  
   https://ai-health.m.u-tokyo.ac.jp/uth-bert
+
+#### GPT 学習済みモデル
+- colorfulscoop - GPT-2 small Japanese model  
+  https://huggingface.co/colorfulscoop/gpt2-small-ja
+- rinnakk - japanese-gpt2  
+  https://github.com/rinnakk/japanese-gpt2
 
 --------
 
@@ -326,6 +357,8 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   https://github.com/chakki-works/chazutsu
 - KAKASHI 漢字→かな(ローマ字)変換プログラム  
   http://kakasi.namazu.org/index.html.ja
+- cutlet: a tool to convert Japanese to romaji  
+  https://github.com/polm/cutlet
 
 ### アノテーションツール
 - brat rapid annotation tool  
