@@ -17,6 +17,9 @@
   - http://lotus.kuee.kyoto-u.ac.jp/WAT/km-en-data/
 - Japanese-Russian-English News Commentary Parallel Data
   - https://github.com/aizhanti/JaRuNC
+- Facebook Low Resource MT Benchmark (FLoRes)  
+  - English <--> Nepali, Sinhala, Khmer, Pashto
+  - https://github.com/facebookresearch/flores
 
 ## Monolingual
 - Multilingual Amazon Reviews Corpus  
