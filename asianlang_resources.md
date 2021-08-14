@@ -20,6 +20,11 @@
 - Facebook Low Resource MT Benchmark (FLoRes)  
   - English <--> Nepali, Sinhala, Khmer, Pashto
   - https://github.com/facebookresearch/flores
+- μtopia - Microblog Translated Posts Parallel Corpus
+  - Weibo Corpus: Chinese <--> English/Arabic/Russian/Korean/German/French/Spanish/Portuguese/Czech
+  - Twitter Corpus: English <--> Chinese/Arabic/Russian/Korean/Japanese
+  - Twitter Gold Corpus: English <--> Spanish/French/Russian/Korean/Japanese
+  - http://www.cs.cmu.edu/~lingwang/microtopia/
 
 ## Monolingual
 - Multilingual Amazon Reviews Corpus  
