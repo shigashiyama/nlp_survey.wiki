@@ -299,6 +299,8 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   https://ai-health.m.u-tokyo.ac.jp/uth-bert
 
 #### 事前学習済み言語モデル
+- SHIBA - CANNIE pretrained on Japanese Wikipedia  
+  https://github.com/octanove/shiba
 - colorfulscoop - GPT-2 small Japanese model  
   https://huggingface.co/colorfulscoop/gpt2-small-ja
 - rinnakk - japanese-gpt2  
@@ -306,6 +308,8 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   https://huggingface.co/rinna
 - 日本語T5事前学習済みモデル  
   https://huggingface.co/sonoisa/t5-base-japanese
+- t5-base-japanese-web  
+  https://huggingface.co/megagonlabs/t5-base-japanese-web
 
 --------
 
