@@ -4,9 +4,15 @@
 - Asian Language Treebank (ALT)
   - Parallel corpora including English, Bengali, Indonesian, Japanese, Filipino, Vietnamese, Myanmar, Thai, Malay, and Khmer texts
   - http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/
-- IWSLT 2017 TED Talks MT task
-  - Parallel corpora: English <--> Arabic, German, French, Japanese, Korean, Chinese
-  - https://wit3.fbk.eu/mt.php?release=2017-01-trnted
+- Web Inventory of Transcribed and Translated Talks (WIT3)
+  - IWSLT 2017 data: English --> Arabic, German, French, Japanese, Korean, Chinese
+  - IWSLT 2015 data: English --> French, German, Chinese, Thai, Vietnamese
+  - https://wit3.fbk.eu/home
+- MUST-C - multilingual speech translation corpus from English TED Talks
+  - English-to-{Arabic, Chinese, Czech, Dutch, French, German, Italian, Persian, Portuguese, Romanian, Russian, Spanish, Turkish, Vietnamese}
+  - https://ict.fbk.eu/must-c/
+- 2020 Duolingo Shared Task: Simultaneous Translation And Paraphrase for Language Education (STAPLE)
+  - https://sharedtask.duolingo.com/
 - IIT Bombay English-Hindi Corpus
   - http://www.cfilt.iitb.ac.in/iitb_parallel/
 - EnTam: An English-Tamil Parallel Corpus
@@ -32,6 +38,8 @@
   - https://registry.opendata.aws/amazon-reviews-ml/
 - CC-100: Monolingual Datasets from Web Crawl Data  
   http://data.statmt.org/cc-100/
+- Tweets2011: TREC 2011 microblog track  
+  https://trec.nist.gov/data/tweets/
 
 ## Chinese
 - SIGHAN 2005 Chinese Word Segmentation Bakeoff dataset  
@@ -41,6 +49,10 @@
   - http://nlp.ist.i.kyoto-u.ac.jp/EN/index.php?A%20Chinese%20Treebank%20in%20Scientific%20Domain%20%28SCTB%29
 - Baidu Dataset  
   https://ai.baidu.com/broad/introduction?dataset
+
+## Korean
+- kosp2e: Korean Speech to English Translation Corpus  
+  https://github.com/warnikchow/kosp2e
 
 ## Vietnamese
 - VLSP 2013 datasets  
