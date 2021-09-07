@@ -36,6 +36,8 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   https://github.com/chakki-works/CoARiJ
 - 地方議会会議録コーパス  
   http://local-politics.jp/
+- NINJAL-LWP for TWC - 筑波ウェブコーパス  
+  https://tsukubawebcorpus.jp/
 
 ### タグ付きコーパス
 #### 形態素
@@ -62,6 +64,8 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   http://pth.cl.cs.okayama-u.ac.jp/
 - NAISTテキストコーパスに対する述語語義と意味役割のアノテーションデータ  
   https://github.com/shirayu/naist-srl
+- Cookpad Parsed Corpus v1.0  
+  https://github.com/cookpad/cpc1.0
 
 #### 意味解析
 - NPCMJ（NINJAL Parsed Corpus of Modern Japanese） [句構造，ゼロ照応 など]  
@@ -118,6 +122,8 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - 日本語話題別会話コーパス J-TOCC  
   日中 Skype 会話コーパス  
   http://nakamata.info/database/
+- J-KAC: Japanese Kamishibai and audiobook corpus  
+  https://sites.google.com/site/shinnosuketakamichi/research-topics/j-kac_corpus
 
 ### 応用タスク向けコーパス
 
@@ -146,6 +152,8 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   https://github.com/tsuruoka-lab/BSD
 - The AMI Meeting Parallel Corpus  
   https://github.com/tsuruoka-lab/AMI-Meeting-Parallel-Corpus
+- Japanese-to-English Discourse Translation Test Set  
+  https://github.com/nttcslab-nlp/discourse-mt-test-sets
 
 ユーザ生成テキスト
 - MTNT: Machine Translation of Noisy Text  
@@ -225,6 +233,8 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   https://geonlp.ex.nii.ac.jp/dictionary
 - 日本会社名辞書 Japanese Company Lexicon (JCLdic)  
   https://github.com/chakki-works/Japanese-Company-Lexicon
+- 公開されている日本の企業名辞書の紹介  
+  https://tech.mntsq.co.jp/entry/2021/04/28/160829
 - バイオサイエンスデータベースセンター 科学技術用語形態素解析辞書  
   - JSTシソーラス見出し語・同義語辞書  
     https://dbarchive.biosciencedbc.jp/jp/mecab/data-1.html
@@ -288,11 +298,14 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
 - UTH-BERT: a BERT pre-trained with Japanese clinical text  
   https://ai-health.m.u-tokyo.ac.jp/uth-bert
 
-#### GPT 学習済みモデル
+#### 事前学習済み言語モデル
 - colorfulscoop - GPT-2 small Japanese model  
   https://huggingface.co/colorfulscoop/gpt2-small-ja
 - rinnakk - japanese-gpt2  
-  https://github.com/rinnakk/japanese-gpt2
+  https://github.com/rinnakk/japanese-pretrained-models  
+  https://huggingface.co/rinna
+- 日本語T5事前学習済みモデル  
+  https://huggingface.co/sonoisa/t5-base-japanese
 
 --------
 
@@ -341,6 +354,8 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   http://www-haradalb.it.aoyama.ac.jp/anasys.html
 - 日本語拡張モダリティ解析器 Zunda  
   https://jmizuno.github.io/zunda/
+- cohesion-analysis: BERT based Japanese cohesion analyzer  
+  https://github.com/nobu-g/cohesion-analysis
 
 #### その他 前処理ツール
 - SentencePiece  
