@@ -46,6 +46,9 @@
   - https://github.com/facebookresearch/flores
 - Japanese-Vietnamese Parallel Corpora
   - https://github.com/ngovinhtn/JaViCorpus
+- Korean Parallel Corpora
+  - Korean <--> English
+  - https://github.com/jungyeul/korean-parallel-corpora
 
 ### Science, Patent, and Technical Documents
 - Asian Scientific Paper Excerpt Corpus (ASPEC)  
