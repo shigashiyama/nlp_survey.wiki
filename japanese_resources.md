@@ -130,12 +130,6 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 #### 対訳コーパス
 - [[Asian Language Resources|asianlang_resources]] 参照
 
-#### 通訳コーパス
-- 同時通訳データベース (有償)  
-  http://sidb.jp/
-- GSK2020-A 通訳データベース（JNPCコーパス）  
-  https://www.gsk.or.jp/catalog/gsk2020-a/
-
 #### 文法・入力誤り訂正コーパス
 - 作文対訳DB：日本語学習者による日本語作文と，その母語訳との対訳データベース  
   http://shachi.org/resources/3382?ln=jpn
