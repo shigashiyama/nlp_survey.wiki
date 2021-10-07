@@ -2,6 +2,9 @@
 
 ## Multilingual
 ### Simultaneous Interpretation/Translation
+- NAIST-SIC: NAIST Simultaneous Interpretation Corpus
+  - Japanese <--> English
+  - https://dsc-nlp.naist.jp/data/NAIST-SIC/
 - CIAIR Simultaneous Interpretation Corpus (同時通訳データベース)  
   - Japanese <--> English
   - http://sidb.jp/
@@ -19,6 +22,9 @@
 - JIJI Corpus (only available for WAT participants)  
   - Japanese --> English
   - https://lotus.kuee.kyoto-u.ac.jp/WAT/jiji-corpus/2020/TaskDescription.html
+- TUFS Asian Language Parallel Corpus (TALPCo)
+  - Japanese -> English, Korean, Burmese, Malay, Indonesian, Thai, and Vietnamese
+  - https://github.com/matbahasa/TALPCo
 - TUFS Media Corpus  
   - Japanese <-- Arabic, Bengali, Burmese, Indonesian, Persian, Turkish, Urdu, and Vietnamese
   - http://ngc2068.tufs.ac.jp/tufsmedia-corpus/
@@ -38,11 +44,16 @@
 - Facebook Low Resource MT Benchmark (FLoRes)  
   - English --> Nepali, Sinhala, Khmer, Pashto
   - https://github.com/facebookresearch/flores
+- Japanese-Vietnamese Parallel Corpora
+  - https://github.com/ngovinhtn/JaViCorpus
 
 ### Science, Patent, and Technical Documents
 - Asian Scientific Paper Excerpt Corpus (ASPEC)  
   - Japanese <--> English, Chinese
   - http://lotus.kuee.kyoto-u.ac.jp/ASPEC/
+- NTCIR-10 PatentMT (Patent Mahine Translation Test Collection)
+  - Japanese <--> English; Chinese --> English
+  - http://research.nii.ac.jp/ntcir/permission/ntcir-10/perm-en-PatentMT.html
 - JPO Patent Corpus
   - Japanese <--> English, Chinese, Korean
   - https://alaginrc.nict.go.jp/resources/jpo-info/jpo-outline.html  
@@ -56,6 +67,8 @@
   - IWSLT 2017 data: English --> Arabic, German, French, Japanese, Korean, Chinese
   - IWSLT 2015 data: English --> French, German, Chinese, Thai, Vietnamese
   - https://wit3.fbk.eu/home
+- The Multitarget TED Talks Task (MTTT)
+  - https://www.cs.jhu.edu/~kevinduh/a/multitarget-tedtalks/
 - MUST-C - multilingual speech translation corpus from English TED Talks
   - English -> Arabic, Chinese, Czech, Dutch, French, German, Italian, Persian, Portuguese, Romanian, Russian, Spanish, Turkish, and Vietnamese
   - https://ict.fbk.eu/must-c/
@@ -67,6 +80,8 @@
   - https://github.com/tsuruoka-lab/AMI-Meeting-Parallel-Corpus
 - Japanese-to-English Discourse Translation Test Set  
   - https://github.com/nttcslab-nlp/discourse-mt-test-sets
+- kosp2e: Korean Speech to English Translation Corpus  
+  - https://github.com/warnikchow/kosp2e
 
 ### User-generated Text
 - μtopia - Microblog Translated Posts Parallel Corpus
@@ -110,13 +125,22 @@
   https://ai.baidu.com/broad/introduction?dataset
 
 ## Korean
-- kosp2e: Korean Speech to English Translation Corpus  
-  https://github.com/warnikchow/kosp2e
+- Open Korean Corpora
+  - https://github.com/ko-nlp/Open-korean-corpora
+- KAIST Corpus
+  - http://semanticweb.kaist.ac.kr/home/index.php/KAIST_Corpus
+- AI HUB Korean Speech Corpus
+  - https://aihub.or.kr/aidata/105#
 
 ## Vietnamese
+- Python Vietnamese Toolkit
+  - Tokenization, POS tagging, Accents removal, Accents adding
+  - https://github.com/trungtv/pyvi
 - VLSP 2013 datasets  
   - Word segmentation, POS tag
   - https://vlsp.org.vn/resources-vlsp2013
+- VNESEcorpus and VNTQcorpus
+  - http://viet.jnlp.org/download-du-lieu-tu-vung-corpus
 
 ## Burmese (Myanmar)
 - Burmese ALT
