@@ -16,12 +16,8 @@
   - https://sharedtask.duolingo.com/
 
 ### News, Web, and General Text
-- JParaCrawl  
-  - Japanese <--> English, Chinese
-  - http://www.kecl.ntt.co.jp/icl/lirg/jparacrawl/
-- JIJI Corpus (only available for WAT participants)  
-  - Japanese --> English
-  - https://lotus.kuee.kyoto-u.ac.jp/WAT/jiji-corpus/2020/TaskDescription.html
+- OPUS  
+  - http://opus.nlpl.eu/
 - TUFS Asian Language Parallel Corpus (TALPCo)
   - Japanese -> English, Korean, Burmese, Malay, Indonesian, Thai, and Vietnamese
   - https://github.com/matbahasa/TALPCo
@@ -31,6 +27,19 @@
 - Asian Language Treebank (ALT)
   - English --> Bengali, Indonesian, Japanese, Filipino, Vietnamese, Myanmar, Thai, Malay, and Khmer
   - http://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/
+- Facebook Low Resource MT Benchmark (FLoRes)  
+  - English --> Nepali, Sinhala, Khmer, Pashto
+  - https://github.com/facebookresearch/flores
+- JParaCrawl  
+  - Japanese <--> English, Chinese
+  - http://www.kecl.ntt.co.jp/icl/lirg/jparacrawl/
+- JIJI Corpus (only available for WAT participants)  
+  - Japanese --> English
+  - https://lotus.kuee.kyoto-u.ac.jp/WAT/jiji-corpus/2020/TaskDescription.html
+- Japanese-Russian-English News Commentary Parallel Data
+  - https://github.com/aizhanti/JaRuNC
+- Japanese-Vietnamese Parallel Corpora
+  - https://github.com/ngovinhtn/JaViCorpus
 - IIT Bombay English-Hindi Corpus
   - http://www.cfilt.iitb.ac.in/iitb_parallel/
 - EnTam: An English-Tamil Parallel Corpus
@@ -39,13 +48,6 @@
   - http://lotus.kuee.kyoto-u.ac.jp/WAT/my-en-data/
 - ECCC corpus and ALT corpus for WAT Khmer-English task
   - http://lotus.kuee.kyoto-u.ac.jp/WAT/km-en-data/
-- Japanese-Russian-English News Commentary Parallel Data
-  - https://github.com/aizhanti/JaRuNC
-- Facebook Low Resource MT Benchmark (FLoRes)  
-  - English --> Nepali, Sinhala, Khmer, Pashto
-  - https://github.com/facebookresearch/flores
-- Japanese-Vietnamese Parallel Corpora
-  - https://github.com/ngovinhtn/JaViCorpus
 - Korean Parallel Corpora
   - Korean <--> English
   - https://github.com/jungyeul/korean-parallel-corpora
@@ -66,10 +68,17 @@
   - https://www.jpx.co.jp/corporate/news/news-releases/0060/20200916-01.html
 
 ### Speech and Dialogue
+- Open Speech and Language Resources
+  - https://www.openslr.org/resources.php
+- MAGICHUB - Datasets
+  - https://magichub.com/category/datasets
 - Web Inventory of Transcribed and Translated Talks (WIT3)
   - IWSLT 2017 data: English --> Arabic, German, French, Japanese, Korean, Chinese
   - IWSLT 2015 data: English --> French, German, Chinese, Thai, Vietnamese
   - https://wit3.fbk.eu/home
+- Multilingual TEDx
+  - English <- Spanish, French, Portuguese, Italian, Russian, Greek, Arabic, and German
+  - https://www.openslr.org/100/
 - The Multitarget TED Talks Task (MTTT)
   - https://www.cs.jhu.edu/~kevinduh/a/multitarget-tedtalks/
 - MUST-C - multilingual speech translation corpus from English TED Talks
@@ -100,8 +109,6 @@
   - https://github.com/cl-tohoku/PheMT
 
 ### Other
-- OPUS  
-  - http://opus.nlpl.eu/
 - Japanese-English Subtitle Corpus  
   - https://nlp.stanford.edu/projects/jesc/
 - Graham Neubig：日本語対訳データ  
@@ -126,6 +133,9 @@
   - http://nlp.ist.i.kyoto-u.ac.jp/EN/index.php?A%20Chinese%20Treebank%20in%20Scientific%20Domain%20%28SCTB%29
 - Baidu Dataset  
   https://ai.baidu.com/broad/introduction?dataset
+- THCHS-30 (A Free Chinese Speech Corpus Released by CSLT@Tsinghua University)
+  - https://www.openslr.org/18/
+  - http://arxiv.org/abs/1512.01882
 
 ## Korean
 - Open Korean Corpora
@@ -134,6 +144,12 @@
   - http://semanticweb.kaist.ac.kr/home/index.php/KAIST_Corpus
 - AI HUB Korean Speech Corpus
   - https://aihub.or.kr/aidata/105#
+- Zeroth-Korean Speech Corpus
+  - http://www.openslr.org/40/
+- Pansori-TEDxKR
+  - https://github.com/yc9701/pansori-tedxkr-corpus
+  - https://www.openslr.org/58/
+  - https://arxiv.org/abs/1812.09798
 
 ## Vietnamese
 - Python Vietnamese Toolkit
