@@ -1,5 +1,9 @@
 # Asian Language Resources
 
+## List of Language Resources
+- A curated list of Japanese, Korean and Vietnamese open speech corpora  
+  https://www.hieuthi.com/blog/2018/04/22/speech-japanese-korean-vietnamese.html
+
 ## Multilingual
 ### Simultaneous Interpretation/Translation
 - NAIST-SIC: NAIST Simultaneous Interpretation Corpus
@@ -120,6 +124,8 @@
 - Multilingual Amazon Reviews Corpus  
   - En, De, Es, Fr, Ja, Zh
   - https://registry.opendata.aws/amazon-reviews-ml/
+- Amazon Multilingual Counterfactual Dataset (AMCD)  
+  https://github.com/amazon-research/amazon-multilingual-counterfactual-dataset
 - CC-100: Monolingual Datasets from Web Crawl Data  
   http://data.statmt.org/cc-100/
 - Tweets2011: TREC 2011 microblog track  
@@ -135,6 +141,7 @@
   https://ai.baidu.com/broad/introduction?dataset
 - THCHS-30 (A Free Chinese Speech Corpus Released by CSLT@Tsinghua University)
   - https://www.openslr.org/18/
+  - http://data.cslt.org/thchs30/README.html
   - http://arxiv.org/abs/1512.01882
 
 ## Korean
@@ -146,10 +153,18 @@
   - https://aihub.or.kr/aidata/105#
 - Zeroth-Korean Speech Corpus
   - http://www.openslr.org/40/
+- Zeroth: Kaldi-based Korean ASR open-source project  
+  https://github.com/goodatlas/zeroth
+- West Point Korean Speech  
+  https://catalog.ldc.upenn.edu/LDC2006S36
 - Pansori-TEDxKR
   - https://github.com/yc9701/pansori-tedxkr-corpus
   - https://www.openslr.org/58/
   - https://arxiv.org/abs/1812.09798
+- speech.ko  
+  https://github.com/homink/speech.ko
+- Korean Conversational Speech Corpus  
+  https://magichub.com/datasets/korean-conversational-speech-corpus/
 
 ## Vietnamese
 - Python Vietnamese Toolkit
@@ -160,6 +175,8 @@
   - https://vlsp.org.vn/resources-vlsp2013
 - VNESEcorpus and VNTQcorpus
   - http://viet.jnlp.org/download-du-lieu-tu-vung-corpus
+- PhoBERT: Pre-trained language models for Vietnamese  
+  https://github.com/VinAIResearch/PhoBERT
 
 ## Burmese (Myanmar)
 - Burmese ALT
