@@ -23,8 +23,11 @@
   http://nlp.ist.i.kyoto-u.ac.jp/kuntt/
 - 東北大学 乾・鈴木研究室 - Open Resources  
   https://www.nlp.ecei.tohoku.ac.jp/research/open-resources/
-- NICT 広く公開している研究データ    
-  https://www.nict.go.jp/data-provided/opendata.html
+- NICT
+  - 広く公開している研究データ  
+    https://www.nict.go.jp/data-provided/opendata.html
+  - 提供先等の条件を設定して公開している研究データ  
+    https://www.nict.go.jp/data-provided/limit-data.html
 
 ### 生コーパス
 - 日本語 Wikipedia  
@@ -104,6 +107,8 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - 将棋コーパス  
   http://www.ar.media.kyoto-u.ac.jp/data/game/home.html  
   https://github.com/hkmk/shogi-comment-tools
+- Wikipediaを用いた日本語の固有表現抽出データセット  
+  https://github.com/stockmarkteam/ner-wikipedia-dataset
 
 #### エンティティリンキング
 - Japanese Wikification  
@@ -135,8 +140,17 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - 日本語話題別会話コーパス J-TOCC  
   日中 Skype 会話コーパス  
   http://nakamata.info/database/
+- LaboroTVSpeech  
+  https://github.com/laboroai/LaboroTVSpeech  
+  https://arxiv.org/pdf/2103.14736.pdf
+- JTubeSpeech: Corpus of Japanese speech collected from YouTube  
+  https://github.com/sarulab-speech/jtubespeech
+
+#### 音声認識コーパス
 - J-KAC: Japanese Kamishibai and audiobook corpus  
   https://sites.google.com/site/shinnosuketakamichi/research-topics/j-kac_corpus
+- J-MAC: Japanese multi-speaker audiobook corpus  
+  https://sites.google.com/site/shinnosuketakamichi/research-topics/j-mac_corpus
 
 ### 応用タスク向けコーパス
 
@@ -165,10 +179,12 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
 - JAQKET:クイズを題材にした日本語QAデータセット  
   https://www.nlp.ecei.tohoku.ac.jp/projects/jaqket/
 
-#### 含意関係認識コーパス
+#### 含意関係認識・論理推論コーパス
 - 含意関係データセット Japanese Realistic Textual Entailment Corpus  
   根拠説明データセット Evidence-based Explanation Dataset  
   https://www.recruit.co.jp/newsroom/2020/1019_18866.html
+- MED: Monotonicity Entailment Dataset  
+  https://github.com/verypluming/MED
 
 ### 文字認識データ
 - 日本古典籍くずし字データセット  
@@ -179,6 +195,10 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
 ### 辞書・シソーラス等
 - UniDic  
   https://unidic.ninjal.ac.jp/
+- 「中納言」データ語彙表  
+  https://ccd.ninjal.ac.jp/bccwj/bcc-chu.html
+- BCCWJ複合辞辞書  
+  http://japanese.gr.jp/data_archives.html
 - mecab-ipadic-NEologd  
   https://github.com/neologd/mecab-ipadic-neologd/
 - Sudachi 同義語辞書  
@@ -303,6 +323,8 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
 - Sudachi, SudachiPy  
   https://github.com/WorksApplications/Sudachi  
   https://github.com/WorksApplications/SudachiPy
+- Vaporetto  
+  https://github.com/legalforce-research/vaporetto
 - 中・長単位解析器 Comainu  
   http://comainu.org/
 
@@ -331,6 +353,8 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   https://jmizuno.github.io/zunda/
 - cohesion-analysis: BERT based Japanese cohesion analyzer  
   https://github.com/nobu-g/cohesion-analysis
+- 日本語節境界検出プログラム CBAP (現在非公開)  
+  https://www.jstage.jst.go.jp/article/jnlp1994/11/3/11_3_39/_pdf
 
 #### その他 前処理ツール
 - SentencePiece  
