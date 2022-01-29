@@ -7,6 +7,8 @@
   https://www.nii.ac.jp/dsc/idr/datalist.html
 - NTCIR：テストコレクション一覧  
   http://research.nii.ac.jp/ntcir/data/data-ja.html
+- 音声資源コンソーシアム 音声コーパスリスト  
+  http://research.nii.ac.jp/src/list.html
 - ALAGIN 言語資源・音声資源サイト  
   https://alaginrc.nict.go.jp
 - 日本の言語資源・ツールのカタログ  
@@ -21,6 +23,8 @@
   http://nlp.ist.i.kyoto-u.ac.jp/kuntt/
 - 東北大学 乾・鈴木研究室 - Open Resources  
   https://www.nlp.ecei.tohoku.ac.jp/research/open-resources/
+- NICT 広く公開している研究データ    
+  https://www.nict.go.jp/data-provided/opendata.html
 
 ### 生コーパス
 - 日本語 Wikipedia  
@@ -36,8 +40,17 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   https://github.com/chakki-works/CoARiJ
 - 地方議会会議録コーパス  
   http://local-politics.jp/
+
+### コーパス検索システム
+- 中納言  
+  https://chunagon.ninjal.ac.jp/
 - NINJAL-LWP for TWC - 筑波ウェブコーパス  
   https://tsukubawebcorpus.jp/
+- 朝日新聞記事データベース 聞蔵Ⅱ  
+  https://database.asahi.com/index.shtml
+- 多言語母語の日本語学習者横断コーパス  
+  中国語・韓国語母語の日本語学習者縦断発話コーパス  
+  http://lsaj.ninjal.ac.jp/
 
 ### タグ付きコーパス
 #### 形態素
@@ -114,7 +127,7 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
 - 『日本語日常会話コーパス』CEJC  
   https://www2.ninjal.ac.jp/conversation/cejc.html
 - BTSJ日本語自然会話コーパス  
-  https://ninjal-usamilab.info/lab/btsj_corpus/
+  https://ninjal-usamilab.info/btsj_corpus/
 - 名大会話コーパス  
   https://mmsrv.ninjal.ac.jp/nucc/nucc_abst.html
   - 名大会話コーパスへの「自然会話コーパス話題アノテーション情報」  
@@ -250,19 +263,24 @@ http://research.nii.ac.jp/ntcir/permission/ntcir-7/perm-ja-MuST.html
   https://github.com/BandaiNamcoResearchInc/DistilBERT-base-jp
 - UTH-BERT: a BERT pre-trained with Japanese clinical text  
   https://ai-health.m.u-tokyo.ac.jp/uth-bert
+- roberta-base-japanese  
+  https://huggingface.co/nlp-waseda/roberta-base-japanese
+- albert-base-japanese-v1  
+  https://zenn.dev/ken_11/articles/a36fa7fc59367d
 
 #### 事前学習済み言語モデル
 - SHIBA - CANNIE pretrained on Japanese Wikipedia  
   https://github.com/octanove/shiba
 - colorfulscoop - GPT-2 small Japanese model  
   https://huggingface.co/colorfulscoop/gpt2-small-ja
-- rinnakk - japanese-gpt2  
-  https://github.com/rinnakk/japanese-pretrained-models  
+- rinna - GPT, RoBERTa 
   https://huggingface.co/rinna
 - 日本語T5事前学習済みモデル  
   https://huggingface.co/sonoisa/t5-base-japanese
 - t5-base-japanese-web  
   https://huggingface.co/megagonlabs/t5-base-japanese-web
+- BART日本語Pretrainedモデル  
+  https://nlp.ist.i.kyoto-u.ac.jp/?BART%E6%97%A5%E6%9C%AC%E8%AA%9EPretrained%E3%83%A2%E3%83%87%E3%83%AB
 
 --------
 
