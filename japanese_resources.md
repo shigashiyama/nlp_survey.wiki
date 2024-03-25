@@ -43,6 +43,8 @@ https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%
   https://github.com/chakki-works/CoARiJ
 - 地方議会会議録コーパス  
   http://local-politics.jp/
+- 関西弁コーパス  
+  https://sites.google.com/view/kvjcorpus/
 
 ### コーパス検索システム
 - 中納言  
