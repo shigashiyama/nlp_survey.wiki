@@ -9,6 +9,9 @@
 - NAIST-SIC: NAIST Simultaneous Interpretation Corpus
   - Japanese <--> English
   - https://dsc-nlp.naist.jp/data/NAIST-SIC/
+- AHC-SI: the first large scale English-Japanese Interpretation Data
+  - Japanese <--> English
+  - https://github.com/mingzi151/AHC-SI
 - CIAIR Simultaneous Interpretation Corpus (同時通訳データベース)  
   - Japanese <--> English
   - http://sidb.jp/
@@ -44,6 +47,8 @@
   - https://github.com/aizhanti/JaRuNC
 - Japanese-Vietnamese Parallel Corpora
   - https://github.com/ngovinhtn/JaViCorpus
+- WCC-JC: A Web Crawled Corpus for Japanese-Chinese NMT
+  - https://github.com/zhang-jinyi/Web-Crawled-Corpus-for-Japanese-Chinese-NMT
 - IIT Bombay English-Hindi Corpus
   - http://www.cfilt.iitb.ac.in/iitb_parallel/
 - EnTam: An English-Tamil Parallel Corpus
